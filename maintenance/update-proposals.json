@@ -21,7 +21,7 @@
     },
     {
       "asset_id": "agent-strategy-red-team",
-      "commit_sha": "1dd22345f07c5b8a14160388a1f5a38ad7426b36",
+      "commit_sha": "54577ac7bce8cd028067de95bfe370b12c01804d",
       "reason": "new",
       "status": "maintainer_review_required"
     },
@@ -99,7 +99,7 @@
     },
     {
       "asset_id": "skill-futures-capacity-boundary",
-      "commit_sha": "9ee5a3e7e7014d695bdea35649f1bc3337ade233",
+      "commit_sha": "a7aa8f9057903daa43c08b392c030433c81ac924",
       "reason": "new",
       "status": "maintainer_review_required"
     },
