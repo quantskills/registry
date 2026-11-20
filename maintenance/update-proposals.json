@@ -21,7 +21,7 @@
     },
     {
       "asset_id": "agent-strategy-red-team",
-      "commit_sha": "bc9a824611ff40d99bde4d35205caeb87e1f021b",
+      "commit_sha": "1dd22345f07c5b8a14160388a1f5a38ad7426b36",
       "reason": "new",
       "status": "maintainer_review_required"
     },
@@ -68,6 +68,12 @@
       "status": "maintainer_review_required"
     },
     {
+      "asset_id": "skill-factor-coverage-filter",
+      "commit_sha": "d853fde839660a8d75031c37f43ace5dd01edd16",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
       "asset_id": "skill-factor-health-monitor",
       "commit_sha": "7b00ea3315abc2cb1a0f1e40af859164896613fe",
       "reason": "new",
@@ -93,7 +99,19 @@
     },
     {
       "asset_id": "skill-futures-capacity-boundary",
-      "commit_sha": "172dc3113bea6fd82e5932d3197b484259f90886",
+      "commit_sha": "9ee5a3e7e7014d695bdea35649f1bc3337ade233",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
+      "asset_id": "skill-hierarchical-average-linkage",
+      "commit_sha": "6b0e33e1ccb21279b49d6dd72a8cb76b91c5c66e",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
+      "asset_id": "skill-kmeans-factor-clustering",
+      "commit_sha": "35d8ec673c02f09840b7605fd3cb1c210e40f0b7",
       "reason": "new",
       "status": "maintainer_review_required"
     },
