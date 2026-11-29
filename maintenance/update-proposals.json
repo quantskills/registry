@@ -3,7 +3,7 @@
   "proposals": [
     {
       "asset_id": "agent-for-liangshuyuan-tasks",
-      "commit_sha": "7132166b1a133c6edcb842e30fc2ce68d854bdcf",
+      "commit_sha": "9fee240cc29e6f0eb96fc8f5b24c2e330450423f",
       "reason": "changed",
       "status": "maintainer_review_required"
     },
@@ -15,7 +15,7 @@
     },
     {
       "asset_id": "agent-quantspace",
-      "commit_sha": "58f84b7cf78b735ee96946e77b3cb0d10ab868e8",
+      "commit_sha": "114b2d79c2b369c3ddced28794254332c1efc426",
       "reason": "changed",
       "status": "maintainer_review_required"
     },
@@ -104,6 +104,18 @@
       "status": "maintainer_review_required"
     },
     {
+      "asset_id": "skill-greedy-kmedoids",
+      "commit_sha": "14507f578544419e124d53c73bd28bd98c0d08c5",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
+      "asset_id": "skill-hdbscan-factor-clustering",
+      "commit_sha": "4eeb656ed99cea8cb4e6c48461e55c06193dac0c",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
       "asset_id": "skill-hierarchical-average-linkage",
       "commit_sha": "6b0e33e1ccb21279b49d6dd72a8cb76b91c5c66e",
       "reason": "new",
@@ -167,6 +179,12 @@
       "asset_id": "skill-signal-portfolio-optimize",
       "commit_sha": "1266261f4e3542201f84e389fbc821bc10a43331",
       "reason": "changed",
+      "status": "maintainer_review_required"
+    },
+    {
+      "asset_id": "skill-spectral-clustering",
+      "commit_sha": "175685fab0a5602435eded20259b252845b82283",
+      "reason": "new",
       "status": "maintainer_review_required"
     },
     {
