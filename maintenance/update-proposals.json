@@ -26,6 +26,12 @@
       "status": "maintainer_review_required"
     },
     {
+      "asset_id": "agent-world-model-scientist",
+      "commit_sha": "f190c257e95bc01567b5522514de1658177bee0f",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
       "asset_id": "skill-a-share-placement-discount-alpha",
       "commit_sha": "3938417f37d626ac1b20789bfcd212c37cbcf42a",
       "reason": "new",
