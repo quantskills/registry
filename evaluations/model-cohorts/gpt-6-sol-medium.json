@@ -3,7 +3,7 @@
   "model": "gpt-6-sol",
   "profile": "gpt-6-sol-medium",
   "reasoning_effort": "medium",
-  "record_count": 34,
+  "record_count": 37,
   "records": [
     {
       "asset_id": "skill-cb-analyzer",
@@ -1907,6 +1907,174 @@
         "recovery_model_calls": 0,
         "token_accounting": "complete",
         "total_tokens": 398497
+      }
+    },
+    {
+      "asset_id": "agent-quantspace",
+      "category": "09",
+      "commit_sha": "58f84b7cf78b735ee96946e77b3cb0d10ab868e8",
+      "evaluation_profile": "gpt-6-sol-medium",
+      "evaluation_suite": "0b062aa29a95d0d8ad2208290cb065317ea9803f3fbb6ad43a5016976f940218",
+      "featured": {
+        "affects_total": false,
+        "material_core_regression_count": 0,
+        "reason": "no_measurable_headroom",
+        "score": null,
+        "status": "not_applicable"
+      },
+      "integrity": {
+        "attestation_key": "aaf918d9b043c01e93f052d3e942f049cef6ae4af9a905829571fbecfe880cc3",
+        "attestation_key_id": "lan-signer-2026-08",
+        "attestation_payload_digest": "53124bb69989746e0e6a03f76af7537c023f11f060ee147ae2d3ebab7cc4635e",
+        "measurement_digest": "53124bb69989746e0e6a03f76af7537c023f11f060ee147ae2d3ebab7cc4635e",
+        "score_row_sha256": "00f93a9ff33d19a503f00201a864fc430c78b7e8c43d3bab75ea3f7b2933b8b7",
+        "signed_envelope_sha256": "4d5cd8b6e4a69e3ef18c583c3657afbaacc27ef48b0e88401838cf188ceb6be6"
+      },
+      "kind": "agent",
+      "metrics": {
+        "artifact_outcome": 92.24,
+        "competition_eligible": false,
+        "evaluation_tier": "screening",
+        "reliability": 100.0,
+        "trigger_f1": 100.0
+      },
+      "repo": "quantskills/agent-quantspace",
+      "schema": "quantskills.public-score-record.v2",
+      "score_comparability": "publication.v12.13-only",
+      "score_formula": "score-formula.v9",
+      "score_key": "32dd9206aadc4ca8f9cc41395f5012413f32617fc632b26f97e393bfe700b10b",
+      "scores": {
+        "behavior": 93.79,
+        "quality": 58.12,
+        "token": 31.66,
+        "total": 69.34
+      },
+      "security": {
+        "evidence_digest": "8bfa472b3ad12941495533fec1918884e315c55c3e731e8448ea276cd67e247e",
+        "status": "pass_with_warning"
+      },
+      "source_publication": "publication.v12.13.on-demand",
+      "source_request_id": "eeda8f1941ca48598137e546be6f2e8a8a62bfe3a39ea4e8e25c3b526b7f55f8",
+      "usage": {
+        "core_model_calls": 16,
+        "elapsed_ms": 245453,
+        "featured_model_calls": 0,
+        "model_calls": 16,
+        "recovery_model_calls": 0,
+        "token_accounting": "complete",
+        "total_tokens": 421306
+      }
+    },
+    {
+      "asset_id": "agent-cfe-ctd-irr",
+      "category": "09",
+      "commit_sha": "e9dc6f761a32a2213952c6146ce8fb05fed6d9bd",
+      "evaluation_profile": "gpt-6-sol-medium",
+      "evaluation_suite": "0b062aa29a95d0d8ad2208290cb065317ea9803f3fbb6ad43a5016976f940218",
+      "featured": {
+        "affects_total": false,
+        "material_core_regression_count": 0,
+        "reason": null,
+        "score": 84.53,
+        "status": "eligible"
+      },
+      "integrity": {
+        "attestation_key": "6dd5b30718c965368ff61c04c59b9b8804dc7584590c1e9668d6c9b2a970cc61",
+        "attestation_key_id": "lan-signer-2026-08",
+        "attestation_payload_digest": "7d5f33571096f80f453bb7bfa89e5ea6a163f0601fec957432438195f5d6a872",
+        "measurement_digest": "7d5f33571096f80f453bb7bfa89e5ea6a163f0601fec957432438195f5d6a872",
+        "score_row_sha256": "c84aa080381d1981cf6ec2bb80d09f7251e50ae798e6fc8d0704491740c97ada",
+        "signed_envelope_sha256": "11a70b79010d55930cf3a56a9549167dd8fa78637898d78a23bb8d125abcfaaa"
+      },
+      "kind": "agent",
+      "metrics": {
+        "artifact_outcome": 96.47,
+        "competition_eligible": false,
+        "evaluation_tier": "screening",
+        "reliability": 100.0,
+        "trigger_f1": 100.0
+      },
+      "repo": "quantskills/agent-cfe-ctd-irr",
+      "schema": "quantskills.public-score-record.v2",
+      "score_comparability": "publication.v12.13-only",
+      "score_formula": "score-formula.v9",
+      "score_key": "32dd9206aadc4ca8f9cc41395f5012413f32617fc632b26f97e393bfe700b10b",
+      "scores": {
+        "behavior": 97.18,
+        "quality": 71.25,
+        "token": 30.36,
+        "total": 73.99
+      },
+      "security": {
+        "evidence_digest": "f5e78a10001efd415a345821ca8ea51f23783465c33d0ee2902dda3eee31cd9d",
+        "status": "pass_with_warning"
+      },
+      "source_publication": "publication.v12.13.on-demand",
+      "source_request_id": "27968fc6a2890aa4ae77bde99f3af4e7361bac01e37409c2a770680260293c20",
+      "usage": {
+        "core_model_calls": 16,
+        "elapsed_ms": 378156,
+        "featured_model_calls": 3,
+        "model_calls": 19,
+        "recovery_model_calls": 0,
+        "token_accounting": "complete",
+        "total_tokens": 489517
+      }
+    },
+    {
+      "asset_id": "agent-for-liangshuyuan-tasks",
+      "category": "09",
+      "commit_sha": "9fee240cc29e6f0eb96fc8f5b24c2e330450423f",
+      "evaluation_profile": "gpt-6-sol-medium",
+      "evaluation_suite": "0b062aa29a95d0d8ad2208290cb065317ea9803f3fbb6ad43a5016976f940218",
+      "featured": {
+        "affects_total": false,
+        "material_core_regression_count": 0,
+        "reason": "no_measurable_headroom",
+        "score": null,
+        "status": "not_applicable"
+      },
+      "integrity": {
+        "attestation_key": "016a2d155f8039d0514a7690c2f69a9a6d0ffb8049ba29f745096ad8a6a81cc4",
+        "attestation_key_id": "lan-signer-2026-08",
+        "attestation_payload_digest": "4d9e457afe7794523620d113c85411626ff79fe7a2bce1cfb86d5f52b77e7e02",
+        "measurement_digest": "4d9e457afe7794523620d113c85411626ff79fe7a2bce1cfb86d5f52b77e7e02",
+        "score_row_sha256": "47b90dd86b183e874d35c2f010a6e5976f99a4abee9faede2d8c93c001a5dde2",
+        "signed_envelope_sha256": "e0787d08cc20d9b64c1e285fa46ae3d5134643d09041dde3d2264da0fc49ea65"
+      },
+      "kind": "agent",
+      "metrics": {
+        "artifact_outcome": 98.33,
+        "competition_eligible": false,
+        "evaluation_tier": "screening",
+        "reliability": 100.0,
+        "trigger_f1": 100.0
+      },
+      "repo": "quantskills/agent-for-liangshuyuan-tasks",
+      "schema": "quantskills.public-score-record.v2",
+      "score_comparability": "publication.v12.13-only",
+      "score_formula": "score-formula.v9",
+      "score_key": "32dd9206aadc4ca8f9cc41395f5012413f32617fc632b26f97e393bfe700b10b",
+      "scores": {
+        "behavior": 98.66,
+        "quality": 33.75,
+        "token": 30.39,
+        "total": 65.37
+      },
+      "security": {
+        "evidence_digest": "f8370beaca1942ec82eecc1a5549d9ad410ecf87701880feeda733b6d4fb0fc1",
+        "status": "pass_with_warning"
+      },
+      "source_publication": "publication.v12.13.on-demand",
+      "source_request_id": "30c75794c84eab54c5e9051c37a6510f2196afa86272611b66eaf2aeceebb794",
+      "usage": {
+        "core_model_calls": 16,
+        "elapsed_ms": 269125,
+        "featured_model_calls": 0,
+        "model_calls": 16,
+        "recovery_model_calls": 0,
+        "token_accounting": "complete",
+        "total_tokens": 413486
       }
     }
   ],
