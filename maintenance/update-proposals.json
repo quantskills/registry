@@ -2,6 +2,12 @@
   "schema": "quantskills.community-update-proposals.v1",
   "proposals": [
     {
+      "asset_id": "agent-for-liangshuyuan-tasks",
+      "commit_sha": "9fee240cc29e6f0eb96fc8f5b24c2e330450423f",
+      "reason": "changed",
+      "status": "maintainer_review_required"
+    },
+    {
       "asset_id": "agent-investor-roundtable",
       "commit_sha": "a23b630f81981429c76e2c925cac5e74d850c662",
       "reason": "new",
@@ -9,13 +15,19 @@
     },
     {
       "asset_id": "agent-quantspace",
-      "commit_sha": "6019ded4bc8d539f835594c270b2fecaacbd66d9",
+      "commit_sha": "114b2d79c2b369c3ddced28794254332c1efc426",
       "reason": "changed",
       "status": "maintainer_review_required"
     },
     {
       "asset_id": "agent-strategy-red-team",
-      "commit_sha": "bc9a824611ff40d99bde4d35205caeb87e1f021b",
+      "commit_sha": "54577ac7bce8cd028067de95bfe370b12c01804d",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
+      "asset_id": "agent-world-model-scientist",
+      "commit_sha": "719c7d6dc5a77b0bd1c22711f367d048da878956",
       "reason": "new",
       "status": "maintainer_review_required"
     },
@@ -62,6 +74,12 @@
       "status": "maintainer_review_required"
     },
     {
+      "asset_id": "skill-factor-coverage-filter",
+      "commit_sha": "d853fde839660a8d75031c37f43ace5dd01edd16",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
       "asset_id": "skill-factor-health-monitor",
       "commit_sha": "7b00ea3315abc2cb1a0f1e40af859164896613fe",
       "reason": "new",
@@ -87,7 +105,31 @@
     },
     {
       "asset_id": "skill-futures-capacity-boundary",
-      "commit_sha": "172dc3113bea6fd82e5932d3197b484259f90886",
+      "commit_sha": "a7aa8f9057903daa43c08b392c030433c81ac924",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
+      "asset_id": "skill-greedy-kmedoids",
+      "commit_sha": "14507f578544419e124d53c73bd28bd98c0d08c5",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
+      "asset_id": "skill-hdbscan-factor-clustering",
+      "commit_sha": "4eeb656ed99cea8cb4e6c48461e55c06193dac0c",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
+      "asset_id": "skill-hierarchical-average-linkage",
+      "commit_sha": "6b0e33e1ccb21279b49d6dd72a8cb76b91c5c66e",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
+      "asset_id": "skill-kmeans-factor-clustering",
+      "commit_sha": "35d8ec673c02f09840b7605fd3cb1c210e40f0b7",
       "reason": "new",
       "status": "maintainer_review_required"
     },
@@ -143,6 +185,12 @@
       "asset_id": "skill-signal-portfolio-optimize",
       "commit_sha": "1266261f4e3542201f84e389fbc821bc10a43331",
       "reason": "changed",
+      "status": "maintainer_review_required"
+    },
+    {
+      "asset_id": "skill-spectral-clustering",
+      "commit_sha": "175685fab0a5602435eded20259b252845b82283",
+      "reason": "new",
       "status": "maintainer_review_required"
     },
     {
