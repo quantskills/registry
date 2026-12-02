@@ -27,7 +27,7 @@
     },
     {
       "asset_id": "agent-world-model-scientist",
-      "commit_sha": "f190c257e95bc01567b5522514de1658177bee0f",
+      "commit_sha": "719c7d6dc5a77b0bd1c22711f367d048da878956",
       "reason": "new",
       "status": "maintainer_review_required"
     },
