@@ -128,6 +128,18 @@
       "status": "maintainer_review_required"
     },
     {
+      "asset_id": "skill-hierarchical-complete-linkage",
+      "commit_sha": "7d06fdc01a542bab35bf186b020139409856c93e",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
+      "asset_id": "skill-hierarchical-ward",
+      "commit_sha": "17773af8e2377599bba33ddbeb904a5c281719f9",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
       "asset_id": "skill-kmeans-factor-clustering",
       "commit_sha": "35d8ec673c02f09840b7605fd3cb1c210e40f0b7",
       "reason": "new",
@@ -178,6 +190,12 @@
     {
       "asset_id": "skill-q6-risk-budget",
       "commit_sha": "b630712f6b313d6c63113b5b66b372f22ed65334",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
+      "asset_id": "skill-return-curve-similarity",
+      "commit_sha": "e4409b5e2d7d5e65cd7152c70861ff04c25ee2fb",
       "reason": "new",
       "status": "maintainer_review_required"
     },
