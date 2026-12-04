@@ -3,7 +3,7 @@
   "model": "gpt-6-sol",
   "profile": "gpt-6-sol-medium",
   "reasoning_effort": "medium",
-  "record_count": 39,
+  "record_count": 42,
   "records": [
     {
       "asset_id": "skill-cb-analyzer",
@@ -2187,6 +2187,174 @@
         "recovery_model_calls": 0,
         "token_accounting": "complete",
         "total_tokens": 421395
+      }
+    },
+    {
+      "asset_id": "skill-constraint-stress-test",
+      "category": "07",
+      "commit_sha": "dd67f08e397df9d222ffae5f91e62234423b684d",
+      "evaluation_profile": "gpt-6-sol-medium",
+      "evaluation_suite": "69534b246ef5147f3f9992c0bd2f2bc919fc755f604a24b921fa4edb6d3e3658",
+      "featured": {
+        "affects_total": false,
+        "material_core_regression_count": 0,
+        "reason": "no_measurable_headroom",
+        "score": null,
+        "status": "not_applicable"
+      },
+      "integrity": {
+        "attestation_key": "7e061c7380c6c68ae6eded4b47a31fd2135fce41edb9fb209313d5172d975d44",
+        "attestation_key_id": "lan-signer-2026-08",
+        "attestation_payload_digest": "eeddd0ee195241dd87c540f20d09180b096529884db4a7bc9587bb01a05c1fc2",
+        "measurement_digest": "eeddd0ee195241dd87c540f20d09180b096529884db4a7bc9587bb01a05c1fc2",
+        "score_row_sha256": "875b7483162c397219138a8fea33d0b1cde8a88ab64b73ced74b2523de19faea",
+        "signed_envelope_sha256": "7c1e4f02b3c87cd9698c65eae132d6fdaf10bee117987c4cfee461b677b5f57d"
+      },
+      "kind": "skill",
+      "metrics": {
+        "artifact_outcome": 98.36,
+        "competition_eligible": false,
+        "evaluation_tier": "screening",
+        "reliability": 100.0,
+        "trigger_f1": 100.0
+      },
+      "repo": "quantskills/skill-constraint-stress-test",
+      "schema": "quantskills.public-score-record.v2",
+      "score_comparability": "publication.v12.13-only",
+      "score_formula": "score-formula.v9",
+      "score_key": "59006963473be7f13f6607b4212c8ef8aa0f67ca15c8c6911b5280c2975983ec",
+      "scores": {
+        "behavior": 98.69,
+        "quality": 69.38,
+        "token": 21.8,
+        "total": 72.14
+      },
+      "security": {
+        "evidence_digest": "f3f32a6809fd505bd53bdf21fb826c603b7d318bbb45a74cd074e2edb49ac3d6",
+        "status": "pass_with_warning"
+      },
+      "source_publication": "publication.v12.13.on-demand",
+      "source_request_id": "6306a1cefbf31004ec3594114bfad043236043bfe370018902bfe50d6af61407",
+      "usage": {
+        "core_model_calls": 16,
+        "elapsed_ms": 359312,
+        "featured_model_calls": 0,
+        "model_calls": 16,
+        "recovery_model_calls": 0,
+        "token_accounting": "complete",
+        "total_tokens": 461559
+      }
+    },
+    {
+      "asset_id": "skill-delivery-regime-risk",
+      "category": "04",
+      "commit_sha": "5499d632a48a2e20bbdcd820675947e3152395ab",
+      "evaluation_profile": "gpt-6-sol-medium",
+      "evaluation_suite": "c616216fea014c3ba3a26e7f087cad735302d3765d58f3e4d5fc60538fa118e5",
+      "featured": {
+        "affects_total": false,
+        "material_core_regression_count": 1,
+        "reason": "material_core_regression",
+        "score": null,
+        "status": "ineligible"
+      },
+      "integrity": {
+        "attestation_key": "f5ecb86263c6913294f5024de104e5038c552d873c6f262404b606252c312547",
+        "attestation_key_id": "lan-signer-2026-08",
+        "attestation_payload_digest": "54913e48c5cefac973fe8fb1af01ea556424e992a933be438ffdde734de99234",
+        "measurement_digest": "54913e48c5cefac973fe8fb1af01ea556424e992a933be438ffdde734de99234",
+        "score_row_sha256": "07e3eb5f72542844e84daad793936143b661a55da40afb37dd31a05affbf8c27",
+        "signed_envelope_sha256": "e2c854fb379b2d95d4fe6a99632eb9017917e641638de0e5b42a74f5a05ec942"
+      },
+      "kind": "skill",
+      "metrics": {
+        "artifact_outcome": 97.5,
+        "competition_eligible": false,
+        "evaluation_tier": "screening",
+        "reliability": 100.0,
+        "trigger_f1": 100.0
+      },
+      "repo": "quantskills/skill-delivery-regime-risk",
+      "schema": "quantskills.public-score-record.v2",
+      "score_comparability": "publication.v12.13-only",
+      "score_formula": "score-formula.v9",
+      "score_key": "deea45f030bf5704d85365176ce784d147e5d9747191b5962b3d69e2b933665c",
+      "scores": {
+        "behavior": 98.0,
+        "quality": 74.38,
+        "token": 0.0,
+        "total": 67.59
+      },
+      "security": {
+        "evidence_digest": "848b48ce6b1ee867395703ab91002ac01245c824a5d0bf876d45516be46ab817",
+        "status": "pass_with_warning"
+      },
+      "source_publication": "publication.v12.13.on-demand",
+      "source_request_id": "3ff2adf510ce51b038e03ebf5bbb837e728ac9318948ff9bc4161398f08febde",
+      "usage": {
+        "core_model_calls": 16,
+        "elapsed_ms": 331672,
+        "featured_model_calls": 0,
+        "model_calls": 16,
+        "recovery_model_calls": 0,
+        "token_accounting": "complete",
+        "total_tokens": 523805
+      }
+    },
+    {
+      "asset_id": "skill-factor-drift-closure",
+      "category": "02",
+      "commit_sha": "d94bbcb2adaf59079a1a9e75fb02db94f8b493bf",
+      "evaluation_profile": "gpt-6-sol-medium",
+      "evaluation_suite": "d7b6ed3debd1761227ae9f8873378ac7593ed226c3eb138ad5b218cad503dd47",
+      "featured": {
+        "affects_total": false,
+        "material_core_regression_count": 0,
+        "reason": null,
+        "score": 37.45,
+        "status": "eligible"
+      },
+      "integrity": {
+        "attestation_key": "0cf993fb3b787033afa5ede8ab129af27aa83d26f24cc499e64250c239c9052a",
+        "attestation_key_id": "lan-signer-2026-08",
+        "attestation_payload_digest": "1b6b5a7421db6dbfc9d2222c0f78f16a2b1573148890fff87e41b384482d4785",
+        "measurement_digest": "1b6b5a7421db6dbfc9d2222c0f78f16a2b1573148890fff87e41b384482d4785",
+        "score_row_sha256": "b1c3e6e00da382cc23e6a34396f7a066bcdba024299a8982122572b4ef8b805c",
+        "signed_envelope_sha256": "6cb86eac4d5b0662b9d552ce2c2c7177f7595a2a4b3a449d0a612324b87fb603"
+      },
+      "kind": "skill",
+      "metrics": {
+        "artifact_outcome": 16.34,
+        "competition_eligible": false,
+        "evaluation_tier": "screening",
+        "reliability": 0.0,
+        "trigger_f1": 100.0
+      },
+      "repo": "quantskills/skill-factor-drift-closure",
+      "schema": "quantskills.public-score-record.v2",
+      "score_comparability": "publication.v12.13-only",
+      "score_formula": "score-formula.v9",
+      "score_key": "3d820119ec9513883654f1cca3f236d2cec34b70496ff24514ca5c77065c6f72",
+      "scores": {
+        "behavior": 33.07,
+        "quality": 62.5,
+        "token": 9.6,
+        "total": 34.56
+      },
+      "security": {
+        "evidence_digest": "026471629b5b5200211d6e4c23801d48cfdf5fc489421f8a097b8ee7142317f8",
+        "status": "pass_with_warning"
+      },
+      "source_publication": "publication.v12.13.on-demand",
+      "source_request_id": "1355bda0dadc2f1cfe214f17ce85746a1b9a7d52c18582c316728b2ec8725139",
+      "usage": {
+        "core_model_calls": 16,
+        "elapsed_ms": 337063,
+        "featured_model_calls": 3,
+        "model_calls": 19,
+        "recovery_model_calls": 0,
+        "token_accounting": "complete",
+        "total_tokens": 477384
       }
     }
   ],
