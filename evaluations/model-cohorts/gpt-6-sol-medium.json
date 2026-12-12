@@ -3,7 +3,7 @@
   "model": "gpt-6-sol",
   "profile": "gpt-6-sol-medium",
   "reasoning_effort": "medium",
-  "record_count": 46,
+  "record_count": 49,
   "records": [
     {
       "asset_id": "skill-cb-analyzer",
@@ -2579,6 +2579,174 @@
         "recovery_model_calls": 0,
         "token_accounting": "complete",
         "total_tokens": 491290
+      }
+    },
+    {
+      "asset_id": "skill-alpha-a3-streak-leader-relay",
+      "category": "02",
+      "commit_sha": "957070922d101fe4a0f2742bf91cd631df4a031b",
+      "evaluation_profile": "gpt-6-sol-medium",
+      "evaluation_suite": "d7b6ed3debd1761227ae9f8873378ac7593ed226c3eb138ad5b218cad503dd47",
+      "featured": {
+        "affects_total": false,
+        "material_core_regression_count": 1,
+        "reason": "material_core_regression",
+        "score": null,
+        "status": "ineligible"
+      },
+      "integrity": {
+        "attestation_key": "c28332edbb9443206fbc5bcc894326100467ef43246a0dff1d5320e4adae16a7",
+        "attestation_key_id": "lan-signer-2026-08",
+        "attestation_payload_digest": "13c6a073b6a78324e2f76037225f4550ea5ecdea58b00239ce3af08a7c8249c8",
+        "measurement_digest": "13c6a073b6a78324e2f76037225f4550ea5ecdea58b00239ce3af08a7c8249c8",
+        "score_row_sha256": "6aeba193c68aa1847c0abcc80d3eabb6651399754674c7cff57196c79807ec39",
+        "signed_envelope_sha256": "9a09bc58c9bee31514176370b188448d50611406da3e536659c4418295bd7031"
+      },
+      "kind": "skill",
+      "metrics": {
+        "artifact_outcome": 26.94,
+        "competition_eligible": false,
+        "evaluation_tier": "screening",
+        "reliability": 25.0,
+        "trigger_f1": 100.0
+      },
+      "repo": "quantskills/skill-alpha-a3-streak-leader-relay",
+      "schema": "quantskills.public-score-record.v2",
+      "score_comparability": "publication.v12.13-only",
+      "score_formula": "score-formula.v9",
+      "score_key": "3d820119ec9513883654f1cca3f236d2cec34b70496ff24514ca5c77065c6f72",
+      "scores": {
+        "behavior": 41.55,
+        "quality": 45.62,
+        "token": 9.35,
+        "total": 34.52
+      },
+      "security": {
+        "evidence_digest": "a6b42b7983c1d705879b1e2e87742d83d95734f5b352e142042606d07b753e7d",
+        "status": "pass_with_warning"
+      },
+      "source_publication": "publication.v12.13.on-demand",
+      "source_request_id": "2db3577baa17cec5b7cbe1f6b52f05939d5a72c078f98da696b073e07a5b0ce4",
+      "usage": {
+        "core_model_calls": 16,
+        "elapsed_ms": 293828,
+        "featured_model_calls": 0,
+        "model_calls": 16,
+        "recovery_model_calls": 0,
+        "token_accounting": "complete",
+        "total_tokens": 399991
+      }
+    },
+    {
+      "asset_id": "skill-alpha-f1-position-change",
+      "category": "02",
+      "commit_sha": "1c1abb11d45831d35ab4f27d7b0ccc6df706e21e",
+      "evaluation_profile": "gpt-6-sol-medium",
+      "evaluation_suite": "d7b6ed3debd1761227ae9f8873378ac7593ed226c3eb138ad5b218cad503dd47",
+      "featured": {
+        "affects_total": false,
+        "material_core_regression_count": 0,
+        "reason": null,
+        "score": 64.87,
+        "status": "eligible"
+      },
+      "integrity": {
+        "attestation_key": "06b22d4474314be41f0ff7d4a5dacd51a7648f81f697c5bc12878494bfbefff5",
+        "attestation_key_id": "lan-signer-2026-08",
+        "attestation_payload_digest": "f06de78b118b4184ebb39634c09e7bbe26b4ba7d2518be19ab64137d033a2bff",
+        "measurement_digest": "f06de78b118b4184ebb39634c09e7bbe26b4ba7d2518be19ab64137d033a2bff",
+        "score_row_sha256": "f73ba1c5d3b061c029849fd20f430230078c508eaa9431fd866b2d877863ef27",
+        "signed_envelope_sha256": "eaae7e38f8facbbef6cc268f687e7d4bd3da8d670ee7b84fa9829c2ee20fcb93"
+      },
+      "kind": "skill",
+      "metrics": {
+        "artifact_outcome": 26.88,
+        "competition_eligible": false,
+        "evaluation_tier": "screening",
+        "reliability": 25.0,
+        "trigger_f1": 100.0
+      },
+      "repo": "quantskills/skill-alpha-f1-position-change",
+      "schema": "quantskills.public-score-record.v2",
+      "score_comparability": "publication.v12.13-only",
+      "score_formula": "score-formula.v9",
+      "score_key": "3d820119ec9513883654f1cca3f236d2cec34b70496ff24514ca5c77065c6f72",
+      "scores": {
+        "behavior": 41.5,
+        "quality": 60.0,
+        "token": 9.08,
+        "total": 38.02
+      },
+      "security": {
+        "evidence_digest": "5dc248b4468662cdc2471050d19bdf6c71336e0648beb07b54bf3085d2c0b803",
+        "status": "pass_with_warning"
+      },
+      "source_publication": "publication.v12.13.on-demand",
+      "source_request_id": "584e23ee2549095f1585536cf5be6638baf8aa185e6d44203b798a7efaf0dba9",
+      "usage": {
+        "core_model_calls": 16,
+        "elapsed_ms": 352672,
+        "featured_model_calls": 3,
+        "model_calls": 19,
+        "recovery_model_calls": 0,
+        "token_accounting": "complete",
+        "total_tokens": 481241
+      }
+    },
+    {
+      "asset_id": "skill-alpha-f5-member-position-concentration",
+      "category": "02",
+      "commit_sha": "4053d3fee9db12aecf85bd167ac428123eed6ae7",
+      "evaluation_profile": "gpt-6-sol-medium",
+      "evaluation_suite": "d7b6ed3debd1761227ae9f8873378ac7593ed226c3eb138ad5b218cad503dd47",
+      "featured": {
+        "affects_total": false,
+        "material_core_regression_count": 0,
+        "reason": null,
+        "score": 21.84,
+        "status": "eligible"
+      },
+      "integrity": {
+        "attestation_key": "6faa4d879b7f5fc4bf85d06e556598a285998262b1bb2ca280cdec88b35b0cc3",
+        "attestation_key_id": "lan-signer-2026-08",
+        "attestation_payload_digest": "cf58e66bb37f6eae4a13f46714ef6ca6c4b86dd675b12b39c1884c0da7b661cf",
+        "measurement_digest": "cf58e66bb37f6eae4a13f46714ef6ca6c4b86dd675b12b39c1884c0da7b661cf",
+        "score_row_sha256": "9c5854790d1de2398caf0f37d66383f53f3aa541072457135d66310a6f9c6d31",
+        "signed_envelope_sha256": "210ab642cbfbff1c10148fe167fb8bc76b3fa6d68d640d609131c575e50779d2"
+      },
+      "kind": "skill",
+      "metrics": {
+        "artifact_outcome": 25.86,
+        "competition_eligible": false,
+        "evaluation_tier": "screening",
+        "reliability": 25.0,
+        "trigger_f1": 100.0
+      },
+      "repo": "quantskills/skill-alpha-f5-member-position-concentration",
+      "schema": "quantskills.public-score-record.v2",
+      "score_comparability": "publication.v12.13-only",
+      "score_formula": "score-formula.v9",
+      "score_key": "3d820119ec9513883654f1cca3f236d2cec34b70496ff24514ca5c77065c6f72",
+      "scores": {
+        "behavior": 40.69,
+        "quality": 40.62,
+        "token": 10.02,
+        "total": 33.01
+      },
+      "security": {
+        "evidence_digest": "2ac0a7b46db887dcdfa7c1284f26eb2778d97d46d0eaf9b6017142ffa721299a",
+        "status": "pass_with_warning"
+      },
+      "source_publication": "publication.v12.13.on-demand",
+      "source_request_id": "7e8a1f250131d41c6be642356a7cccdb72e93bd5296bf79dc506f8b7cf855915",
+      "usage": {
+        "core_model_calls": 16,
+        "elapsed_ms": 353047,
+        "featured_model_calls": 3,
+        "model_calls": 19,
+        "recovery_model_calls": 0,
+        "token_accounting": "complete",
+        "total_tokens": 466979
       }
     }
   ],
