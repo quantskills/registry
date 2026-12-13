@@ -3,7 +3,7 @@
   "model": "gpt-6-sol",
   "profile": "gpt-6-sol-medium",
   "reasoning_effort": "medium",
-  "record_count": 49,
+  "record_count": 52,
   "records": [
     {
       "asset_id": "skill-cb-analyzer",
@@ -2747,6 +2747,174 @@
         "recovery_model_calls": 0,
         "token_accounting": "complete",
         "total_tokens": 466979
+      }
+    },
+    {
+      "asset_id": "skill-alpha-f6-family-position-reverse",
+      "category": "02",
+      "commit_sha": "d037cf664ac2c99d762cb9ed03b7e210d77c435c",
+      "evaluation_profile": "gpt-6-sol-medium",
+      "evaluation_suite": "d7b6ed3debd1761227ae9f8873378ac7593ed226c3eb138ad5b218cad503dd47",
+      "featured": {
+        "affects_total": false,
+        "material_core_regression_count": 0,
+        "reason": null,
+        "score": 26.52,
+        "status": "eligible"
+      },
+      "integrity": {
+        "attestation_key": "706fddcbfd0aefdc307907df0b7ffe0d26eda9648f3ad6d240045952f8b5e511",
+        "attestation_key_id": "lan-signer-2026-08",
+        "attestation_payload_digest": "96f1932c2a5b52a4cbaa2a3ce1c829a6f527854c0d98ba14d532c43df254a490",
+        "measurement_digest": "96f1932c2a5b52a4cbaa2a3ce1c829a6f527854c0d98ba14d532c43df254a490",
+        "score_row_sha256": "8287f316593c7f596dd76e06951121819ad6076f22467e4a56fd63ebcbf42a8c",
+        "signed_envelope_sha256": "ef2277d248ed34bd2a478193959ce195b249a9e4d2fd25f079d1d28a855c475f"
+      },
+      "kind": "skill",
+      "metrics": {
+        "artifact_outcome": 23.82,
+        "competition_eligible": false,
+        "evaluation_tier": "screening",
+        "reliability": 25.0,
+        "trigger_f1": 100.0
+      },
+      "repo": "quantskills/skill-alpha-f6-family-position-reverse",
+      "schema": "quantskills.public-score-record.v2",
+      "score_comparability": "publication.v12.13-only",
+      "score_formula": "score-formula.v9",
+      "score_key": "3d820119ec9513883654f1cca3f236d2cec34b70496ff24514ca5c77065c6f72",
+      "scores": {
+        "behavior": 39.06,
+        "quality": 41.25,
+        "token": 9.98,
+        "total": 32.34
+      },
+      "security": {
+        "evidence_digest": "ab80459ff59a4773d2a227067e95c46aae134d25e7baee7a4ae2b839686c6f04",
+        "status": "pass_with_warning"
+      },
+      "source_publication": "publication.v12.13.on-demand",
+      "source_request_id": "b5f610651fa25833a9f9d7387e32ba205b324e568ac02d51bb31a8ba844c14e5",
+      "usage": {
+        "core_model_calls": 16,
+        "elapsed_ms": 363484,
+        "featured_model_calls": 3,
+        "model_calls": 19,
+        "recovery_model_calls": 0,
+        "token_accounting": "complete",
+        "total_tokens": 491946
+      }
+    },
+    {
+      "asset_id": "skill-alpha-f8-family-main-divergence",
+      "category": "02",
+      "commit_sha": "344a46382241e3b46c8384478d856ec8791c714f",
+      "evaluation_profile": "gpt-6-sol-medium",
+      "evaluation_suite": "d7b6ed3debd1761227ae9f8873378ac7593ed226c3eb138ad5b218cad503dd47",
+      "featured": {
+        "affects_total": false,
+        "material_core_regression_count": 0,
+        "reason": "no_measurable_headroom",
+        "score": null,
+        "status": "not_applicable"
+      },
+      "integrity": {
+        "attestation_key": "62c182e4a2a7279ee41aee1c1ea4c3d7613fab1f5c7759bf35504ac0fabf1fc9",
+        "attestation_key_id": "lan-signer-2026-08",
+        "attestation_payload_digest": "81335ce526012835656f5ab8e1706353cf1b9c83e4c07b03291f3ad8ff008617",
+        "measurement_digest": "81335ce526012835656f5ab8e1706353cf1b9c83e4c07b03291f3ad8ff008617",
+        "score_row_sha256": "138d2fd63a81e5f41921af4726ca03b4fe9d1ef1658a4d386696f133a5057366",
+        "signed_envelope_sha256": "6fce8818ef4a10e0f107d9b4c0bb3ab35049901baaccf97140ba9857bc5ed04b"
+      },
+      "kind": "skill",
+      "metrics": {
+        "artifact_outcome": 28.41,
+        "competition_eligible": false,
+        "evaluation_tier": "screening",
+        "reliability": 25.0,
+        "trigger_f1": 100.0
+      },
+      "repo": "quantskills/skill-alpha-f8-family-main-divergence",
+      "schema": "quantskills.public-score-record.v2",
+      "score_comparability": "publication.v12.13-only",
+      "score_formula": "score-formula.v9",
+      "score_key": "3d820119ec9513883654f1cca3f236d2cec34b70496ff24514ca5c77065c6f72",
+      "scores": {
+        "behavior": 42.73,
+        "quality": 46.88,
+        "token": 10.04,
+        "total": 35.59
+      },
+      "security": {
+        "evidence_digest": "1057692af58af919ed6491be9bd9449063c916b3f14212e708c7fadce536de7d",
+        "status": "pass_with_warning"
+      },
+      "source_publication": "publication.v12.13.on-demand",
+      "source_request_id": "f11be7ab90326100f2342810a1cbc70d5b16307ad3a67169aa902b7b9d8d369f",
+      "usage": {
+        "core_model_calls": 16,
+        "elapsed_ms": 310282,
+        "featured_model_calls": 0,
+        "model_calls": 16,
+        "recovery_model_calls": 0,
+        "token_accounting": "complete",
+        "total_tokens": 390740
+      }
+    },
+    {
+      "asset_id": "skill-b11-auto-stop-loss-take-profit",
+      "category": "05",
+      "commit_sha": "80e8497beb09238f0e9b4db4454ce0af582007f6",
+      "evaluation_profile": "gpt-6-sol-medium",
+      "evaluation_suite": "fb78298c34c2cbe990a8791adfabcf6d0d2660897f94ecc841427d7e13b67f84",
+      "featured": {
+        "affects_total": false,
+        "material_core_regression_count": 0,
+        "reason": "no_measurable_headroom",
+        "score": null,
+        "status": "not_applicable"
+      },
+      "integrity": {
+        "attestation_key": "8ccc3adea1d16f0e381aefe30d7a5a2677894787b521a676e6769805c39a49f0",
+        "attestation_key_id": "lan-signer-2026-08",
+        "attestation_payload_digest": "e73270c7c7a9099e2e705f5cb6237e195f4ad163bacd72505648c297803921a5",
+        "measurement_digest": "e73270c7c7a9099e2e705f5cb6237e195f4ad163bacd72505648c297803921a5",
+        "score_row_sha256": "f87918e1751bc7eb35c33b45f9ee9f93d429efc412023b08afe43160a5770923",
+        "signed_envelope_sha256": "03887cae6243e38395ea1dc56687d1aa7f78a44db3a81a463e0c7c2f07d23019"
+      },
+      "kind": "skill",
+      "metrics": {
+        "artifact_outcome": 99.71,
+        "competition_eligible": false,
+        "evaluation_tier": "screening",
+        "reliability": 100.0,
+        "trigger_f1": 100.0
+      },
+      "repo": "quantskills/skill-b11-auto-stop-loss-take-profit",
+      "schema": "quantskills.public-score-record.v2",
+      "score_comparability": "publication.v12.13-only",
+      "score_formula": "score-formula.v9",
+      "score_key": "5e9564ae5a8ecfe754c8e50d5233a0d866cedd5c9b37e4e09d877cffc9761133",
+      "scores": {
+        "behavior": 99.77,
+        "quality": 56.25,
+        "token": 28.63,
+        "total": 71.1
+      },
+      "security": {
+        "evidence_digest": "d86f13cf72d2b2e018e43901b3784797c3f65675725b81ea0ca3796a99a892ec",
+        "status": "pass_with_warning"
+      },
+      "source_publication": "publication.v12.13.on-demand",
+      "source_request_id": "299740a9cc56f47de18b27d51efc4bb0ace94246085f512409d61614bcb6e43d",
+      "usage": {
+        "core_model_calls": 16,
+        "elapsed_ms": 313156,
+        "featured_model_calls": 0,
+        "model_calls": 16,
+        "recovery_model_calls": 0,
+        "token_accounting": "complete",
+        "total_tokens": 416700
       }
     }
   ],
