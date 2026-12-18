@@ -218,6 +218,12 @@
       "status": "maintainer_review_required"
     },
     {
+      "asset_id": "skill-consensus-factor-clustering",
+      "commit_sha": "5f9e1859854706158f08e199c6899af80b177ddf",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
       "asset_id": "skill-constraint-stress-test",
       "commit_sha": "f89db0f0fec254465068b4b08944ac6d73c48cf9",
       "reason": "changed",
@@ -464,6 +470,12 @@
       "status": "maintainer_review_required"
     },
     {
+      "asset_id": "skill-large-pool-factor-clustering",
+      "commit_sha": "17c6b669b2681f8058cdbd197d35d87593465e58",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
       "asset_id": "skill-lhb-seat-classifier",
       "commit_sha": "ad3ba733db29c25a5757f247ba4a28f9ba692a1b",
       "reason": "new",
@@ -616,6 +628,12 @@
     {
       "asset_id": "skill-market-moving-average-width-scanning",
       "commit_sha": "bbf4e3faffb011a9c090f4fbb8154a57292bcffc",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
+      "asset_id": "skill-markov-factor-clustering",
+      "commit_sha": "b722a80dac1ad8ac3b3b2fdf345285b73d734b17",
       "reason": "new",
       "status": "maintainer_review_required"
     },
