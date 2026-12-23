@@ -7,7 +7,7 @@
 **Creator / Maintainer**: [`abgyjaguo`](https://github.com/abgyjaguo)
 
 <p align="center">
-  <img alt="public assets" src="https://img.shields.io/badge/public_assets-304-blue">
+  <img alt="public assets" src="https://img.shields.io/badge/public_assets-306-blue">
   <img alt="health checks" src="https://img.shields.io/badge/health_checks-8-brightgreen">
   <img alt="validation levels" src="https://img.shields.io/badge/validation-L1%20%7C%20L2%20%7C%20L3-orange">
   <img alt="nightly scan" src="https://img.shields.io/badge/nightly_scan-00%3A30_UTC%2B8-9cf">
@@ -117,7 +117,7 @@ These generated outputs are owned by `build_registry.py` — **do not edit by ha
 ## 📊 Current Snapshot
 
 <!-- registry-snapshot:start -->
-Catalog snapshot: `sha256:c1ddb1314a5e7bd96ab066aff3515ae29374af61916c063ade0c0b99ed3eeafd`; public assets: 304.
+Catalog snapshot: `sha256:9f64aaf9166708e2faeb2cdd2d9be5f37b6b7b6e42da12e32967686c0070e84d`; public assets: 306.
 <!-- registry-snapshot:end -->
 
 > This snapshot changes with every nightly scan — [INDEX.md](INDEX.md) / [registry.json](registry.json) are the live sources of truth.

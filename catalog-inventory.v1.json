@@ -93,12 +93,12 @@
     },
     {
       "declaration": {
-        "file": "SKILL.md",
-        "url": "https://github.com/agent-earnings-surprise-hunter/blob/bf67b17cacbe28c4c8609ab38d1066c13d93226a/SKILL.md"
+        "file": "AGENTS.md",
+        "url": "https://github.com/quantskills/agent-earnings-surprise-hunter/blob/85ff320f9377bf947e960c1df85c9b749feb217a/AGENTS.md"
       },
       "default_branch": "main",
-      "description": "财报季 Surprise/暴雷猎手 Agent。获取财报预告、一致预期、审计意见，计算偏离度并生成分析报告。支持A股/港股/美股。",
-      "head_sha": "bf67b17cacbe28c4c8609ab38d1066c13d93226a",
+      "description": "Analyze earnings forecasts, consensus expectations, and audit opinions for A-share, Hong Kong, and US companies. Use for research reports only; do not place trades or present results as investment advice.",
+      "head_sha": "85ff320f9377bf947e960c1df85c9b749feb217a",
       "name": "agent-earnings-surprise-hunter",
       "topics": []
     },
@@ -253,11 +253,11 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "AGENTS.md",
-        "url": "https://github.com/quantskills/agent-world-model-scientist/blob/719c7d6dc5a77b0bd1c22711f367d048da878956/AGENTS.md"
+        "url": "https://github.com/quantskills/agent-world-model-scientist/blob/2229ea84189f505e0390686f213fd01ef08539d0/AGENTS.md"
       },
       "default_branch": "main",
       "description": "A recursive self-improving (RSI) cross-market causal world model scientist agent for US equities, commodities, and China A-shares powered by PandaData. Every trading day it emits falsifiable probabilistic forecasts from an executable Structural Causal Model (SCM), computes information and structural surprise post-close, attributes error to specific causal edges, and triggers MDL-governed causal graph reconstruction under purged walk-forward validation.",
-      "head_sha": "719c7d6dc5a77b0bd1c22711f367d048da878956",
+      "head_sha": "2229ea84189f505e0390686f213fd01ef08539d0",
       "name": "agent-world-model-scientist",
       "topics": []
     },
@@ -343,11 +343,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-a1-lhb-tracking/blob/55142304b4b2dd40f436e5736e6285b8a8e90c99/SKILL.md"
+        "url": "https://github.com/quantskills/skill-a1-lhb-tracking/blob/ed912219c51c6c9e9ba03c71d53b6eb726e77d6d/SKILL.md"
       },
       "default_branch": "main",
       "description": "A股龙虎榜席位追踪因子开发、校验和回测 skill，基于 pandadata 龙虎榜、行情和交易日历数据生成事件驱动排序分数。Use when an agent needs to build, validate, explain, or backtest an A-share LHB event-driven alpha factor with IC, Rank IC, look-ahead checks, and QuantFlow review materials.",
-      "head_sha": "55142304b4b2dd40f436e5736e6285b8a8e90c99",
+      "head_sha": "ed912219c51c6c9e9ba03c71d53b6eb726e77d6d",
       "name": "skill-a1-lhb-tracking",
       "topics": []
     },
@@ -626,7 +626,7 @@
         "url": "https://github.com/quantskills/skill-brinson-performance-attribution/blob/08b2be7386c49c640d974ef41dc4c5478288f201/SKILL.md"
       },
       "default_branch": "main",
-      "description": "Brinson-Fachler / BHB sector attribution with interaction, concentration (HHI), top contributors, and optional Carino multi-period linking. Use to explain active return as allocation vs selection.\n",
+      "description": "Brinson-Fachler / BHB sector attribution with interaction, concentration (HHI), top contributors, and optional Carino multi-period linking. Use to explain active return as allocation vs selection.",
       "head_sha": "08b2be7386c49c640d974ef41dc4c5478288f201",
       "name": "skill-brinson-performance-attribution",
       "topics": []
@@ -836,11 +836,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-dalio-all-weather/blob/66767ac5e4dda46d88fe9be9e5ae1dc62c705ecd/SKILL.md"
+        "url": "https://github.com/quantskills/skill-dalio-all-weather/blob/a4806d9bbee41bfb4d4f958a69931808b28f809f/SKILL.md"
       },
       "default_branch": "main",
       "description": "Build and audit reproducible, research-only A-share All Weather allocations with PandaData, growth-inflation regimes, inverse-volatility risk budgets, quarterly backtests, and risk-contribution diagnostics. Use for current allocations, regime analysis, allocation backtests, or methodology reviews.",
-      "head_sha": "66767ac5e4dda46d88fe9be9e5ae1dc62c705ecd",
+      "head_sha": "a4806d9bbee41bfb4d4f958a69931808b28f809f",
       "name": "skill-dalio-all-weather",
       "topics": []
     },
@@ -904,11 +904,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-dl-autoencoder-anomaly/blob/e9df0dc55a6184ed4a637c7a970d528dcc861405/SKILL.md"
+        "url": "https://github.com/quantskills/skill-dl-autoencoder-anomaly/blob/5c56b45a5065bcee586cea6711027d8c7fb4457c/SKILL.md"
       },
       "default_branch": "main",
-      "description": "深度自编码器无监督异常检测：每日盘后对沪深300成分股用最近60日窗口重训一个MLP自编码器，输出T日重建误差Top-10异常股（CSV + Markdown）。",
-      "head_sha": "e9df0dc55a6184ed4a637c7a970d528dcc861405",
+      "description": "深度自编码器无监督异常检测 —— 用户问「今天哪些股票走势最异常」「沪深300 异常股」「AE 跑一下」「找不像自己往常样子的股票」类问题时触发。对沪深300成分股用最近60日窗口重训一个MLP自编码器，输出T日重建误差Top-10异常股，按「样式② 结构化播报」呈现。",
+      "head_sha": "5c56b45a5065bcee586cea6711027d8c7fb4457c",
       "name": "skill-dl-autoencoder-anomaly",
       "topics": []
     },
@@ -926,7 +926,7 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/skill-dl-tcn-shortterm/blob/9ddd4f08a560b13fd3f4af2c066e4b255bbee653/SKILL.md"
+        "url": "https://github.com/quantskills/skill-dl-tcn-shortterm/blob/9ddd4f08a560b13fd3f4af2c066e4b255bbee653/SKILL.md"
       },
       "default_branch": "main",
       "description": "Agent-neutral causal TCN research skill for 1-5 day cross-sectional signals from financial minute bars",
@@ -1027,11 +1027,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-etf-flow-radar/blob/c5841918a48d8beb24434454526cdc93839de753/SKILL.md"
+        "url": "https://github.com/quantskills/skill-etf-flow-radar/blob/2beecf06d714715bd40972bb9717e3b60cbf3f2b/SKILL.md"
       },
       "default_branch": "main",
-      "description": "",
-      "head_sha": "c5841918a48d8beb24434454526cdc93839de753",
+      "description": "每日盘后 ETF 资金流雷达 —— 用户问「今天/最近 ETF 有什么异动」「ETF 资金流看下」「哪些 ETF 在被大量申购/赎回」「ETF 净申赎异动」类问题时触发。扫描主流权益 ETF，输出三类信号（净申赎异动 / 折溢价背离 / 连续多日大额同向），以「样式② 结构化播报」呈现给用户。",
+      "head_sha": "2beecf06d714715bd40972bb9717e3b60cbf3f2b",
       "name": "skill-etf-flow-radar",
       "topics": []
     },
@@ -1276,11 +1276,11 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-factor-model-factorvae/blob/e4fbc31a7c83de7d2cc76bf9016a87638d0b1b00/SKILL.md"
+        "url": "https://github.com/quantskills/skill-factor-model-factorvae/blob/3fe1e59c54671af3a1fb78b30ef4c90a7c1c64b6/SKILL.md"
       },
       "default_branch": "main",
       "description": "Use when training a standalone cross-sectional stock model that synthesizes a user-supplied multi-factor panel into portable ranking signals with validation-based checkpoint selection.",
-      "head_sha": "e4fbc31a7c83de7d2cc76bf9016a87638d0b1b00",
+      "head_sha": "3fe1e59c54671af3a1fb78b30ef4c90a7c1c64b6",
       "name": "skill-factor-model-factorvae",
       "topics": []
     },
@@ -1288,11 +1288,11 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-factor-model-tra/blob/47ee2bc9921d83000ed0b7edafa16a7e6247c1df/SKILL.md"
+        "url": "https://github.com/quantskills/skill-factor-model-tra/blob/6afa2617e0fee83458936333b5e04c9e750c5e3f/SKILL.md"
       },
       "default_branch": "main",
       "description": "Use when training a standalone cross-sectional stock model that synthesizes a user-supplied multi-factor panel into portable ranking signals with validation-based checkpoint selection.",
-      "head_sha": "47ee2bc9921d83000ed0b7edafa16a7e6247c1df",
+      "head_sha": "6afa2617e0fee83458936333b5e04c9e750c5e3f",
       "name": "skill-factor-model-tra",
       "topics": []
     },
@@ -1602,11 +1602,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-graham-netnet-screener/blob/9ff13122b89dfe4dd560663222cf3b69cff8394b/SKILL.md"
+        "url": "https://github.com/quantskills/skill-graham-netnet-screener/blob/4727e08ac0563793cc4fc73ea7370f135deaa121/SKILL.md"
       },
       "default_branch": "main",
-      "description": "",
-      "head_sha": "9ff13122b89dfe4dd560663222cf3b69cff8394b",
+      "description": "当需要开发、计算、验证 Graham 净净营运资本(NCAV) 因子时，使用此 skill。适用于 A 股全市场深度价值筛选，排除银行/房地产/非银金融，计算 NCAV 折价因子并生成 buy/sell/hold 信号。",
+      "head_sha": "4727e08ac0563793cc4fc73ea7370f135deaa121",
       "name": "skill-graham-netnet-screener",
       "topics": []
     },
@@ -1739,11 +1739,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-hk-us-fundamental-factor/blob/612027ff14cd0aefd0027f4f322af4907d68de3c/SKILL.md"
+        "url": "https://github.com/quantskills/skill-hk-us-fundamental-factor/blob/a683f160fad97d012d2ef8221005e7a3d7c34352/SKILL.md"
       },
       "default_branch": "main",
-      "description": "",
-      "head_sha": "612027ff14cd0aefd0027f4f322af4907d68de3c",
+      "description": "Build, standardize, compare, and validate multi-factor fundamental panels for Hong Kong and US equities from PandaAI operating, market-financial, industry-median, price-volume, and financial-statement APIs. Use for quality, value, growth, momentum, low-risk, composite-score, percentile-rank, or cross-market stock-screening tasks.",
+      "head_sha": "a683f160fad97d012d2ef8221005e7a3d7c34352",
       "name": "skill-hk-us-fundamental-factor",
       "topics": []
     },
@@ -1761,11 +1761,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-hk-us-institutional-concentration/blob/1e68ec5b50d6fb6158afd9899923e7c7fb9a34ae/SKILL.md"
+        "url": "https://github.com/quantskills/skill-hk-us-institutional-concentration/blob/0b532df139269e4cb7ef76c002f8002e3950b2e2/SKILL.md"
       },
       "default_branch": "main",
-      "description": "港美股机构持股集中度分析 / HK-US institutional ownership concentration analysis",
-      "head_sha": "1e68ec5b50d6fb6158afd9899923e7c7fb9a34ae",
+      "description": "Build, compare, and validate institutional ownership structure panels for Hong Kong and US equities with PandaAI investor concentration, ranking, and shareholder-report APIs. Use for ownership breadth, top-holder dominance, HHI, controlling-holder risk, evidence confidence, or within-market institutional ownership screening.",
+      "head_sha": "0b532df139269e4cb7ef76c002f8002e3950b2e2",
       "name": "skill-hk-us-institutional-concentration",
       "topics": []
     },
@@ -2356,12 +2356,12 @@
     },
     {
       "declaration": {
-        "file": "skill-microstructure-vwap-deviation/SKILL.md",
-        "url": "https://github.com/quantskills/skill-microstructure-vwap-deviation/blob/c0c0f4a72b99e00e26201c8c9cc4de50f7e86ffb/skill-microstructure-vwap-deviation/SKILL.md"
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-microstructure-vwap-deviation/blob/2cc543f66d1a8104a0ce74e05ac3b8986aefdae7/SKILL.md"
       },
       "default_branch": "main",
-      "description": "基于vwap偏离的均值回归交易",
-      "head_sha": "c0c0f4a72b99e00e26201c8c9cc4de50f7e86ffb",
+      "description": "Research minute-bar VWAP-deviation signals and auditable futures validation. Use for offline signal research, backtests, execution-cost modelling, and trade-result review; do not place trades or present results as investment advice.",
+      "head_sha": "2cc543f66d1a8104a0ce74e05ac3b8986aefdae7",
       "name": "skill-microstructure-vwap-deviation",
       "topics": []
     },
@@ -2390,11 +2390,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-ml-purged-cv/blob/362893c4ae20edf62836670eee753baa67490e2e/SKILL.md"
+        "url": "https://github.com/quantskills/skill-ml-purged-cv/blob/43d6739e79c108b1cc24e19d86b99f37e427386e/SKILL.md"
       },
       "default_branch": "main",
-      "description": "",
-      "head_sha": "362893c4ae20edf62836670eee753baa67490e2e",
+      "description": "审计任意金融特征、可训练时序模型或候选策略收益，并执行防泄漏的 Purged K-Fold、Embargo、CPCV、Causal Walk-Forward、PBO、DSR、Governed Holdout 与 Temporal Forward Evidence。用于检查未来函数、信息区间重叠、特征可用时间和血缘、Fold-Local 预处理、CPCV Path 稳健性、策略选择过拟合、预测是否在标签成熟前登记，以及在接受金融模型或策略前生成结构化验证证据。",
+      "head_sha": "43d6739e79c108b1cc24e19d86b99f37e427386e",
       "name": "skill-ml-purged-cv",
       "topics": []
     },
@@ -2402,11 +2402,11 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-model-doubleadapt/blob/3ab484a6dc614e67ece1c8dd5f527176231e8010/SKILL.md"
+        "url": "https://github.com/quantskills/skill-model-doubleadapt/blob/1fe5a0e2d75c96dfcb8bea797dcb965d58404701/SKILL.md"
       },
       "default_branch": "main",
       "description": "Use when training a standalone DoubleAdapt cross-sectional stock model on a user-supplied multi-factor panel, adapting features and labels through Support/Query updates and exporting portable stock signals.",
-      "head_sha": "3ab484a6dc614e67ece1c8dd5f527176231e8010",
+      "head_sha": "1fe5a0e2d75c96dfcb8bea797dcb965d58404701",
       "name": "skill-model-doubleadapt",
       "topics": []
     },
@@ -2437,11 +2437,11 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-model-stockmamba/blob/bbd3c92f64fe9a50ab3fad6644cdff9225bbae33/SKILL.md"
+        "url": "https://github.com/quantskills/skill-model-stockmamba/blob/18efdd1eda5549bd4d6b6f398b9ff029f36fe40c/SKILL.md"
       },
       "default_branch": "main",
       "description": "Use when training a standalone StockMamba cross-sectional stock model on a supplied factor sequence and market context panel, then exporting portable stock prediction signals.",
-      "head_sha": "bbd3c92f64fe9a50ab3fad6644cdff9225bbae33",
+      "head_sha": "18efdd1eda5549bd4d6b6f398b9ff029f36fe40c",
       "name": "skill-model-stockmamba",
       "topics": []
     },
@@ -2459,11 +2459,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-news-sentiment-analyst/blob/fbd38b6a5f412fea7ff7d7b42380978179193666/SKILL.md"
+        "url": "https://github.com/quantskills/skill-news-sentiment-analyst/blob/058a3a7e7127e63a3de72fba18927c454fe36e10/SKILL.md"
       },
       "default_branch": "main",
       "description": "A-share financial news analyst. Collects news from 3 sources (Eastmoney/Futu/Tonghuashun), analyzes each news to identify affected stocks/sectors using AI knowledge, cross-validates with PandaAI real-time price/volume/amplitude/margin/industry data. Outputs investment bank-style terminal report + Parquet. Use when user asks to analyze A-share news, understand what stocks are affected by today's news, or get a structured market overview.",
-      "head_sha": "fbd38b6a5f412fea7ff7d7b42380978179193666",
+      "head_sha": "058a3a7e7127e63a3de72fba18927c454fe36e10",
       "name": "skill-news-sentiment-analyst",
       "topics": []
     },
@@ -2669,11 +2669,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-portfolio-blacklitterman/blob/cc4ec36956fdd123141557c922bc34dcd7600ab6/SKILL.md"
+        "url": "https://github.com/quantskills/skill-portfolio-blacklitterman/blob/55df3273e3b6e47a0e8cd4fd7004e99241076e13/SKILL.md"
       },
       "default_branch": "main",
-      "description": "Black-Litterman 组合优化 skill: 以沪深300 为先验，用动量/反转/换手率三视图更新，输出 CSV+MD 报告",
-      "head_sha": "cc4ec36956fdd123141557c922bc34dcd7600ab6",
+      "description": "Black-Litterman 组合优化 —— 用户问「跑一下 BL 组合」「基于视图的组合权重」「相对沪深300 的主动配置」「动量/反转/换手视图对权重的影响」类问题时触发。以沪深300 指数权重为先验，用动量/反转/换手率三条因子视图更新，输出长权重组合，按「样式② 结构化播报」呈现给用户。",
+      "head_sha": "55df3273e3b6e47a0e8cd4fd7004e99241076e13",
       "name": "skill-portfolio-blacklitterman",
       "topics": []
     },
@@ -3129,11 +3129,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-simons-pairs-trading/blob/e6fcece53e67b0aa1e701144a1f5ccb75053c1d4/SKILL.md"
+        "url": "https://github.com/quantskills/skill-simons-pairs-trading/blob/f0e9add73cfee2b46bbceed7dc46233923bc4cd9/SKILL.md"
       },
       "default_branch": "main",
       "description": "Screen and audit reproducible, research-only A-share pairs with adjusted PandaData prices, same-industry Engle-Granger tests, Benjamini-Hochberg FDR, formation-only clustering, rolling backtests, conservative gates, and z-score diagnostics. Use for cointegration screening, mean-reversion backtests, pair diagnostics, or research signals.",
-      "head_sha": "e6fcece53e67b0aa1e701144a1f5ccb75053c1d4",
+      "head_sha": "f0e9add73cfee2b46bbceed7dc46233923bc4cd9",
       "name": "skill-simons-pairs-trading",
       "topics": []
     },
@@ -3375,12 +3375,12 @@
     },
     {
       "declaration": {
-        "file": "skill-trade-review/SKILL.md",
-        "url": "https://github.com/quantskills/skill-trade-review/blob/883fbf25668409d3cee19733f422ba3e0e1068b9/skill-trade-review/SKILL.md"
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-trade-review/blob/4c274da0404173856340491c4146362921f13df0/SKILL.md"
       },
       "default_branch": "main",
-      "description": "一个交易复盘skill，股票期货皆可用。可根据市场走势、给定的策略方案以及交易记录，对逐笔交易和整体情况进行分析复盘，并给出下一阶段操作建议",
-      "head_sha": "883fbf25668409d3cee19733f422ba3e0e1068b9",
+      "description": "Review closed or open trades by normalizing records, adding market context, and identifying attribution and process patterns. Use for post-trade diagnostics and process advice; do not place trades or present results as investment advice.",
+      "head_sha": "4c274da0404173856340491c4146362921f13df0",
       "name": "skill-trade-review",
       "topics": []
     },
@@ -3529,5 +3529,5 @@
     }
   ],
   "schema_version": "1.0.0",
-  "sha256": "sha256:b7ced73b2b1882ecead5cf0f585317eb63289f75332828cf5f438fb531160f9f"
+  "sha256": "sha256:a35984cb20cf1d618f1f7d9624b4f7d242ed0854b965847ecd58f698b178e9f9"
 }

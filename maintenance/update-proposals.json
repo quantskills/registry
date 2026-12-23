@@ -2,86 +2,8 @@
   "schema": "quantskills.community-update-proposals.v1",
   "proposals": [
     {
-      "asset_id": "skill-a1-lhb-tracking",
-      "commit_sha": "a89b4a3d8ed7ffc4d8e3fabed44a92fd9c40f255",
-      "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
       "asset_id": "skill-alpha-ncav-graham",
       "commit_sha": "211141310afa9db580b6984418f8de773fa9148e",
-      "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-dalio-all-weather",
-      "commit_sha": "8f1687e37a15998a4f7f43da2ae3bfa7d247073f",
-      "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-dl-autoencoder-anomaly",
-      "commit_sha": "ab43e097eba32d7fb21ceff8b891be393416879e",
-      "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-etf-flow-radar",
-      "commit_sha": "c5d18a4e4ee2306235fdfa7a9ac5103b328f0261",
-      "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-graham-netnet-screener",
-      "commit_sha": "971dcaed9419102c0e64e81556a48d99b2bf1d47",
-      "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-hk-us-fundamental-factor",
-      "commit_sha": "b5a09211e03b98a3628003498f52df4635dfeb0f",
-      "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-hk-us-institutional-concentration",
-      "commit_sha": "a61084c83c16f045c066b42d3147cc65e0c08772",
-      "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-microstructure-vwap-deviation",
-      "commit_sha": "49bf80924d1093eec636bf3006c35e0464b7d970",
-      "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-ml-purged-cv",
-      "commit_sha": "77248733400b4cf611bb0f528f6c5cac07a27e78",
-      "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-news-sentiment-analyst",
-      "commit_sha": "ab645b5bec7953c46c9f623df9903b8b55dd7be4",
-      "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-portfolio-blacklitterman",
-      "commit_sha": "dbb7a360d870fc44b6316b6fe04d79dbc1772ec9",
-      "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-simons-pairs-trading",
-      "commit_sha": "42b5cfeb0d112880aea7fb7519f145d1c98c8d6c",
-      "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-trade-review",
-      "commit_sha": "981615be924b816416473398e55f27b5c69ac4ed",
       "reason": "changed",
       "status": "maintainer_review_required"
     }
