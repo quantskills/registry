@@ -186,11 +186,31 @@
       "type": "agent"
     },
     {
+      "category": "09",
+      "description": "Pre-release red team for futures strategies: searches plausible counterexamples, compares with a fixed stress list at equal budget, and regression-tests fixes; research only.",
+      "name": "strategy-red-team",
+      "source": {
+        "repo": "quantskills/agent-strategy-red-team",
+        "source": "github"
+      },
+      "type": "agent"
+    },
+    {
       "category": "10",
       "description": "Canonical template for portable QuantSkills agent projects.",
       "name": "template",
       "source": {
         "repo": "quantskills/agent-template",
+        "source": "github"
+      },
+      "type": "agent"
+    },
+    {
+      "category": "09",
+      "description": "Recursive self-improving (RSI) cross-market causal world model scientist agent across US equities, commodities, and China A-shares using PandaData, surprise-driven causal graph reconstruction, and epistemic position sizing.",
+      "name": "world-model-scientist",
+      "source": {
+        "repo": "quantskills/agent-world-model-scientist",
         "source": "github"
       },
       "type": "agent"
@@ -996,6 +1016,26 @@
       "type": "skill"
     },
     {
+      "category": "06",
+      "description": "Synthesizes user-supplied multi-factor panels into cross-sectional stock signals with FactorVAE.",
+      "name": "factor-model-factorvae",
+      "source": {
+        "repo": "quantskills/skill-factor-model-factorvae",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "06",
+      "description": "Synthesizes user-supplied multi-factor panels into cross-sectional stock signals with TRA.",
+      "name": "factor-model-tra",
+      "source": {
+        "repo": "quantskills/skill-factor-model-tra",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
       "category": "02",
       "description": "Runs parameter sweeps, ablations, and version refinements for existing equity or futures factors.",
       "name": "factor-optimize",
@@ -1717,6 +1757,16 @@
     },
     {
       "category": "06",
+      "description": "Trains DoubleAdapt on a supplied factor panel and exports cross-sectional stock signals.",
+      "name": "model-doubleadapt",
+      "source": {
+        "repo": "quantskills/skill-model-doubleadapt",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "06",
       "description": "Optimizes quantitative multi-factor model hyperparameters with fixed validation and trial-level evidence.",
       "name": "model-hpo-evidence-driven",
       "source": {
@@ -1731,6 +1781,16 @@
       "name": "model-label-blo",
       "source": {
         "repo": "quantskills/skill-model-label-blo",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "06",
+      "description": "Trains a StockMamba-style state-space and attention model on factor sequences and exports stock signals.",
+      "name": "model-stockmamba",
+      "source": {
+        "repo": "quantskills/skill-model-stockmamba",
         "source": "github"
       },
       "type": "skill"
