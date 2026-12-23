@@ -7,6 +7,16 @@
   "plugins": [
     {
       "category": "09",
+      "description": "Monitors Alpha factor outputs for timeliness, schema integrity, distribution drift, and recovery with auditable state logs.",
+      "name": "alpha-health-monitor",
+      "source": {
+        "repo": "quantskills/agent-alpha-health-monitor",
+        "source": "github"
+      },
+      "type": "agent"
+    },
+    {
+      "category": "09",
       "description": "Multi-factor portfolio health guardian producing a health matrix, crowding alerts, retire/rebuild candidates, IC decay curves, and a research-only effectiveness backtest L4 page.",
       "name": "alpha-portfolio-guardian",
       "source": {
@@ -127,6 +137,16 @@
     },
     {
       "category": "09",
+      "description": "Orchestrates an A2A multi-agent research roundtable combining Buffett, Lynch, and Fisher fundamental lenses for A-share analysis.",
+      "name": "investor-roundtable",
+      "source": {
+        "repo": "quantskills/agent-investor-roundtable",
+        "source": "github"
+      },
+      "type": "agent"
+    },
+    {
+      "category": "09",
       "description": "Generates macro-driven industry-rotation research materials from clock phases, nowcasts, and valuation filters.",
       "name": "macro-driven-rotation",
       "source": {
@@ -217,6 +237,16 @@
     },
     {
       "category": "03",
+      "description": "Builds and validates A-share cash ex-dividend event studies across pre-ex and post-ex recovery modes with tax and lookahead checks.",
+      "name": "a-share-dividend-arb",
+      "source": {
+        "repo": "quantskills/skill-a-share-dividend-arb",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "03",
       "description": "Analyze A-share cross-sectional market participation, turnover concentration, liquidity distribution, speculative crowding, leader dependence, and structural fragility from daily or intraday stock snapshots. Use when the user asks in Chinese or English to analyze A-share market breadth, participation, turnover concentration, crowding, whether an index rally is broad or narrow, or to generate a reproducible market-structure report. Use only bundled scripts with PandaData as the primary live source, AKShare as fallback, or user-provided local data; never search, browse, or scrape webpages for replacement market data, and fail closed when approved sources are unavailable. Do not use for order routing, fill simulation, slippage/TCA, live trade execution, or stock-level margin/northbound/block-trade capital-flow attribution.",
       "name": "a-share-market-participation",
       "source": {
@@ -241,6 +271,16 @@
       "name": "a-share-pit-fundamental-vintage-builder",
       "source": {
         "repo": "quantskills/skill-a-share-pit-fundamental-vintage-builder",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "03",
+      "description": "Develops and validates an A-share private placement discount and lockup-unlock event-driven Alpha factor with backtest checks.",
+      "name": "a-share-placement-discount-alpha",
+      "source": {
+        "repo": "quantskills/skill-a-share-placement-discount-alpha",
         "source": "github"
       },
       "type": "skill"
@@ -646,11 +686,31 @@
       "type": "skill"
     },
     {
+      "category": "03",
+      "description": "Tests foreign-to-domestic commodity spillover signals with strict availability-timestamp alignment, FX conversion, and OOS placebos.",
+      "name": "cross-market-executable-signal",
+      "source": {
+        "repo": "quantskills/skill-cross-market-executable-signal",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
       "category": "04",
       "description": "A-share CSRC approval pipeline tracking: categorization by announcement level, approval flow monitoring, and status report generation.",
       "name": "csrc-approval-pipeline",
       "source": {
         "repo": "quantskills/skill-csrc-approval-pipeline",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "07",
+      "description": "Evaluates CTA parameter sharing, commodity grouping, and unseen-symbol/future-period generalization from exported backtest return panels.",
+      "name": "cta-parameter-generalization",
+      "source": {
+        "repo": "quantskills/skill-cta-parameter-generalization",
         "source": "github"
       },
       "type": "skill"
@@ -776,6 +836,16 @@
       "type": "skill"
     },
     {
+      "category": "03",
+      "description": "Six-module A-share market-leader review skill covering leader scoring, concept heat, LHB seat analysis, and market regime diagnostics.",
+      "name": "dragon-head-hunter",
+      "source": {
+        "repo": "quantskills/skill-dragon-head-hunter",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
       "category": "08",
       "description": "Formal CAR event study around earnings/corporate events — abnormal returns, multi-window CARs, t-tests and sign tests, with sample and model disclosure; research only, no trading advice.",
       "name": "earnings-event-study",
@@ -791,6 +861,16 @@
       "name": "earnings-season-tracker",
       "source": {
         "repo": "quantskills/skill-earnings-season-tracker",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "01",
+      "description": "Fetches and normalizes A-share listed company ownership categories (SOE, private, foreign) from PandaData into Parquet tables.",
+      "name": "equity-nature-mapper",
+      "source": {
+        "repo": "quantskills/skill-equity-nature-mapper",
         "source": "github"
       },
       "type": "skill"
@@ -831,6 +911,16 @@
       "name": "etf-fund-evaluator",
       "source": {
         "repo": "quantskills/skill-etf-fund-evaluator",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "03",
+      "description": "Scans A-share ETF premiums/discounts, self-computed IOPV, suspension/cash-substitution risks, and historical z-scores with Parquet outputs.",
+      "name": "etf-premium-scan",
+      "source": {
+        "repo": "quantskills/skill-etf-premium-scan",
         "source": "github"
       },
       "type": "skill"
@@ -951,6 +1041,16 @@
       "name": "factor-grouped-wrapper",
       "source": {
         "repo": "quantskills/skill-factor-grouped-wrapper",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Monitors calendar-time factor decay using rolling IC/IR, negative CUSUM, and Kalman filtering to output health alerts and weight adjustments.",
+      "name": "factor-health-monitor",
+      "source": {
+        "repo": "quantskills/skill-factor-health-monitor",
         "source": "github"
       },
       "type": "skill"
@@ -1087,6 +1187,16 @@
     },
     {
       "category": "02",
+      "description": "Trains and validates dynamic long-only multi-factor blend weights with PPO actor-critic against static equal and ICIR baselines.",
+      "name": "factor-rl-weighting",
+      "source": {
+        "repo": "quantskills/skill-factor-rl-weighting",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
       "description": "Uses a FactorMAD-style multi-agent debate framework for interpretable stock-alpha mining.",
       "name": "factormad-debate-factor-mining",
       "source": {
@@ -1111,6 +1221,16 @@
       "name": "forecast-calibration-audit",
       "source": {
         "repo": "quantskills/skill-forecast-calibration-audit",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "03",
+      "description": "Generates a four-dimensional China fund market overview report covering categories, fee distributions, status, and ECharts visuals via PandaData.",
+      "name": "fund-category-overview",
+      "source": {
+        "repo": "quantskills/skill-fund-category-overview",
         "source": "github"
       },
       "type": "skill"
@@ -1211,6 +1331,16 @@
       "name": "futures-transition-crowding-factor",
       "source": {
         "repo": "quantskills/skill-futures-transition-crowding-factor",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "04",
+      "description": "Computes low-frequency CTA futures trend-environment metrics including trend SNR, range amplitude, and directional breadth from local caches.",
+      "name": "futures-trend-environment",
+      "source": {
+        "repo": "quantskills/skill-futures-trend-environment",
         "source": "github"
       },
       "type": "skill"
@@ -1586,6 +1716,16 @@
       "type": "skill"
     },
     {
+      "category": "04",
+      "description": "Tracks global listed-company litigation, arbitration, and regulatory enforcement with source-traceable case schemas and materiality scoring.",
+      "name": "litigation-arbitration-tracker",
+      "source": {
+        "repo": "quantskills/skill-litigation-arbitration-tracker",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
       "category": "02",
       "description": "Mine formulaic alpha factors end to end: LLM 主导生成候选公式 → 三层校验（白名单/量纲/前视）→ warm-start 遗传编程精修 → AlphaEval 五维打分 → LLM 经济解释 → 自包含 HTML 报告，返回结构化因子结果。Use when the user wants to mine/discover alpha factors, generate formulaic (expression-tree) trading factors, run LLM+GP factor search, or evaluate factor predictive power (RankIC) on stocks or futures. 只挖因子、不做回测（回测归另一 skill）。",
       "name": "llm-alpha-generator",
@@ -1606,6 +1746,36 @@
       "type": "skill"
     },
     {
+      "category": "02",
+      "description": "Computes and validates A-share limit-up break-and-reopen intraday alpha factors (A0501/A0502) with lookahead checks and backtests.",
+      "name": "lsy-a5-limitup-reopen-alpha",
+      "source": {
+        "repo": "quantskills/skill-lsy-a5-limitup-reopen-alpha",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Develops and validates an A-share sector and concept overheating-reversal alpha factor using Shenwan industry activity.",
+      "name": "lsy-a7-concept-heat-factor",
+      "source": {
+        "repo": "quantskills/skill-lsy-a7-concept-heat-factor",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Develops and validates an A-share overnight call-auction short-term reversal alpha factor (H=5) with lookahead checks.",
+      "name": "lsy-a8-overnight-call-auction",
+      "source": {
+        "repo": "quantskills/skill-lsy-a8-overnight-call-auction",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
       "category": "07",
       "description": "Reviews six backtest risks, including look-ahead bias, overfitting and omitted costs, and reports whether the evidence supports release.",
       "name": "lsy-e05-strategy-gate",
@@ -1617,10 +1787,170 @@
     },
     {
       "category": "07",
+      "description": "Detects AI-strategy homogeneity via four-channel similarity clustering and tests whether diversity constraints improve OOS portfolios.",
+      "name": "lsy-e12-strategy-diversity",
+      "source": {
+        "repo": "quantskills/skill-lsy-e12-strategy-diversity",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "07",
       "description": "Records failed hypotheses and compares repeated work and false rejections with and without access to prior research.",
       "name": "lsy-e14-failure-memory",
       "source": {
         "repo": "quantskills/skill-lsy-e14-failure-memory",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "07",
+      "description": "Evaluates marginal quality gains vs. token costs across compute budget tiers (B0-B4) and validates stopping rules on holdout tasks.",
+      "name": "lsy-e17-ai-research-compute-scaling",
+      "source": {
+        "repo": "quantskills/skill-lsy-e17-ai-research-compute-scaling",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "05",
+      "description": "Traces AI trading workflow PnL across source parameters, order intents, replay fills, and cash ledgers with offline evidence verification.",
+      "name": "lsy-e20-evo-pnl-attribution",
+      "source": {
+        "repo": "quantskills/skill-lsy-e20-evo-pnl-attribution",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "05",
+      "description": "Compares fixed, HV, pure IV, and HV+IV position sizing on a frozen PTA futures trend strategy across 2025–2026 OOS periods.",
+      "name": "lsy-q11-pta-iv-position-sizing",
+      "source": {
+        "repo": "quantskills/skill-lsy-q11-pta-iv-position-sizing",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "03",
+      "description": "Compares fundamentally constrained soybean oil/meal (Y/M) chain spread arbitrage against pure statistical pairs with OOS failure audits.",
+      "name": "lsy-q13-industry-chain-spread-arb",
+      "source": {
+        "repo": "quantskills/skill-lsy-q13-industry-chain-spread-arb",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "03",
+      "description": "Pre-registered ablation testing whether open-interest expansion adds net-of-cost value to Chinese commodity and CFFEX futures trends.",
+      "name": "lsy-q14-oi-trend-ablation",
+      "source": {
+        "repo": "quantskills/skill-lsy-q14-oi-trend-ablation",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "07",
+      "description": "Zero-dependency framework auditing whether strategy rankings flip or stay stable when moving from legacy rules to a unified benchmark.",
+      "name": "lsy-q15-ranking-flip-framework",
+      "source": {
+        "repo": "quantskills/skill-lsy-q15-ranking-flip-framework",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "05",
+      "description": "Generates futures parent-order execution research schedules choosing among ASAP, TWAP, and volume-paced slicing by market regime.",
+      "name": "lsy-q16-futures-execution-regimes",
+      "source": {
+        "repo": "quantskills/skill-lsy-q16-futures-execution-regimes",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "03",
+      "description": "Decomposes futures returns into night session, day session, and close-to-open gap to compare holding windows under unified costs.",
+      "name": "lsy-q23-futures-session-split",
+      "source": {
+        "repo": "quantskills/skill-lsy-q23-futures-session-split",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "03",
+      "description": "Tests whether US Soybean Belt weather anomalies add OOS predictive power for DCE soybean meal beyond seasonality and fundamentals.",
+      "name": "lsy-q26-weather-agri-chain",
+      "source": {
+        "repo": "quantskills/skill-lsy-q26-weather-agri-chain",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "05",
+      "description": "Evaluates whether causal trend denoising reduces SHFE gold (AU) 5-minute CTA false breakouts net of lag, turnover, and fees.",
+      "name": "lsy-q27-causal-trend-denoising-cta",
+      "source": {
+        "repo": "quantskills/skill-lsy-q27-causal-trend-denoising-cta",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "05",
+      "description": "Benchmarks Fixed Risk, Volatility Target, Classic/Fractional Kelly, and KL-Robust Kelly sizing under drawdown and margin constraints.",
+      "name": "lsy-q29-kelly-position-sizing",
+      "source": {
+        "repo": "quantskills/skill-lsy-q29-kelly-position-sizing",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "03",
+      "description": "Offline-reproducible Chinese commodity intra-sector relative-strength rotation study with archived PandaData feeds and placebo checks.",
+      "name": "lsy-q30-commodity-sector-rotation",
+      "source": {
+        "repo": "quantskills/skill-lsy-q30-commodity-sector-rotation",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "03",
+      "description": "Evaluates long China index futures (IC/IM) basis management, maturity allocation, and 24 frozen roll configurations on listed contracts.",
+      "name": "lsy-qs-index-futures-basis-research",
+      "source": {
+        "repo": "quantskills/skill-lsy-qs-index-futures-basis-research",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "03",
+      "description": "Diagnoses ChinaBond dense treasury yield curves, screens candidate CTDs via model IRR, and outputs DV01-neutral TS/TF/T/TL leg ratios.",
+      "name": "lsy-qs-rates-curve-on-demand",
+      "source": {
+        "repo": "quantskills/skill-lsy-qs-rates-curve-on-demand",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "06",
+      "description": "Screens and scores A-share growth stocks using Peter Lynch PEG valuation, earnings growth, cash-flow quality, and risk gates.",
+      "name": "lynch-peg-hunter",
+      "source": {
+        "repo": "quantskills/skill-lynch-peg-hunter",
         "source": "github"
       },
       "type": "skill"
@@ -2076,6 +2406,26 @@
       "type": "skill"
     },
     {
+      "category": "03",
+      "description": "Monitors China preferred stocks across dividend yield, DDM valuation, issuer exposure, liquidity, credit ratings, and AT1 conversion risk.",
+      "name": "preferred-stock-monitor",
+      "source": {
+        "repo": "quantskills/skill-preferred-stock-monitor",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "07",
+      "description": "Audits prompt and agent-workflow iterations locally by comparing repeated run records for quality, variability, latency, and cost regressions.",
+      "name": "prompt-workflow-regression",
+      "source": {
+        "repo": "quantskills/skill-prompt-workflow-regression",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
       "category": "05",
       "description": "Compares net returns, drawdowns and turnover under fixed-date, open-interest and gradual roll rules for one futures momentum signal.",
       "name": "q2-roll-cta",
@@ -2231,6 +2581,16 @@
       "name": "report-replication",
       "source": {
         "repo": "quantskills/skill-report-replication",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "01",
+      "description": "Pure-Python quantitative research DAG executor with stable cache keys, date-incremental updates, checkpoint resume, and audit reports.",
+      "name": "research-dag-cache",
+      "source": {
+        "repo": "quantskills/skill-research-dag-cache",
         "source": "github"
       },
       "type": "skill"
@@ -2506,6 +2866,16 @@
       "type": "skill"
     },
     {
+      "category": "04",
+      "description": "Computes a contrarian A-share retail sentiment index (Student Index) from Guba and social discussions with an HTML dashboard.",
+      "name": "student-index",
+      "source": {
+        "repo": "quantskills/skill-student-index",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
       "category": "07",
       "description": "Audits point-in-time universe membership, identities, and delisting returns before backtests.",
       "name": "survivorship-universe-auditor",
@@ -2547,6 +2917,16 @@
     },
     {
       "category": "06",
+      "description": "Time-series modeling suite combining ARCH/GARCH volatility forecasting and cointegration pairs-trading backtests with validation scripts.",
+      "name": "timeseries-stat-arb",
+      "source": {
+        "repo": "quantskills/skill-timeseries-stat-arb",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "06",
       "description": "skill tqx research",
       "name": "tqx-data-research",
       "source": {
@@ -2561,6 +2941,16 @@
       "name": "trade-review",
       "source": {
         "repo": "quantskills/skill-trade-review",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "05",
+      "description": "Diagnoses disposition effect, overtrading, return chasing, and loss-driven sizing escalation from a trader's own execution logs.",
+      "name": "trading-behavior-diagnostics",
+      "source": {
+        "repo": "quantskills/skill-trading-behavior-diagnostics",
         "source": "github"
       },
       "type": "skill"
