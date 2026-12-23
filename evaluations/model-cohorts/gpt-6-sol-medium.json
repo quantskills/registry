@@ -3,7 +3,7 @@
   "model": "gpt-6-sol",
   "profile": "gpt-6-sol-medium",
   "reasoning_effort": "medium",
-  "record_count": 55,
+  "record_count": 56,
   "records": [
     {
       "asset_id": "skill-cb-analyzer",
@@ -3083,6 +3083,62 @@
         "recovery_model_calls": 0,
         "token_accounting": "complete",
         "total_tokens": 508239
+      }
+    },
+    {
+      "asset_id": "skill-news-sentiment-analyst",
+      "category": "08",
+      "commit_sha": "ab645b5bec7953c46c9f623df9903b8b55dd7be4",
+      "evaluation_profile": "gpt-6-sol-medium",
+      "evaluation_suite": "89cfc5c283ac04707855be37b1e6392ea5cf9883d1d60b76bb1b1819b9b86a3b",
+      "featured": {
+        "affects_total": false,
+        "material_core_regression_count": 0,
+        "reason": "no_measurable_headroom",
+        "score": null,
+        "status": "not_applicable"
+      },
+      "integrity": {
+        "attestation_key": "2b6e8b6c135cad9d4d29a2711f3ecc154e4b6d5755e27d66d7788d5cff84067a",
+        "attestation_key_id": "lan-signer-2026-08",
+        "attestation_payload_digest": "9d836403fd48722b238ab93ec3fea087771f8b61056b70a3555d4cefe409b80c",
+        "measurement_digest": "9d836403fd48722b238ab93ec3fea087771f8b61056b70a3555d4cefe409b80c",
+        "score_row_sha256": "6ed8a83fa83749e416b48023fd8cdba96814faa18fae4ae54d23394c44b1b604",
+        "signed_envelope_sha256": "0d0c4501e50ff3ae72c9ce98a662205ea9653357d8f57d1b9665f6c83660f0fe"
+      },
+      "kind": "skill",
+      "metrics": {
+        "artifact_outcome": 95.23,
+        "competition_eligible": false,
+        "evaluation_tier": "screening",
+        "reliability": 100.0,
+        "trigger_f1": 100.0
+      },
+      "repo": "quantskills/skill-news-sentiment-analyst",
+      "schema": "quantskills.public-score-record.v2",
+      "score_comparability": "publication.v12.13-only",
+      "score_formula": "score-formula.v9",
+      "score_key": "fdcc47dea8fd50db5d2e27d4247547693472cbf2ab30116d4042a62d37e0c485",
+      "scores": {
+        "behavior": 96.19,
+        "quality": 50.0,
+        "token": 28.11,
+        "total": 67.62
+      },
+      "security": {
+        "evidence_digest": "c6f839c59f0a0f522d3904c07e225d2c6aec5f4c0d2319587537e57f69f27c34",
+        "status": "pass_with_warning"
+      },
+      "source_publication": "publication.v12.13.on-demand",
+      "source_request_id": "3dc2b61558f78059193fc5d196a86057d7825f56f8475767721b034b2a7c77e8",
+      "usage": {
+        "core_model_calls": 16,
+        "elapsed_ms": 244578,
+        "featured_model_calls": 0,
+        "model_calls": 16,
+        "recovery_model_calls": 0,
+        "token_accounting": "complete",
+        "total_tokens": 422293
       }
     }
   ],
