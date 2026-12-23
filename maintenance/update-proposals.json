@@ -104,18 +104,6 @@
       "status": "maintainer_review_required"
     },
     {
-      "asset_id": "skill-accounting-red-flag-detector",
-      "commit_sha": "0a937f04d8c60854fc80601eb0aa164b4833f2f2",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-affinity-propagation-factor-clustering",
-      "commit_sha": "fd7d8da6ae042fa0089c183911599e03c423c47c",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
       "asset_id": "skill-alpha-a06-hotmoney-reversal",
       "commit_sha": "91440862fb43fc48d6545626d7b5132164b6d160",
       "reason": "changed",
@@ -158,12 +146,6 @@
       "status": "maintainer_review_required"
     },
     {
-      "asset_id": "skill-announcement-scoring",
-      "commit_sha": "9ed0f80936e60d45db8eff8efd108272055f8f13",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
       "asset_id": "skill-audit-opinion-scanner",
       "commit_sha": "3f7124ed0686584683872dc81aa8747557e42f74",
       "reason": "changed",
@@ -191,12 +173,6 @@
       "asset_id": "skill-b7-lhb-monitor",
       "commit_sha": "01274fdb706aa933bf8dc783336f7f307d6e8ab2",
       "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-birch-factor-clustering",
-      "commit_sha": "1601c9dac53351cc2435017965fe7ca70fe87ad4",
-      "reason": "new",
       "status": "maintainer_review_required"
     },
     {
@@ -254,12 +230,6 @@
       "status": "maintainer_review_required"
     },
     {
-      "asset_id": "skill-disclosure-calendar",
-      "commit_sha": "05e8e25b4980af8ca0005b00ad6c8f2872643cc4",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
       "asset_id": "skill-dl-autoencoder-anomaly",
       "commit_sha": "ab43e097eba32d7fb21ceff8b891be393416879e",
       "reason": "changed",
@@ -314,18 +284,6 @@
       "status": "maintainer_review_required"
     },
     {
-      "asset_id": "skill-factor-calendar-formulas",
-      "commit_sha": "d62bc797ca3397a060f28309b912619979c577ea",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-factor-coverage-filter",
-      "commit_sha": "d853fde839660a8d75031c37f43ace5dd01edd16",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
       "asset_id": "skill-factor-drift-closure",
       "commit_sha": "0bf8146374135bda2486e5b2660e174058b5cf70",
       "reason": "changed",
@@ -374,20 +332,8 @@
       "status": "maintainer_review_required"
     },
     {
-      "asset_id": "skill-futures-capacity-boundary",
-      "commit_sha": "29f036ff232baf9bb2b64e7c4546bdb57113744c",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
       "asset_id": "skill-futures-trend-environment",
       "commit_sha": "04a07c9dd77763628c8eeed90527a08952d7040e",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-gaussian-mixture-factor-clustering",
-      "commit_sha": "d24b7fa5f078dcbca3e3c8e6793a323dd6d73bce",
       "reason": "new",
       "status": "maintainer_review_required"
     },
@@ -398,39 +344,9 @@
       "status": "maintainer_review_required"
     },
     {
-      "asset_id": "skill-greedy-kmedoids",
-      "commit_sha": "14507f578544419e124d53c73bd28bd98c0d08c5",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
       "asset_id": "skill-guarantee-risk-scan",
       "commit_sha": "e9e1d3d0cfb6332ac680ae91535d180f546ac57b",
       "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-hdbscan-factor-clustering",
-      "commit_sha": "4eeb656ed99cea8cb4e6c48461e55c06193dac0c",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-hierarchical-average-linkage",
-      "commit_sha": "6b0e33e1ccb21279b49d6dd72a8cb76b91c5c66e",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-hierarchical-complete-linkage",
-      "commit_sha": "7d06fdc01a542bab35bf186b020139409856c93e",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-hierarchical-ward",
-      "commit_sha": "17773af8e2377599bba33ddbeb904a5c281719f9",
-      "reason": "new",
       "status": "maintainer_review_required"
     },
     {
@@ -455,18 +371,6 @@
       "asset_id": "skill-klarman-special-situations",
       "commit_sha": "fc9b806870bd73560b6e416d7c82621099a44e95",
       "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-kmeans-factor-clustering",
-      "commit_sha": "35d8ec673c02f09840b7605fd3cb1c210e40f0b7",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-lhb-seat-classifier",
-      "commit_sha": "ad3ba733db29c25a5757f247ba4a28f9ba692a1b",
-      "reason": "new",
       "status": "maintainer_review_required"
     },
     {
@@ -506,20 +410,8 @@
       "status": "maintainer_review_required"
     },
     {
-      "asset_id": "skill-lsy-e05-strategy-gate",
-      "commit_sha": "2bc13f3cbe2d32a028fde61826764485ae208444",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
       "asset_id": "skill-lsy-e12-strategy-diversity",
       "commit_sha": "51f5208eeef8c34055fcf9de120faeb1b417667a",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-lsy-e14-failure-memory",
-      "commit_sha": "cf0a5b0972c0d015ebd675c7545733d54d1bd71a",
       "reason": "new",
       "status": "maintainer_review_required"
     },
@@ -614,12 +506,6 @@
       "status": "maintainer_review_required"
     },
     {
-      "asset_id": "skill-market-moving-average-width-scanning",
-      "commit_sha": "bbf4e3faffb011a9c090f4fbb8154a57292bcffc",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
       "asset_id": "skill-material-contract-alpha",
       "commit_sha": "9b013fc04c71e2b088636e89002a7ae1fb3df1f5",
       "reason": "changed",
@@ -640,12 +526,6 @@
     {
       "asset_id": "skill-model-doubleadapt",
       "commit_sha": "3ab484a6dc614e67ece1c8dd5f527176231e8010",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-model-label-blo",
-      "commit_sha": "9b958578c164dfe67745dd5ef5a75accf29a80a3",
       "reason": "new",
       "status": "maintainer_review_required"
     },
@@ -710,38 +590,8 @@
       "status": "maintainer_review_required"
     },
     {
-      "asset_id": "skill-q2-roll-cta",
-      "commit_sha": "ea23b7ed66c70b5499511191409b5920ea047b81",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-q4-seat-alpha",
-      "commit_sha": "4491c497fbedfad062ad8d285847aa7b9ffa7040",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-q6-risk-budget",
-      "commit_sha": "8f30ae3e1a0339eef00798c65cd4975e98fc7310",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-related-party-transaction-audit",
-      "commit_sha": "603a70f2a27c871a61820e8f9879f353c3c919c6",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
       "asset_id": "skill-research-dag-cache",
       "commit_sha": "7ac2459a450d39e0191a95bbf9e7bb960e3fabd6",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-return-curve-similarity",
-      "commit_sha": "e4409b5e2d7d5e65cd7152c70861ff04c25ee2fb",
       "reason": "new",
       "status": "maintainer_review_required"
     },
@@ -749,12 +599,6 @@
       "asset_id": "skill-rl-portfolio-allocator",
       "commit_sha": "36c9564b74bcc65f22780d4464d9eba707f49f54",
       "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-sector-group-pocket-pivot",
-      "commit_sha": "10054f561cacbe10ff0fba7479e103552c7aceed",
-      "reason": "new",
       "status": "maintainer_review_required"
     },
     {
@@ -782,21 +626,9 @@
       "status": "maintainer_review_required"
     },
     {
-      "asset_id": "skill-spectral-clustering",
-      "commit_sha": "175685fab0a5602435eded20259b252845b82283",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
       "asset_id": "skill-strategy-lifecycle",
       "commit_sha": "c88b7a642bae1f44a6650e9bba2b7553f80a6f2c",
       "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-strategy-scoring",
-      "commit_sha": "ee6436e33281a718752621b45302fd902b9a9549",
-      "reason": "new",
       "status": "maintainer_review_required"
     },
     {

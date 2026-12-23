@@ -280,6 +280,30 @@
       "topics": []
     },
     {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-accounting-red-flag-detector/blob/0a937f04d8c60854fc80601eb0aa164b4833f2f2/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "PandaData-only, point-in-time A-share accounting red-flag detector covering seven forensic rules (cash conversion, receivables/inventory divergence, accruals, gross-margin anomaly, profit-revenue divergence, multi-year cash-conversion deterioration) with three-state flags, fail-closed coverage and evidence freshness, financial-industry exclusion, additive industry-relative (peer) context that never changes a verdict, and auditable JSON/Parquet evidence. Use when an agent needs an accounting-quality screen, historical signal reconstruction or forward-return research without future information.",
+      "head_sha": "0a937f04d8c60854fc80601eb0aa164b4833f2f2",
+      "name": "skill-accounting-red-flag-detector",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-affinity-propagation-factor-clustering/blob/fd7d8da6ae042fa0089c183911599e03c423c47c/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Select exemplar factors with train-only Affinity Propagation on a declared similarity matrix. Use when an agent needs data-driven exemplar selection without predeclaring the number of clusters. Do not tune preference or damping on OOS results or accept a non-converged solution silently.",
+      "head_sha": "fd7d8da6ae042fa0089c183911599e03c423c47c",
+      "name": "skill-affinity-propagation-factor-clustering",
+      "topics": []
+    },
+    {
       "declaration": {
         "file": "SKILL.md",
         "url": "https://github.com/quantskills/skill-ag-futures-seasonality/blob/a94710758f5ef0bb870e0d8fc14ad43d07e19412/SKILL.md"
@@ -376,6 +400,18 @@
       "description": "当需要开发、计算、验证 Graham 净净营运资本(NCAV) 因子时，使用此 skill。适用于 A 股全市场深度价值筛选，排除银行/房地产/非银金融，计算 NCAV 折价因子并生成 buy/sell/hold 信号。",
       "head_sha": "066eb0f86eb03f40a4ee639bdb651d928d89f262",
       "name": "skill-alpha-ncav-graham",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-announcement-scoring/blob/6d5c150ebb8ab463106810f7b462aac5cca3d87b/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "公司公告利好利空打分 agent。当用户给出 A 股公告（标题或标题+正文），或要求\"对公告利好利空打分/公告情感分析/判断某条公告是利好还是利空\"时触发。输出每条公告的分数（-100 强利空 ~ +100 强利好）+ 方向（利好/利空/中性）+ 一句话理由，并按个股聚合出利好/利空榜单。",
+      "head_sha": "6d5c150ebb8ab463106810f7b462aac5cca3d87b",
+      "name": "skill-announcement-scoring",
       "topics": []
     },
     {
@@ -487,6 +523,18 @@
       "description": "Build a correct, look-ahead-free backtest and audit a strategy for the biases that make backtests lie — look-ahead bias, survivorship bias, overfitting and data-snooping — while modeling realistic transaction costs and validating with out-of-sample and walk-forward testing and a full set of performance metrics. Use when the user asks for 回测引擎、回测偏差排查、前视偏差、幸存者偏差、过拟合检验、样本外/前推检验、交易成本建模、夏普/索提诺/最大回撤计算, or a one-stop strategy backtest-and-bias-audit dossier.",
       "head_sha": "affafd2537671e5df6a9a44a137d82a9c95504bf",
       "name": "skill-backtesting-bias-avoidance",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-birch-factor-clustering/blob/1601c9dac53351cc2435017965fe7ca70fe87ad4/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Select representative factors with train-only Birch subclustering and an explicitly declared global merge step. Use when an agent needs memory-aware incremental clustering for a large factor embedding. Do not hide Birch threshold sensitivity or silently merge subclusters with an undeclared method.",
+      "head_sha": "1601c9dac53351cc2435017965fe7ca70fe87ad4",
+      "name": "skill-birch-factor-clustering",
       "topics": []
     },
     {
@@ -625,6 +673,18 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-consensus-factor-clustering/blob/5f9e1859854706158f08e199c6899af80b177ddf/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Select stable representative factors by aggregating multiple train-only partitions into a consensus matrix. Use when an agent needs factor groups that are stable across multiple predeclared clustering methods or seeds. Do not add or remove base partitions after inspecting validation or OOS performance.",
+      "head_sha": "5f9e1859854706158f08e199c6899af80b177ddf",
+      "name": "skill-consensus-factor-clustering",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
         "url": "https://github.com/quantskills/skill-constraint-stress-test/blob/dd67f08e397df9d222ffae5f91e62234423b684d/SKILL.md"
       },
       "default_branch": "main",
@@ -709,6 +769,18 @@
       "description": "衍生品定价与随机微积分 Price options and other derivatives and quantify their risk from a contract   specification and market inputs, covering Black-Scholes-Merton analytical pricing,   the full set of Greeks, binomial-tree and Monte-Carlo numerical pricing with convergence   checks, implied-volatility inversion, volatility smile/skew structure",
       "head_sha": "554ffc48fc46f3ffc9039406ec40938a20424351",
       "name": "skill-derivatives-pricing-stochastic-calculus",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-disclosure-calendar/blob/a8ff7a91ab4eeee1185e743713151608f5b34e1d/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "A-share disclosure calendar and earnings-forecast consistency audit skill using Pandadata disclosure dates, fina forecast and performance.",
+      "head_sha": "a8ff7a91ab4eeee1185e743713151608f5b34e1d",
+      "name": "skill-disclosure-calendar",
       "topics": []
     },
     {
@@ -896,6 +968,30 @@
       "description": "Use when an agent needs to blend multiple evaluated quantitative factor signals into a single composite alpha signal (signal-level merge, not portfolio-level combination). Covers factor selection, redundancy removal, weighting, and composite evaluation.",
       "head_sha": "5eb2d0b7b8f8abd957af7540f7d4c11761ae49d1",
       "name": "skill-factor-blend",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-factor-calendar-formulas/blob/d62bc797ca3397a060f28309b912619979c577ea/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Compute deterministic Factor Calendar formula values from long-form daily market and point-in-time fundamental data. Use when an agent needs selected or full Factors Directory formula columns, wide or long factor files, and skipped-factor metadata without LLM evaluation, IC calculation, signal direction, or backtesting.",
+      "head_sha": "d62bc797ca3397a060f28309b912619979c577ea",
+      "name": "skill-factor-calendar-formulas",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-factor-coverage-filter/blob/d853fde839660a8d75031c37f43ace5dd01edd16/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Audit a factor panel and select factors that satisfy declared coverage, finite-value, and key-integrity thresholds. Use when an agent needs a reproducible data-quality gate before factor selection or modeling. Do not use labels, validation performance, or OOS outcomes to decide which factors pass.",
+      "head_sha": "d853fde839660a8d75031c37f43ace5dd01edd16",
+      "name": "skill-factor-coverage-filter",
       "topics": []
     },
     {
@@ -1155,6 +1251,18 @@
       "topics": []
     },
     {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-futures-capacity-boundary/blob/29f036ff232baf9bb2b64e7c4546bdb57113744c/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "期货策略容量边界：对一个冻结的期货策略，在一组资金档上逐项检查资金下限、具体合约日内窗口参与率、平方根冲击成本、换月旧腿压力、保证金跑道（平仓天数对比追保天数）和持仓占比，给出安全/条件/高风险/失效分区、最先失效的约束和假设误差分析，并与股票 ADV 容量框架对照。Use when a futures strategy needs a capacity range instead of a single fake capital limit, or when asking where scaling up capital breaks a CTA. Research and education only, not investment advice.",
+      "head_sha": "29f036ff232baf9bb2b64e7c4546bdb57113744c",
+      "name": "skill-futures-capacity-boundary",
+      "topics": []
+    },
+    {
       "declaration": {
         "file": "SKILL.md",
         "url": "https://github.com/quantskills/skill-futures-cta-alpha/blob/a9c1feddaec41984d58e8a15ae5678743c769c2a/SKILL.md"
@@ -1243,6 +1351,18 @@
       "topics": []
     },
     {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-gaussian-mixture-factor-clustering/blob/d24b7fa5f078dcbca3e3c8e6793a323dd6d73bce/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Select representative factors with a train-only Gaussian Mixture model on a declared factor embedding. Use when an agent needs probabilistic factor clusters and membership uncertainty. Do not interpret mixture probabilities as predictive probabilities or ignore covariance singularity failures.",
+      "head_sha": "d24b7fa5f078dcbca3e3c8e6793a323dd6d73bce",
+      "name": "skill-gaussian-mixture-factor-clustering",
+      "topics": []
+    },
+    {
       "declaration": {
         "file": "SKILL.md",
         "url": "https://github.com/quantskills/skill-global-commodity-term-structure/blob/b458381b9b5e23b8ec3159ab0e4515955cd63689/SKILL.md"
@@ -1298,6 +1418,18 @@
       "topics": []
     },
     {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-greedy-kmedoids/blob/14507f578544419e124d53c73bd28bd98c0d08c5/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Select real factor medoids with deterministic greedy K-Medoids on train-only distances. Use when an agent needs interpretable representatives that minimize within-cluster dissimilarity. Do not emit synthetic centroids or use validation and OOS performance to initialize medoids.",
+      "head_sha": "14507f578544419e124d53c73bd28bd98c0d08c5",
+      "name": "skill-greedy-kmedoids",
+      "topics": []
+    },
+    {
       "declaration": {
         "file": "SKILL.md",
         "url": "https://github.com/quantskills/skill-guarantee-risk-scan/blob/184a346d018e964ec39c71cff84c588d8c692b01/SKILL.md"
@@ -1306,6 +1438,54 @@
       "description": "",
       "head_sha": "184a346d018e964ec39c71cff84c588d8c692b01",
       "name": "skill-guarantee-risk-scan",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-hdbscan-factor-clustering/blob/4eeb656ed99cea8cb4e6c48461e55c06193dac0c/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Find train-only density-based factor clusters and explicitly retain or reject outlier factors. Use when an agent needs variable-density factor clusters with an explicit noise class. Do not force every factor into a cluster or silently discard factors labeled as noise.",
+      "head_sha": "4eeb656ed99cea8cb4e6c48461e55c06193dac0c",
+      "name": "skill-hdbscan-factor-clustering",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-hierarchical-average-linkage/blob/6b0e33e1ccb21279b49d6dd72a8cb76b91c5c66e/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Select representative factors with train-only average-linkage agglomerative clustering. Use when an agent needs balanced hierarchical factor clustering based on pairwise average distances. Do not use this skill when complete-linkage, Ward geometry, or a density-based outlier model is required.",
+      "head_sha": "6b0e33e1ccb21279b49d6dd72a8cb76b91c5c66e",
+      "name": "skill-hierarchical-average-linkage",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-hierarchical-complete-linkage/blob/7d06fdc01a542bab35bf186b020139409856c93e/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Select representative factors with train-only complete-linkage agglomerative clustering. Use when an agent needs compact hierarchical clusters controlled by the largest within-merge distance. Do not substitute average linkage or Ward linkage without changing the declared method and distance assumptions.",
+      "head_sha": "7d06fdc01a542bab35bf186b020139409856c93e",
+      "name": "skill-hierarchical-complete-linkage",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-hierarchical-ward/blob/17773af8e2377599bba33ddbeb904a5c281719f9/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Select representative factors with train-only Ward hierarchical clustering on a Euclidean-compatible embedding. Use when an agent needs variance-minimizing hierarchical clustering of factor embeddings. Do not apply Ward linkage directly to an arbitrary non-Euclidean precomputed distance matrix.",
+      "head_sha": "17773af8e2377599bba33ddbeb904a5c281719f9",
+      "name": "skill-hierarchical-ward",
       "topics": []
     },
     {
@@ -1548,6 +1728,42 @@
       "topics": []
     },
     {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-kmeans-factor-clustering/blob/35d8ec673c02f09840b7605fd3cb1c210e40f0b7/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Select representative factors with train-only K-Means clustering on a declared factor embedding. Use when an agent needs a fast centroid-based baseline for factor redundancy reduction. Do not claim K-Means supports arbitrary precomputed distances or return synthetic centroids as selected factors.",
+      "head_sha": "35d8ec673c02f09840b7605fd3cb1c210e40f0b7",
+      "name": "skill-kmeans-factor-clustering",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-large-pool-factor-clustering/blob/17c6b669b2681f8058cdbd197d35d87593465e58/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Run resource-aware, train-only factor clustering with explicit missingness and scalability audits for large candidate pools. Use when an agent needs to cluster a factor pool too large for an unbounded dense workflow. Do not silently downsample candidates, truncate dates, or replace the declared method to make a run fit available resources.",
+      "head_sha": "17c6b669b2681f8058cdbd197d35d87593465e58",
+      "name": "skill-large-pool-factor-clustering",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-lhb-seat-classifier/blob/c37e556871326ba239ad33888c9cf80ea9139ef2/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "LHB seat nature classifier skill. Identifies whether a dragon-tiger list seat is an institution or a famous hot-money (游资), aggregates institution/hot-money/northbound/quant net flows, and backtests whether seat nature predicts future returns.",
+      "head_sha": "c37e556871326ba239ad33888c9cf80ea9139ef2",
+      "name": "skill-lhb-seat-classifier",
+      "topics": []
+    },
+    {
       "declaration": {
         "file": "SKILL.md",
         "url": "https://github.com/quantskills/skill-llm-alpha-generator/blob/c92effa9c8e0b74230b22f96eac3cc19b158ac77/SKILL.md"
@@ -1567,6 +1783,30 @@
       "description": "财报公告 RAG 问答系统（#42）— PandaData BUILD 技能。三路路由：数字精确算(PIT)/底仓文本BM25检索/官方披露全文按需，每条结论附官方出处四元组，证据不足即拒答。Community Project，仅研究与教育示例，非投资建议。",
       "head_sha": "a0bc3cd4b58d79bf188538521c74d4b146445da0",
       "name": "skill-llm-rag-financial-qa",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-lsy-e05-strategy-gate/blob/bbe96198a5f9520106ca6325f7faecb73eef03c3/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "策略放行协议 agent（策略上线门禁）。当用户给出一个交易策略的回测指标（信号时点/成交时点/t值/p值/超额/换手/成本/样本内外收益/回测池/缩放方式），或要求\"策略上线前检查/策略硬伤检查/放行审核\"时触发。用三态门禁（放行/拒绝/证据不足）检测 6 类硬伤并回到原证据，冻结基线验证检出率/漏报/误伤率。核心脚本 gate.py（纯函数零依赖）。",
+      "head_sha": "bbe96198a5f9520106ca6325f7faecb73eef03c3",
+      "name": "skill-lsy-e05-strategy-gate",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-lsy-e14-failure-memory/blob/38588277a530344cafa5ba6ab93425972092e7c4/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "失败研究记忆：记录失败假设、条件与证据，建立可检索记忆库；在固定任务/预算下 对照「有记忆 vs 无记忆」的重复率、耗费与新有效发现，并测试误拒有价值变体。 用于回答「失败研究记忆能否减少重复试错」。",
+      "head_sha": "38588277a530344cafa5ba6ab93425972092e7c4",
+      "name": "skill-lsy-e14-failure-memory",
       "topics": []
     },
     {
@@ -1625,6 +1865,18 @@
       "topics": []
     },
     {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-market-moving-average-width-scanning/blob/bbf4e3faffb011a9c090f4fbb8154a57292bcffc/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Research-only market breadth scanning across five Chinese equity universes using moving-average participation, causal indicators, and validated artifacts.",
+      "head_sha": "bbf4e3faffb011a9c090f4fbb8154a57292bcffc",
+      "name": "skill-market-moving-average-width-scanning",
+      "topics": []
+    },
+    {
       "declaration": {
         "file": "SKILL.md",
         "url": "https://github.com/quantskills/skill-market-regime-analysis/blob/ce1301568000a7ed4972ec5b305867d59cfba0c7/SKILL.md"
@@ -1633,6 +1885,18 @@
       "description": "Analyze Chinese A-share market regimes by combining index data, macro indicators, futures term structure, and volatility clustering. Use when an agent needs to: (1) classify market states (bull/bear/sideways/high-vol/low-vol), (2) detect regime shifts using Hidden Markov Models or threshold rules, (3) evaluate factor performance conditional on regimes, (4) generate regime-aware risk forecasts, or (5) build regime-switching trading strategies using Pandadata APIs (get_index_daily, get_macro_*, get_future_term_structure, get_future_basis) and panda_backtest.",
       "head_sha": "ce1301568000a7ed4972ec5b305867d59cfba0c7",
       "name": "skill-market-regime-analysis",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-markov-factor-clustering/blob/b722a80dac1ad8ac3b3b2fdf345285b73d734b17/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Detect train-only factor communities with Markov Clustering on a declared similarity graph. Use when an agent needs flow-based communities controlled by expansion and inflation parameters. Do not tune graph pruning or inflation using validation or OOS performance.",
+      "head_sha": "b722a80dac1ad8ac3b3b2fdf345285b73d734b17",
+      "name": "skill-markov-factor-clustering",
       "topics": []
     },
     {
@@ -1699,6 +1963,18 @@
       "description": "Run evidence-driven or deterministic grid hyperparameter search for quantitative multi-factor models. Use when an agent needs legacy-compatible RankIC-IR LGBM/MLP results, or explicitly opts into robust block RankIC, common-seed confirmation, strict point-in-time checks, and sealed holdout evaluation.",
       "head_sha": "1096589d3e64a71b82b60275aa094eca9ac522ee",
       "name": "skill-model-hpo-evidence-driven",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-model-label-blo/blob/9b958578c164dfe67745dd5ef5a75accf29a80a3/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Train a standalone BLO-V2 MLP on user-provided multi-horizon financial labels or price data, select on chronological validation, and export cross-sectional prediction signals.",
+      "head_sha": "9b958578c164dfe67745dd5ef5a75accf29a80a3",
+      "name": "skill-model-label-blo",
       "topics": []
     },
     {
@@ -2011,6 +2287,42 @@
       "topics": []
     },
     {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-q2-roll-cta/blob/ea23b7ed66c70b5499511191409b5920ea047b81/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Commodity-futures roll-rule comparison BUILD: replays the same frozen 60-day momentum CTA signal under fixed-date, open-interest-confirmed, and gradual three-day rolls, then reports after-cost return, drawdown, roll cost share, and roll-ledger statistics. Use when an agent needs to compare futures roll rules, audit roll cost and roll gaps, reproduce a CTA roll ledger, or explain how roll timing changes real contract PnL rather than paper returns.",
+      "head_sha": "ea23b7ed66c70b5499511191409b5920ea047b81",
+      "name": "skill-q2-roll-cta",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-q4-seat-alpha/blob/4491c497fbedfad062ad8d285847aa7b9ffa7040/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Futures seat-position Alpha: computes F1 seat-change, F5 net-margin concentration, F6 family-seat reversal, and F8 family-vs-major divergence factors, then tests the equal-weight ensemble against a frozen CTA baseline with weekly signals, next-open execution, IC, and after-cost long-short returns. Use when an agent needs to build or audit futures seat factors, compare seat signals with CTA, check publication lag sensitivity, or reproduce the Q4 seat-signal study.",
+      "head_sha": "4491c497fbedfad062ad8d285847aa7b9ffa7040",
+      "name": "skill-q4-seat-alpha",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-q6-risk-budget/blob/8f30ae3e1a0339eef00798c65cd4975e98fc7310/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "CTA portfolio risk-budget BUILD: on a frozen commodity CTA return matrix, compares equal weight, volatility targeting, and equal-risk-contribution (ERC) allocations with monthly rebalancing, 60-day covariance, leverage and margin caps, and after-cost metrics. Use when an agent needs to test whether risk budgeting improves after-cost CTA performance, audit leverage and margin usage, compare ERC with equal weight, or reproduce the Q6 risk-budget study.",
+      "head_sha": "8f30ae3e1a0339eef00798c65cd4975e98fc7310",
+      "name": "skill-q6-risk-budget",
+      "topics": []
+    },
+    {
       "declaration": {
         "file": "SKILL.md",
         "url": "https://github.com/quantskills/skill-qbti/blob/55e65e52ce485641ba09717cb3c9e9a044facd13/SKILL.md"
@@ -2154,6 +2466,18 @@
       "topics": []
     },
     {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-related-party-transaction-audit/blob/172021d525e259bb84120d88153d7741f196b0a6/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "A-share related-party transaction audit using Pandadata get_stock_rela_party_trans, with amount/control risk grading and production parquet output.",
+      "head_sha": "172021d525e259bb84120d88153d7741f196b0a6",
+      "name": "skill-related-party-transaction-audit",
+      "topics": []
+    },
+    {
       "declaration": {
         "file": "SKILL.md",
         "url": "https://github.com/quantskills/skill-report-replication/blob/caed18abbeffb4b08e0f26950f79b9900f9f32dc/SKILL.md"
@@ -2173,6 +2497,18 @@
       "description": "Run residual-guided multi-path factor selection for quantitative factor banks using Ridge training residuals or LightGBM temporal OOF residuals, deterministic or randomized Beam Search, exhaustive joint-CV pool search, validated feature caches, multi-run stability diagnostics, sealed OOS evaluation, and explicit handoff of frozen OOS signals to the registered $factor-backtest Skill. Use when Codex needs complementary factor discovery, compact factor-set search, temporal-CV path selection, factor-bank materialization, frozen OOS predictions, or selected-signal backtesting for returns, NAV, drawdown, holdings, turnover, benchmark-relative, or hedged performance, including Chinese requests such as 因子筛选后回测、收益验证、净值、回撤、持仓、换手或对冲表现.",
       "head_sha": "2aff39b0993a30f8276d986cfc45a712a8063142",
       "name": "skill-residual-guided-factor-selection",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-return-curve-similarity/blob/e4409b5e2d7d5e65cd7152c70861ff04c25ee2fb/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Remove redundant factors by comparing train-only factor return or evaluation curves and retaining real representatives. Use when an agent needs to reduce a factor pool using similarity between historical factor curves. Do not use this skill for raw-data quality filtering, predictive-model fitting, or OOS-driven threshold selection.",
+      "head_sha": "e4409b5e2d7d5e65cd7152c70861ff04c25ee2fb",
+      "name": "skill-return-curve-similarity",
       "topics": []
     },
     {
@@ -2228,6 +2564,18 @@
       "description": "行业轮动与市场状态识别技能：用相对强弱、宽度、参与度和失效条件，判断市场资金是在切换领导者、做均值回归，还是只是被单日新闻扰动。",
       "head_sha": "a14e7fb69cd116d3068a66fb7eb95898001f518b",
       "name": "skill-rotation-radar",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-sector-group-pocket-pivot/blob/10054f561cacbe10ff0fba7479e103552c7aceed/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Use when scanning, replaying, or validating the sector-group pocket-pivot research workflow in this repository.",
+      "head_sha": "10054f561cacbe10ff0fba7479e103552c7aceed",
+      "name": "skill-sector-group-pocket-pivot",
       "topics": []
     },
     {
@@ -2305,6 +2653,18 @@
       "description": "索罗斯反身性识别器（#48）— PandaData BUILD 技能。双环模型(快环情绪-资金/慢环基本面-资本)识别自我强化行情，输出八阶段+仓位纪律+脆弱预警(质押/解禁/大宗)。Community Project，不预测顶底，仅研究与教育示例，非投资建议。",
       "head_sha": "e4b48925c360aadd8c6ac56e450145591ec187be",
       "name": "skill-soros-reflexivity-detector",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-spectral-clustering/blob/175685fab0a5602435eded20259b252845b82283/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Select representative factors with train-only spectral clustering on a factor-similarity graph. Use when an agent needs graph-based clusters that need not be linearly separable in the original factor embedding. Do not silently accept a non-finite or degenerate affinity matrix; fail with explicit diagnostics.",
+      "head_sha": "175685fab0a5602435eded20259b252845b82283",
+      "name": "skill-spectral-clustering",
       "topics": []
     },
     {
@@ -2405,6 +2765,18 @@
       "description": "",
       "head_sha": "f04814fb892befd723296fff0e6901b3b9f6b732",
       "name": "skill-strategy-performance-report",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-strategy-scoring/blob/64c0b491342843ae49335bc11f4737bbe585ce06/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "策略打分 agent（策略体检报告）。当用户给出一个交易策略的回测指标（年化收益/回撤/夏普/胜率/t值/p值/样本量等），或要求\"评估策略好坏/给策略打分/策略体检\"时触发。用六维评分卡输出 0-100 综合分 + A/B/C/D 评级 + 六维得分 + 可解释诊断。核心脚本 strategy_score.py（纯函数零依赖）。",
+      "head_sha": "64c0b491342843ae49335bc11f4737bbe585ce06",
+      "name": "skill-strategy-scoring",
       "topics": []
     },
     {
@@ -2617,5 +2989,5 @@
     }
   ],
   "schema_version": "1.0.0",
-  "sha256": "sha256:c2de526b4ae2cab84119bc946a048157f941445461117318371e2218a4fc12e9"
+  "sha256": "sha256:ecb004844b01b2b71a849acb9b0f70d8c78812a1a92892d7f84643b5f69c74c6"
 }
