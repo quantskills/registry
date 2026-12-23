@@ -256,6 +256,26 @@
       "type": "skill"
     },
     {
+      "category": "04",
+      "description": "Screens A-share filings for seven accounting red flags using point-in-time evidence and identifies missing inputs.",
+      "name": "accounting-red-flag-detector",
+      "source": {
+        "repo": "quantskills/skill-accounting-red-flag-detector",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Train-only Affinity Propagation for direct exemplar factor selection.",
+      "name": "affinity-propagation-factor-clustering",
+      "source": {
+        "repo": "quantskills/skill-affinity-propagation-factor-clustering",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
       "category": "03",
       "description": "Computes monthly agricultural-futures seasonality from daily prices and overlays crop-calendar context.",
       "name": "ag-futures-seasonality",
@@ -331,6 +351,16 @@
       "name": "alpha-f8-family-main-divergence",
       "source": {
         "repo": "quantskills/skill-alpha-f8-family-main-divergence",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "08",
+      "description": "Uses rules and a language model to assess the direction and strength of A-share announcements and explain each score.",
+      "name": "announcement-scoring",
+      "source": {
+        "repo": "quantskills/skill-announcement-scoring",
         "source": "github"
       },
       "type": "skill"
@@ -431,6 +461,16 @@
       "name": "backtesting-bias-avoidance",
       "source": {
         "repo": "quantskills/skill-backtesting-bias-avoidance",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Train-only Birch subclustering followed by Ward merging for representative factor selection.",
+      "name": "birch-factor-clustering",
+      "source": {
+        "repo": "quantskills/skill-birch-factor-clustering",
         "source": "github"
       },
       "type": "skill"
@@ -546,6 +586,16 @@
       "type": "skill"
     },
     {
+      "category": "02",
+      "description": "Train-only consensus clustering across multiple methods for stable representative factor selection.",
+      "name": "consensus-factor-clustering",
+      "source": {
+        "repo": "quantskills/skill-consensus-factor-clustering",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
       "category": "07",
       "description": "Evaluates trading safeguards in offline replay with duplicate input, prompt perturbation, missing quotes, and timeout retries.",
       "name": "constraint-stress-test",
@@ -621,6 +671,16 @@
       "name": "derivatives-pricing-stochastic-calculus",
       "source": {
         "repo": "quantskills/skill-derivatives-pricing-stochastic-calculus",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "08",
+      "description": "Compares A-share filing dates, earnings forecasts and preliminary results to flag delays and inconsistent disclosures.",
+      "name": "disclosure-calendar",
+      "source": {
+        "repo": "quantskills/skill-disclosure-calendar",
         "source": "github"
       },
       "type": "skill"
@@ -791,6 +851,26 @@
       "name": "factor-blend",
       "source": {
         "repo": "quantskills/skill-factor-blend",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Computes 241 Factor Calendar formulas from daily market data and point-in-time fundamentals.",
+      "name": "factor-calendar-formulas",
+      "source": {
+        "repo": "quantskills/skill-factor-calendar-formulas",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Factor coverage and data-integrity screening before downstream factor research.",
+      "name": "factor-coverage-filter",
+      "source": {
+        "repo": "quantskills/skill-factor-coverage-filter",
         "source": "github"
       },
       "type": "skill"
@@ -1026,6 +1106,16 @@
       "type": "skill"
     },
     {
+      "category": "04",
+      "description": "Estimates futures strategy capacity from participation, impact costs, contract rolls and margin headroom across capital levels.",
+      "name": "futures-capacity-boundary",
+      "source": {
+        "repo": "quantskills/skill-futures-capacity-boundary",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
       "category": "02",
       "description": "Commodity-futures CTA factor library — computes a structured date×variety factor panel (time-series & cross-sectional momentum, carry/roll, term structure, positioning/COT, inventory, volatility). Use when the user asks for 商品期货因子、 CTA 信号、动量/carry/期限结构/库存/持仓因子, a factor panel for futures backtesting, or futures factor IC. Fills the ecosystem gap of ZERO futures factor libraries (vs 10 for equities). Emits factor values for the factor toolchain (factor-evaluate / ic-analysis / backtest), NOT human-readable reports.",
       "name": "futures-cta-alpha",
@@ -1106,6 +1196,16 @@
       "type": "skill"
     },
     {
+      "category": "02",
+      "description": "Train-only diagonal-covariance Gaussian Mixture clustering for representative factor selection.",
+      "name": "gaussian-mixture-factor-clustering",
+      "source": {
+        "repo": "quantskills/skill-gaussian-mixture-factor-clustering",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
       "category": "03",
       "description": "Uses public data to study global commodity-futures term structure, roll yield, and spreads.",
       "name": "global-commodity-term-structure",
@@ -1156,11 +1256,61 @@
       "type": "skill"
     },
     {
+      "category": "02",
+      "description": "Deterministic train-only greedy K-Medoids selection of real factor medoids.",
+      "name": "greedy-kmedoids",
+      "source": {
+        "repo": "quantskills/skill-greedy-kmedoids",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
       "category": "04",
       "description": "A-share cumulative guarantee risk scanning: guarantee ratio, excess guarantee, and high-debt-ratio guarantee monitoring and alerting.",
       "name": "guarantee-risk-scan",
       "source": {
         "repo": "quantskills/skill-guarantee-risk-scan",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Train-only HDBSCAN density clustering for factor clusters and outliers.",
+      "name": "hdbscan-factor-clustering",
+      "source": {
+        "repo": "quantskills/skill-hdbscan-factor-clustering",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Train-only average-linkage agglomerative clustering for representative factor selection.",
+      "name": "hierarchical-average-linkage",
+      "source": {
+        "repo": "quantskills/skill-hierarchical-average-linkage",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Train-only complete-linkage agglomerative clustering for representative factor selection.",
+      "name": "hierarchical-complete-linkage",
+      "source": {
+        "repo": "quantskills/skill-hierarchical-complete-linkage",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Train-only Ward hierarchical clustering on standardized factor curve embeddings.",
+      "name": "hierarchical-ward",
+      "source": {
+        "repo": "quantskills/skill-hierarchical-ward",
         "source": "github"
       },
       "type": "skill"
@@ -1367,6 +1517,36 @@
     },
     {
       "category": "02",
+      "description": "Train-only standard K-Means clustering for representative factor selection.",
+      "name": "kmeans-factor-clustering",
+      "source": {
+        "repo": "quantskills/skill-kmeans-factor-clustering",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Train-only clustering and representative selection for large factor pools.",
+      "name": "large-pool-factor-clustering",
+      "source": {
+        "repo": "quantskills/skill-large-pool-factor-clustering",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "04",
+      "description": "Classifies A-share trading seats, aggregates net purchases by participant type and tests their relationship to subsequent returns.",
+      "name": "lhb-seat-classifier",
+      "source": {
+        "repo": "quantskills/skill-lhb-seat-classifier",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
       "description": "Mine formulaic alpha factors end to end: LLM 主导生成候选公式 → 三层校验（白名单/量纲/前视）→ warm-start 遗传编程精修 → AlphaEval 五维打分 → LLM 经济解释 → 自包含 HTML 报告，返回结构化因子结果。Use when the user wants to mine/discover alpha factors, generate formulaic (expression-tree) trading factors, run LLM+GP factor search, or evaluate factor predictive power (RankIC) on stocks or futures. 只挖因子、不做回测（回测归另一 skill）。",
       "name": "llm-alpha-generator",
       "source": {
@@ -1381,6 +1561,26 @@
       "name": "llm-rag-financial-qa",
       "source": {
         "repo": "quantskills/skill-llm-rag-financial-qa",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "07",
+      "description": "Reviews six backtest risks, including look-ahead bias, overfitting and omitted costs, and reports whether the evidence supports release.",
+      "name": "lsy-e05-strategy-gate",
+      "source": {
+        "repo": "quantskills/skill-lsy-e05-strategy-gate",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "07",
+      "description": "Records failed hypotheses and compares repeated work and false rejections with and without access to prior research.",
+      "name": "lsy-e14-failure-memory",
+      "source": {
+        "repo": "quantskills/skill-lsy-e14-failure-memory",
         "source": "github"
       },
       "type": "skill"
@@ -1437,10 +1637,30 @@
     },
     {
       "category": "04",
+      "description": "Tracks market breadth across five Chinese equity universes using the share of stocks above each moving average.",
+      "name": "market-moving-average-width-scanning",
+      "source": {
+        "repo": "quantskills/skill-market-moving-average-width-scanning",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "04",
       "description": "Classifies A-share market regimes using index, macro, futures term-structure, and volatility features.",
       "name": "market-regime-analysis",
       "source": {
         "repo": "quantskills/skill-market-regime-analysis",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Train-only Markov Clustering on a factor similarity graph.",
+      "name": "markov-factor-clustering",
+      "source": {
+        "repo": "quantskills/skill-markov-factor-clustering",
         "source": "github"
       },
       "type": "skill"
@@ -1501,6 +1721,16 @@
       "name": "model-hpo-evidence-driven",
       "source": {
         "repo": "quantskills/skill-model-hpo-evidence-driven",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "06",
+      "description": "Trains a BLO-V2 model with multiple label horizons, validates it chronologically and exports cross-sectional equity predictions.",
+      "name": "model-label-blo",
+      "source": {
+        "repo": "quantskills/skill-model-label-blo",
         "source": "github"
       },
       "type": "skill"
@@ -1787,6 +2017,36 @@
     },
     {
       "category": "05",
+      "description": "Compares net returns, drawdowns and turnover under fixed-date, open-interest and gradual roll rules for one futures momentum signal.",
+      "name": "q2-roll-cta",
+      "source": {
+        "repo": "quantskills/skill-q2-roll-cta",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Evaluates four futures position factors and an equal-weight blend for out-of-sample performance, look-ahead bias and overfitting.",
+      "name": "q4-seat-alpha",
+      "source": {
+        "repo": "quantskills/skill-q4-seat-alpha",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "05",
+      "description": "Compares equal weights, volatility targets and equal risk contributions under leverage, margin and turnover constraints.",
+      "name": "q6-risk-budget",
+      "source": {
+        "repo": "quantskills/skill-q6-risk-budget",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "05",
       "description": "Translates a five-part user questionnaire into factor directions and strategy parameters.",
       "name": "qbti",
       "source": {
@@ -1896,6 +2156,16 @@
       "type": "skill"
     },
     {
+      "category": "04",
+      "description": "Audits A-share related-party disclosures, normalizes transaction amounts and summarizes counterparties and relationships.",
+      "name": "related-party-transaction-audit",
+      "source": {
+        "repo": "quantskills/skill-related-party-transaction-audit",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
       "category": "06",
       "description": "Guides conversion of research reports into reproducible analysis workflows.",
       "name": "report-replication",
@@ -1911,6 +2181,16 @@
       "name": "residual-guided-factor-selection",
       "source": {
         "repo": "quantskills/skill-residual-guided-factor-selection",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Train-only return-curve similarity selection for factor redundancy reduction.",
+      "name": "return-curve-similarity",
+      "source": {
+        "repo": "quantskills/skill-return-curve-similarity",
         "source": "github"
       },
       "type": "skill"
@@ -1961,6 +2241,16 @@
       "name": "rotation-radar",
       "source": {
         "repo": "quantskills/skill-rotation-radar",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "05",
+      "description": "Scans and replays pocket pivot signals within sector groups and checks their price and volume conditions.",
+      "name": "sector-group-pocket-pivot",
+      "source": {
+        "repo": "quantskills/skill-sector-group-pocket-pivot",
         "source": "github"
       },
       "type": "skill"
@@ -2031,6 +2321,16 @@
       "name": "soros-reflexivity-detector",
       "source": {
         "repo": "quantskills/skill-soros-reflexivity-detector",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Train-only spectral clustering from a factor-similarity affinity graph.",
+      "name": "spectral-clustering",
+      "source": {
+        "repo": "quantskills/skill-spectral-clustering",
         "source": "github"
       },
       "type": "skill"
@@ -2121,6 +2421,16 @@
       "name": "strategy-performance-report",
       "source": {
         "repo": "quantskills/skill-strategy-performance-report",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "07",
+      "description": "Reviews strategy backtests across return quality, risk, stability, significance, robustness and capacity costs.",
+      "name": "strategy-scoring",
+      "source": {
+        "repo": "quantskills/skill-strategy-scoring",
         "source": "github"
       },
       "type": "skill"
