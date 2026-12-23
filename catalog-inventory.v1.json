@@ -94,11 +94,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/agent-earnings-surprise-hunter/blob/9f0f184106c0ae0436f8af115c2bb61153ac482d/SKILL.md"
+        "url": "https://github.com/agent-earnings-surprise-hunter/blob/bf67b17cacbe28c4c8609ab38d1066c13d93226a/SKILL.md"
       },
       "default_branch": "main",
       "description": "财报季 Surprise/暴雷猎手 Agent。获取财报预告、一致预期、审计意见，计算偏离度并生成分析报告。支持A股/港股/美股。",
-      "head_sha": "9f0f184106c0ae0436f8af115c2bb61153ac482d",
+      "head_sha": "bf67b17cacbe28c4c8609ab38d1066c13d93226a",
       "name": "agent-earnings-surprise-hunter",
       "topics": []
     },
@@ -926,11 +926,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-dl-tcn-shortterm/blob/1733a8a9f7653ef0063b56a2221c7f82df759e1c/SKILL.md"
+        "url": "https://github.com/skill-dl-tcn-shortterm/blob/9ddd4f08a560b13fd3f4af2c066e4b255bbee653/SKILL.md"
       },
       "default_branch": "main",
       "description": "Agent-neutral causal TCN research skill for 1-5 day cross-sectional signals from financial minute bars",
-      "head_sha": "1733a8a9f7653ef0063b56a2221c7f82df759e1c",
+      "head_sha": "9ddd4f08a560b13fd3f4af2c066e4b255bbee653",
       "name": "skill-dl-tcn-shortterm",
       "topics": []
     },
@@ -3529,5 +3529,5 @@
     }
   ],
   "schema_version": "1.0.0",
-  "sha256": "sha256:6d021208ff22c8d28505b5a2228466b27e35a1fc7270263b5f1a442986a64252"
+  "sha256": "sha256:b7ced73b2b1882ecead5cf0f585317eb63289f75332828cf5f438fb531160f9f"
 }

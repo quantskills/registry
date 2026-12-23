@@ -118,7 +118,7 @@ flowchart LR
 ## 📊 当前收录快照
 
 <!-- registry-snapshot:start -->
-Catalog snapshot: `sha256:486e04d55a9c597a6ffdebcc1667934296510b95667ae466f6375e53d8e534ec`; public assets: 304.
+Catalog snapshot: `sha256:c1ddb1314a5e7bd96ab066aff3515ae29374af61916c063ade0c0b99ed3eeafd`; public assets: 304.
 <!-- registry-snapshot:end -->
 
 > 此快照会随每夜扫描变化，实时清单以 [INDEX.md](INDEX.md) / [registry.json](registry.json) 为准。
