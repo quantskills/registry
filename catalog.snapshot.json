@@ -364,7 +364,7 @@
       },
       "catalog_status": "approved",
       "category": "09",
-      "commit_sha": "9f0f184106c0ae0436f8af115c2bb61153ac482d",
+      "commit_sha": "bf67b17cacbe28c4c8609ab38d1066c13d93226a",
       "declaration_file": "AGENTS.md",
       "declaration_status": "legacy",
       "default_branch": "main",
@@ -372,7 +372,7 @@
       "health": "frozen-declaration-only",
       "interface": null,
       "interface_status": "pending-maintainer",
-      "last_validated": "2026-09-01",
+      "last_validated": "2026-12-23",
       "license": "GPL-3.0-only",
       "maintainer_type": "community",
       "name": "agent-earnings-surprise-hunter",
@@ -3537,7 +3537,7 @@
       },
       "catalog_status": "approved",
       "category": "06",
-      "commit_sha": "1733a8a9f7653ef0063b56a2221c7f82df759e1c",
+      "commit_sha": "9ddd4f08a560b13fd3f4af2c066e4b255bbee653",
       "declaration_file": "SKILL.md",
       "declaration_status": "legacy",
       "default_branch": "main",
@@ -3545,7 +3545,7 @@
       "health": "frozen-declaration-only",
       "interface": null,
       "interface_status": "pending-maintainer",
-      "last_validated": "2026-09-01",
+      "last_validated": "2026-12-23",
       "license": "GPL-3.0-only",
       "maintainer_type": "community",
       "name": "skill-dl-tcn-shortterm",
@@ -13665,8 +13665,8 @@
   },
   "publication": {
     "assignments_sha256": "sha256:9d8f8dc5e3d92e3218a023c62c1d473cd5390613180e72209e81b0ac5f4225ce",
-    "inventory_sha256": "sha256:6d021208ff22c8d28505b5a2228466b27e35a1fc7270263b5f1a442986a64252",
-    "manifest_sha256": "sha256:b920a596ec0ef7d8ce0a39b1baee0346141c4e2507e480ddb1732eac7cf57937",
+    "inventory_sha256": "sha256:b7ced73b2b1882ecead5cf0f585317eb63289f75332828cf5f438fb531160f9f",
+    "manifest_sha256": "sha256:c480a375e4cda8187e27cec099b0b9ca2c67eff38527bfde034888c790684196",
     "published_interfaces": [
       {
         "default_branch": "main",
@@ -13709,7 +13709,7 @@
     }
   ],
   "schema_version": "1.0.0",
-  "snapshot_id": "sha256:486e04d55a9c597a6ffdebcc1667934296510b95667ae466f6375e53d8e534ec",
+  "snapshot_id": "sha256:c1ddb1314a5e7bd96ab066aff3515ae29374af61916c063ade0c0b99ed3eeafd",
   "taxonomy": {
     "categories": {
       "01": {

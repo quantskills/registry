@@ -2,12 +2,6 @@
   "schema": "quantskills.community-update-proposals.v1",
   "proposals": [
     {
-      "asset_id": "agent-earnings-surprise-hunter",
-      "commit_sha": "ba55b1a43f0c96f2639827d43bde1ef255b961f0",
-      "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
       "asset_id": "skill-a1-lhb-tracking",
       "commit_sha": "a89b4a3d8ed7ffc4d8e3fabed44a92fd9c40f255",
       "reason": "changed",
@@ -28,12 +22,6 @@
     {
       "asset_id": "skill-dl-autoencoder-anomaly",
       "commit_sha": "ab43e097eba32d7fb21ceff8b891be393416879e",
-      "reason": "changed",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-dl-tcn-shortterm",
-      "commit_sha": "9411104d04dd2e03867d59f610f4f60d08eb3f40",
       "reason": "changed",
       "status": "maintainer_review_required"
     },
