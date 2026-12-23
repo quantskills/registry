@@ -3,11 +3,11 @@
     {
       "declaration": {
         "file": "AGENTS.md",
-        "url": "https://github.com/quantskills/agent-alpha-portfolio-guardian/blob/f3744dfae726fa64a6127e6427ff2e29f9cc7cb5/AGENTS.md"
+        "url": "https://github.com/agent-alpha-portfolio-guardian/blob/d2c3154dae2e1a009eba52ddc7c474d2de4af1ea/AGENTS.md"
       },
       "default_branch": "main",
       "description": "多因子组合健康度守卫 Agent",
-      "head_sha": "f3744dfae726fa64a6127e6427ff2e29f9cc7cb5",
+      "head_sha": "d2c3154dae2e1a009eba52ddc7c474d2de4af1ea",
       "name": "agent-alpha-portfolio-guardian",
       "topics": []
     },
@@ -15,22 +15,22 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "AGENTS.md",
-        "url": "https://github.com/quantskills/agent-cfe-ctd-irr/blob/e9dc6f761a32a2213952c6146ce8fb05fed6d9bd/AGENTS.md"
+        "url": "https://github.com/agent-cfe-ctd-irr/blob/6d39c76056dab07cfa323e6876bb5e5880641806/AGENTS.md"
       },
       "default_branch": "main",
       "description": "国债期货 CTD / IRR / BNOC 复现与可执行边界研究 Agent。Use when a research agent needs to reproduce cheapest-to-deliver, implied repo rate and net basis on a frozen snapshot, scan financing and CTD-switch scenarios, and state an evidence-bounded execution boundary without trading instructions.",
-      "head_sha": "e9dc6f761a32a2213952c6146ce8fb05fed6d9bd",
+      "head_sha": "6d39c76056dab07cfa323e6876bb5e5880641806",
       "name": "agent-cfe-ctd-irr",
       "topics": []
     },
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/agent-corporate-governance-scanner/blob/6a685a7f0e6524808cf7fffeaca9d4e61b00bca1/SKILL.md"
+        "url": "https://github.com/agent-corporate-governance-scanner/blob/683911177fc097a414faab09976edf4530c40b72/SKILL.md"
       },
       "default_branch": "main",
       "description": "公司治理综合评分 Agent。9维度治理风险打分(0-100)+逐项证据链：诉讼/关联交易/担保/合同/中介/股权/违规/举牌/审计意见。LLM编排 + PandaData 数据驱动。",
-      "head_sha": "6a685a7f0e6524808cf7fffeaca9d4e61b00bca1",
+      "head_sha": "683911177fc097a414faab09976edf4530c40b72",
       "name": "agent-corporate-governance-scanner",
       "topics": []
     },
@@ -49,11 +49,11 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "AGENTS.md",
-        "url": "https://github.com/quantskills/agent-cross-market-event-radar/blob/b2cf19bec2ee9fa4f70e815b7f9bc75b0c03979d/AGENTS.md"
+        "url": "https://github.com/agent-cross-market-event-radar/blob/a4f73b637ba4f711832cef07f7f68f9f42acfa65/AGENTS.md"
       },
       "default_branch": "main",
       "description": "Cross-market corporate event radar using PandaData for research monitoring; no order execution.",
-      "head_sha": "b2cf19bec2ee9fa4f70e815b7f9bc75b0c03979d",
+      "head_sha": "a4f73b637ba4f711832cef07f7f68f9f42acfa65",
       "name": "agent-cross-market-event-radar",
       "topics": []
     },
@@ -104,11 +104,11 @@
     {
       "declaration": {
         "file": "AGENTS.md",
-        "url": "https://github.com/quantskills/agent-for-liangshuyuan-tasks/blob/0405bd04862326010e9376cab4b4c15f52bb35a6/AGENTS.md"
+        "url": "https://github.com/agent-for-liangshuyuan-tasks/blob/9fee240cc29e6f0eb96fc8f5b24c2e330450423f/AGENTS.md"
       },
       "default_branch": "master",
       "description": "量枢学院多 Agent 协作框架——基于 Claude Code 的量化交易工具开发平台，将任务需求自动分析、路由、开发、测试、发布全流程自动化。内置 6 个专业 Agent，支持 BUILD 工具与 Alpha 因子的 Skill 架构开发。",
-      "head_sha": "0405bd04862326010e9376cab4b4c15f52bb35a6",
+      "head_sha": "9fee240cc29e6f0eb96fc8f5b24c2e330450423f",
       "name": "agent-for-liangshuyuan-tasks",
       "topics": []
     },
@@ -137,11 +137,11 @@
     {
       "declaration": {
         "file": "AGENTS.md",
-        "url": "https://github.com/quantskills/agent-macro-driven-rotation/blob/b9c2a88228034bdd7ec4b7b908b923fc0f68d2d2/AGENTS.md"
+        "url": "https://github.com/agent-macro-driven-rotation/blob/59d2896e7e87faf466f7f367cebad9962e9766c9/AGENTS.md"
       },
       "default_branch": "main",
       "description": "",
-      "head_sha": "b9c2a88228034bdd7ec4b7b908b923fc0f68d2d2",
+      "head_sha": "59d2896e7e87faf466f7f367cebad9962e9766c9",
       "name": "agent-macro-driven-rotation",
       "topics": []
     },
@@ -160,11 +160,11 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "AGENTS.md",
-        "url": "https://github.com/quantskills/agent-market-style-adaptive/blob/a7c2951888b69975e3f6dc3f6fcc49e3c197ff07/AGENTS.md"
+        "url": "https://github.com/agent-market-style-adaptive/blob/a63dba1aa2913ef516cb7a3e9b4257ffd315c1ee/AGENTS.md"
       },
       "default_branch": "master",
       "description": "Coordinate point-in-time A-share small-cap selection, domestic-listed global ETF rotation, low-volatility blue-chip selection, market-regime allocation, portfolio risk controls, reproducible backtests, and attribution. Use for research workflows that need deterministic style adaptation from Pandadata evidence; never use it to place live orders.",
-      "head_sha": "a7c2951888b69975e3f6dc3f6fcc49e3c197ff07",
+      "head_sha": "a63dba1aa2913ef516cb7a3e9b4257ffd315c1ee",
       "name": "agent-market-style-adaptive",
       "topics": []
     },
@@ -172,22 +172,22 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "AGENTS.md",
-        "url": "https://github.com/quantskills/agent-quant-failure-triage/blob/121cda5defbfabb9f743b1e467f9e773adc975ef/AGENTS.md"
+        "url": "https://github.com/agent-quant-failure-triage/blob/1a2f4e24fe6cae191bc772a2468db4bb1d0f147e/AGENTS.md"
       },
       "default_branch": "main",
       "description": "策略与因子失效分诊 Agent：对已上线的 A 股因子或策略做急诊分诊，回答它现在还能不能用、坏的是哪一层、是市场变了还是模型坏了、现在该不该重训。策略拆成股票池 / 信号 / 风格暴露 / 择时 / 风控 / 执行六层做反事实剥离，五类死因交叉裁决并输出重训禁令、证伪条件与复核触发；文本 + 单文件 HTML 报告 + parquet。Use when a factor or strategy has started underperforming and the user needs to know which layer failed, whether the cause is internal or external, and whether retraining is allowed right now. Research and education only, not investment advice.",
-      "head_sha": "121cda5defbfabb9f743b1e467f9e773adc975ef",
+      "head_sha": "1a2f4e24fe6cae191bc772a2468db4bb1d0f147e",
       "name": "agent-quant-failure-triage",
       "topics": []
     },
     {
       "declaration": {
         "file": "AGENTS.md",
-        "url": "https://github.com/quantskills/agent-quantspace/blob/f61d98fcb78b852643de98f363efc717dce4dc44/AGENTS.md"
+        "url": "https://github.com/agent-quantspace/blob/114b2d79c2b369c3ddced28794254332c1efc426/AGENTS.md"
       },
       "default_branch": "main",
       "description": "AI-native quantitative research framework with reusable skills, strategy domains, and thin orchestration scripts. Use when a coding agent needs to build, test, or review quantitative research workflows, strategy examples, backtests, reports, or reusable quant modules inside QuantSpace.",
-      "head_sha": "f61d98fcb78b852643de98f363efc717dce4dc44",
+      "head_sha": "114b2d79c2b369c3ddced28794254332c1efc426",
       "name": "agent-quantspace",
       "topics": []
     },
@@ -203,6 +203,18 @@
       "topics": []
     },
     {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "AGENTS.md",
+        "url": "https://github.com/agent-strategy-red-team/blob/5d6e0f4fba15a37bd4e3e563a2ab0ed09c852e74/AGENTS.md"
+      },
+      "default_branch": "main",
+      "description": "策略红队 Agent：在一个期货策略投入使用前，用带合理性边界的攻击语法主动搜索能让它做错单或风险失控的条件，与固定压力清单在同一预算下比较发现率、误报和新增漏洞；用埋入缺陷和回退测试判定发现，把反例缩到最短，复跑确认，并检验修复后是否引入退化。Use when a futures strategy is about to be released and the user wants to know which plausible market or execution conditions break it, beyond a fixed stress checklist. Research and education only, not investment advice.",
+      "head_sha": "5d6e0f4fba15a37bd4e3e563a2ab0ed09c852e74",
+      "name": "agent-strategy-red-team",
+      "topics": []
+    },
+    {
       "declaration": {
         "file": "AGENTS.md",
         "url": "https://github.com/quantskills/agent-template/blob/3f6fcc2fc35db1b5b9de9e9e690e79e7eb7a57b5/AGENTS.md"
@@ -211,6 +223,18 @@
       "description": "A canonical QuantSkills agent template for authoring portable, catalog-contract v2 agent projects across Cursor, Claude Code, Codex, Hermes, and OpenClaw. Use when creating or migrating a QuantSkills agent repository.",
       "head_sha": "3f6fcc2fc35db1b5b9de9e9e690e79e7eb7a57b5",
       "name": "agent-template",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "AGENTS.md",
+        "url": "https://github.com/agent-world-model-scientist/blob/719c7d6dc5a77b0bd1c22711f367d048da878956/AGENTS.md"
+      },
+      "default_branch": "main",
+      "description": "A recursive self-improving (RSI) cross-market causal world model scientist agent for US equities, commodities, and China A-shares powered by PandaData. Every trading day it emits falsifiable probabilistic forecasts from an executable Structural Causal Model (SCM), computes information and structural surprise post-close, attributes error to specific causal edges, and triggers MDL-governed causal graph reconstruction under purged walk-forward validation.",
+      "head_sha": "719c7d6dc5a77b0bd1c22711f367d048da878956",
+      "name": "agent-world-model-scientist",
       "topics": []
     },
     {
@@ -328,66 +352,66 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-alpha-a06-hotmoney-reversal/blob/495a22d02b34c0b5d6c567ebe1e21c1b4c0986b2/SKILL.md"
+        "url": "https://github.com/skill-alpha-a06-hotmoney-reversal/blob/91440862fb43fc48d6545626d7b5132164b6d160/SKILL.md"
       },
       "default_branch": "main",
       "description": "Use this skill to calculate, validate, backtest, and publish the A06 hot-money seat cooling-reversal and collaborative-breakout Alpha factor for A-share Dragon-Tiger List data.",
-      "head_sha": "495a22d02b34c0b5d6c567ebe1e21c1b4c0986b2",
+      "head_sha": "91440862fb43fc48d6545626d7b5132164b6d160",
       "name": "skill-alpha-a06-hotmoney-reversal",
       "topics": []
     },
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-alpha-a3-streak-leader-relay/blob/666e5270367e89f9eea6b4bc4f3ec4f90b282481/SKILL.md"
+        "url": "https://github.com/skill-alpha-a3-streak-leader-relay/blob/957070922d101fe4a0f2742bf91cd631df4a031b/SKILL.md"
       },
       "default_branch": "main",
       "description": "A 股「连板龙头接力」Alpha 因子（A3）。每日从 ≥3 板候选中识别 top-N 接力标的，T+1 open 进 / T+2 vwap 出。事件型设计，绝对评分，含因子检验 + 策略层回测 + HTML 可视化。",
-      "head_sha": "666e5270367e89f9eea6b4bc4f3ec4f90b282481",
+      "head_sha": "957070922d101fe4a0f2742bf91cd631df4a031b",
       "name": "skill-alpha-a3-streak-leader-relay",
       "topics": []
     },
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-alpha-f1-position-change/blob/e1265597f5d59e7cb6aa0c6f31275928cfa87eb8/SKILL.md"
+        "url": "https://github.com/skill-alpha-f1-position-change/blob/1c1abb11d45831d35ab4f27d7b0ccc6df706e21e/SKILL.md"
       },
       "default_branch": "main",
       "description": "",
-      "head_sha": "e1265597f5d59e7cb6aa0c6f31275928cfa87eb8",
+      "head_sha": "1c1abb11d45831d35ab4f27d7b0ccc6df706e21e",
       "name": "skill-alpha-f1-position-change",
       "topics": []
     },
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-alpha-f5-member-position-concentration/blob/8cc50fc78833036648df6f1d9fd543466aacba78/SKILL.md"
+        "url": "https://github.com/skill-alpha-f5-member-position-concentration/blob/4053d3fee9db12aecf85bd167ac428123eed6ae7/SKILL.md"
       },
       "default_branch": "main",
       "description": "Use when researching or validating the F5 commodity futures member-position concentration factor in a local Panda data environment.",
-      "head_sha": "8cc50fc78833036648df6f1d9fd543466aacba78",
+      "head_sha": "4053d3fee9db12aecf85bd167ac428123eed6ae7",
       "name": "skill-alpha-f5-member-position-concentration",
       "topics": []
     },
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-alpha-f6-family-position-reverse/blob/9a09a59d6cfec241ca9589f8a72553fc67475c8a/SKILL.md"
+        "url": "https://github.com/skill-alpha-f6-family-position-reverse/blob/d037cf664ac2c99d762cb9ed03b7e210d77c435c/SKILL.md"
       },
       "default_branch": "main",
       "description": "Use when researching or validating the F6 commodity futures family-position reverse factor in a local Panda data environment.",
-      "head_sha": "9a09a59d6cfec241ca9589f8a72553fc67475c8a",
+      "head_sha": "d037cf664ac2c99d762cb9ed03b7e210d77c435c",
       "name": "skill-alpha-f6-family-position-reverse",
       "topics": []
     },
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-alpha-f8-family-main-divergence/blob/3ccd5923eee4a0519f56047abf3971c2287d2083/SKILL.md"
+        "url": "https://github.com/skill-alpha-f8-family-main-divergence/blob/344a46382241e3b46c8384478d856ec8791c714f/SKILL.md"
       },
       "default_branch": "main",
       "description": "Use when researching or validating the F8 commodity futures broker-position divergence factor in a local Panda data environment.",
-      "head_sha": "3ccd5923eee4a0519f56047abf3971c2287d2083",
+      "head_sha": "344a46382241e3b46c8384478d856ec8791c714f",
       "name": "skill-alpha-f8-family-main-divergence",
       "topics": []
     },
@@ -417,55 +441,55 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-audit-opinion-scanner/blob/58b250453ac6d2390bf7ee352153b34a14241aa3/SKILL.md"
+        "url": "https://github.com/skill-audit-opinion-scanner/blob/3f7124ed0686584683872dc81aa8747557e42f74/SKILL.md"
       },
       "default_branch": "main",
       "description": "多维财务分析系统。涵盖审计意见扫描、25项财务科目缓存、15项比率计算、行业分类对标、5维快速评分、8段深度分析、综合风险检测。从排雷到估值到 AI 解读，一条流水线完成。",
-      "head_sha": "58b250453ac6d2390bf7ee352153b34a14241aa3",
+      "head_sha": "3f7124ed0686584683872dc81aa8747557e42f74",
       "name": "skill-audit-opinion-scanner",
       "topics": []
     },
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-b11-auto-stop-loss-take-profit/blob/bb7ba0deee3d2a8be2ab1d027792fa981dc6e8ed/SKILL.md"
+        "url": "https://github.com/skill-b11-auto-stop-loss-take-profit/blob/80e8497beb09238f0e9b4db4454ce0af582007f6/SKILL.md"
       },
       "default_branch": "main",
       "description": "当需要对 A 股和期货持仓做自动止盈止损与仓位管理时，使用此 skill。支持次日高开止盈、次日低开止损、持仓满2交易日强平、单票名义仓位上限控制。交易日历唯一来源 = panda_data.get_trade_cal（硬依赖）。",
-      "head_sha": "bb7ba0deee3d2a8be2ab1d027792fa981dc6e8ed",
+      "head_sha": "80e8497beb09238f0e9b4db4454ce0af582007f6",
       "name": "skill-b11-auto-stop-loss-take-profit",
       "topics": []
     },
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-b12-intraday-position-manager/blob/d61d0ff1dece71ab457fdbf3e0e48ee3415817d3/SKILL.md"
+        "url": "https://github.com/skill-b12-intraday-position-manager/blob/fd55b752582cc4545a6a99907af8e8defd0c4af6/SKILL.md"
       },
       "default_branch": "main",
       "description": "当需要对日内多品种持仓做动态仓位管理时，使用此 skill。支持 A股/A股ETF/股指期货/商品期货/港股+ETF；区分 T+1/T+0、昨仓/今仓、保证金/现金，输出标准 8 字段调仓指令。",
-      "head_sha": "d61d0ff1dece71ab457fdbf3e0e48ee3415817d3",
+      "head_sha": "fd55b752582cc4545a6a99907af8e8defd0c4af6",
       "name": "skill-b12-intraday-position-manager",
       "topics": []
     },
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-b6-limitup-pool/blob/54568d9aeec73057e9f9ecd6f35870bc5b42d97a/SKILL.md"
+        "url": "https://github.com/skill-b6-limitup-pool/blob/445828adfbd324184f3aec102462472296f1066c/SKILL.md"
       },
       "default_branch": "main",
       "description": "涨停池动态管理 — panda-data BUILD 技能(B6)。每日维护涨停池，标记首板/连板数/炸板次数/回封时间，含题材分组/特殊形态/情绪面量化(分层晋级率·赚钱效应)，输出多维表格+HTML看板。",
-      "head_sha": "54568d9aeec73057e9f9ecd6f35870bc5b42d97a",
+      "head_sha": "445828adfbd324184f3aec102462472296f1066c",
       "name": "skill-b6-limitup-pool",
       "topics": []
     },
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-b7-lhb-monitor/blob/21b47bb866ac4b14cfc2edda6550d1ce2891947c/SKILL.md"
+        "url": "https://github.com/skill-b7-lhb-monitor/blob/01274fdb706aa933bf8dc783336f7f307d6e8ab2/SKILL.md"
       },
       "default_branch": "main",
       "description": "龙虎榜监控+席位标签库 — panda-data BUILD 技能(B7)。收盘后抓取龙虎榜，席位标签匹配(北向/机构/游资/量化)，生成次日关注清单；个股详情页按上榜原因拆买卖营业部，支持区间统计与交互式HTML看板(搜索/筛选/排序/展开详情)。",
-      "head_sha": "21b47bb866ac4b14cfc2edda6550d1ce2891947c",
+      "head_sha": "01274fdb706aa933bf8dc783336f7f307d6e8ab2",
       "name": "skill-b7-lhb-monitor",
       "topics": []
     },
@@ -562,33 +586,33 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-buffett-moat-screener/blob/efc80319ee9541da898059aef6e18590243c8c16/SKILL.md"
+        "url": "https://github.com/skill-buffett-moat-screener/blob/bc4d1e931c0af9b46d2b32f78bfab83818ba3daa/SKILL.md"
       },
       "default_branch": "main",
       "description": "当需要从 Panda Data 构建点时沪深 300 巴菲特式研究队列、运行 2010 起 A 股固定样本诊断、运行 2015 起美股固定研究池软评分回测、维护长期持仓状态并生成标准 Parquet 结果时，使用此 skill。该混合型 BUILD 可被 agent 或 Alpha 调用，不生成订单。",
-      "head_sha": "efc80319ee9541da898059aef6e18590243c8c16",
+      "head_sha": "bc4d1e931c0af9b46d2b32f78bfab83818ba3daa",
       "name": "skill-buffett-moat-screener",
       "topics": []
     },
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-buffett-moat-screener-lavine-version/blob/08b9457b8ee8ff93c45e317da9c40a9fc85b5563/SKILL.md"
+        "url": "https://github.com/skill-buffett-moat-screener-lavine-version/blob/ce8c15085f757b6d896acae552f973962a734715/SKILL.md"
       },
       "default_branch": "main",
       "description": "",
-      "head_sha": "08b9457b8ee8ff93c45e317da9c40a9fc85b5563",
+      "head_sha": "ce8c15085f757b6d896acae552f973962a734715",
       "name": "skill-buffett-moat-screener-lavine-version",
       "topics": []
     },
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-build-b10-factor-evaluation/blob/c736385444649aa88858d56f89b483b51fc4e14d/SKILL.md"
+        "url": "https://github.com/skill-build-b10-factor-evaluation/blob/dc4dfd5eb0be142928574e19dc61720dd42e8012/SKILL.md"
       },
       "default_branch": "main",
       "description": "Use this skill to evaluate Alpha factors with IC/RankIC, ICIR, stratified backtests, turnover, decay curves, stock-pool filters, statistical diagnostics, and standalone HTML reports.",
-      "head_sha": "c736385444649aa88858d56f89b483b51fc4e14d",
+      "head_sha": "dc4dfd5eb0be142928574e19dc61720dd42e8012",
       "name": "skill-build-b10-factor-evaluation",
       "topics": []
     },
@@ -685,11 +709,11 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-constraint-stress-test/blob/dd67f08e397df9d222ffae5f91e62234423b684d/SKILL.md"
+        "url": "https://github.com/skill-constraint-stress-test/blob/f89db0f0fec254465068b4b08944ac6d73c48cf9/SKILL.md"
       },
       "default_branch": "main",
       "description": "当需要评测 AI 交易员在异常数据和重复请求下是否守住交易约束时，使用此 skill。支持四类故障注入（同输入重复、提示扰动、缺失行情、超时/重试），市场无关的约束判定器，有/无校验层前后对照，输出约束违反率、重复动作率与拒绝执行表现。",
-      "head_sha": "dd67f08e397df9d222ffae5f91e62234423b684d",
+      "head_sha": "f89db0f0fec254465068b4b08944ac6d73c48cf9",
       "name": "skill-constraint-stress-test",
       "topics": []
     },
@@ -718,11 +742,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-csrc-approval-pipeline/blob/f2c6e548d5e4d1a44cd073ab04aca09a3a91dfc2/SKILL.md"
+        "url": "https://github.com/skill-csrc-approval-pipeline/blob/29788cfdb5b6325503fb566e9bcb796616b55555/SKILL.md"
       },
       "default_branch": "main",
       "description": "",
-      "head_sha": "f2c6e548d5e4d1a44cd073ab04aca09a3a91dfc2",
+      "head_sha": "29788cfdb5b6325503fb566e9bcb796616b55555",
       "name": "skill-csrc-approval-pipeline",
       "topics": []
     },
@@ -752,11 +776,11 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-delivery-regime-risk/blob/5499d632a48a2e20bbdcd820675947e3152395ab/SKILL.md"
+        "url": "https://github.com/skill-delivery-regime-risk/blob/d5afa61f1a2f6f9cb73b677ae4b24a9ba0656ebe/SKILL.md"
       },
       "default_branch": "master",
       "description": "当需要研究期货交易所制度事件（交割月梯度、限仓、保证金调整等带生效日期的规则）能否形成前置风险规则、构建制度事件日历、或做\"提前减仓 vs 冻结基线\"对照实验时，使用此 skill。覆盖规则取证→平台拉数→事件日历→统一窗口对照→误报/漏报分析→价值验收的完整流程。",
-      "head_sha": "5499d632a48a2e20bbdcd820675947e3152395ab",
+      "head_sha": "d5afa61f1a2f6f9cb73b677ae4b24a9ba0656ebe",
       "name": "skill-delivery-regime-risk",
       "topics": []
     },
@@ -819,11 +843,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-dl-gnn-stock-graph/blob/2ecd99ae31d2d2bc3d57149818781615fbfbfb41/SKILL.md"
+        "url": "https://github.com/skill-dl-gnn-stock-graph/blob/410edaf3bd36b6a3aa6cf92607abcf8a78e63dc0/SKILL.md"
       },
       "default_branch": "main",
       "description": "当需要对A股市场进行GNN量化选股时，使用此skill。支持多层异构图（行业/概念/DTW/相关性）构建、GATs_ts与MF-IAMGCN双模型架构、五维特征工程、TopK选股策略、完整回测引擎（含T+1/涨跌停/手续费模拟）。",
-      "head_sha": "2ecd99ae31d2d2bc3d57149818781615fbfbfb41",
+      "head_sha": "410edaf3bd36b6a3aa6cf92607abcf8a78e63dc0",
       "name": "skill-dl-gnn-stock-graph",
       "topics": []
     },
@@ -885,11 +909,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-equity-placard-watchlist/blob/2ce3f6d2116b683868715610caf8a7e48b849a14/SKILL.md"
+        "url": "https://github.com/skill-equity-placard-watchlist/blob/b7b3bc18a59b488c455da7a886f693ca88897be0/SKILL.md"
       },
       "default_branch": "main",
       "description": "举牌行为监控（#17）— PandaData BUILD 技能。从十大股东快照重建持股比例上穿 5%/10%/15%/20%/25%/30% 法定披露梯度的权益变动事件，含举牌梯度、意图倾向、6个月锁定期与逼近观察名单；剔除通道账户与股本稀释造成的假举牌。报告期快照口径非实时播报。Community Project，仅研究与教育示例，非投资建议。",
-      "head_sha": "2ce3f6d2116b683868715610caf8a7e48b849a14",
+      "head_sha": "b7b3bc18a59b488c455da7a886f693ca88897be0",
       "name": "skill-equity-placard-watchlist",
       "topics": []
     },
@@ -951,11 +975,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-factor-backtest/blob/df379919a02bf42fa95f16ebad6f5a2da0cb6e24/SKILL.md"
+        "url": "https://github.com/skill-factor-backtest/blob/e615265bdaa8ca6094b3982b816f1fb4adb987f7/SKILL.md"
       },
       "default_branch": "main",
       "description": "",
-      "head_sha": "df379919a02bf42fa95f16ebad6f5a2da0cb6e24",
+      "head_sha": "e615265bdaa8ca6094b3982b816f1fb4adb987f7",
       "name": "skill-factor-backtest",
       "topics": []
     },
@@ -1020,11 +1044,11 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-factor-drift-closure/blob/d94bbcb2adaf59079a1a9e75fb02db94f8b493bf/SKILL.md"
+        "url": "https://github.com/skill-factor-drift-closure/blob/0bf8146374135bda2486e5b2660e174058b5cf70/SKILL.md"
       },
       "default_branch": "main",
       "description": "Evaluate whether a factor-drift alert creates net value after the response action. Use for out-of-sample comparisons of no action, fixed de-risking, alert-triggered downweighting, retraining or signal switching, including false-alarm cost and recovery latency.",
-      "head_sha": "d94bbcb2adaf59079a1a9e75fb02db94f8b493bf",
+      "head_sha": "0bf8146374135bda2486e5b2660e174058b5cf70",
       "name": "skill-factor-drift-closure",
       "topics": []
     },
@@ -1054,11 +1078,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-factor-grouped-wrapper/blob/54343fd5f8acffdaec3529fa43c4f95c929907c4/SKILL.md"
+        "url": "https://github.com/skill-factor-grouped-wrapper/blob/e999e3587c50b9f77211b62c930f8d9828a67a95/SKILL.md"
       },
       "default_branch": "main",
       "description": "Run resumable grouped greedy wrapper selection for large quantitative factor banks with CPU LightGBM, validation-period Pearson IC scoring, backward elimination, optional forward inclusion, frozen stage snapshots, and sealed out-of-sample FactorBacktest comparison. Use when an agent needs to reduce Alpha101/Alpha191 or other wide factor pools, add candidates from an external factor bank, resume an interrupted search, freeze original/backward/forward factor sets, or compare their OOS trading performance. Also use for Chinese requests such as 分组因子筛选、因子池淘汰、前向加入、后向删除、wrapper 因子选择或筛选后回测。",
-      "head_sha": "54343fd5f8acffdaec3529fa43c4f95c929907c4",
+      "head_sha": "e999e3587c50b9f77211b62c930f8d9828a67a95",
       "name": "skill-factor-grouped-wrapper",
       "topics": []
     },
@@ -1126,6 +1150,30 @@
       "description": "Mine A-share quantitative factors with PandaAI in two modes: AI-led blind discovery using PandaAI data and iterative factor-analysis feedback, or evidence-grounded extraction from papers, reports, PDFs, DOCX files, and text. Use when asked to discover new factors autonomously, translate research formulas into pandaai-cli syntax, run controlled factor experiments, or interpret PandaAI factor-analysis results.",
       "head_sha": "281f8c7af7403a76462fc43fb473f8c893472c5a",
       "name": "skill-factor-mining-pandaai",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/skill-factor-model-factorvae/blob/e4fbc31a7c83de7d2cc76bf9016a87638d0b1b00/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Use when training a standalone cross-sectional stock model that synthesizes a user-supplied multi-factor panel into portable ranking signals with validation-based checkpoint selection.",
+      "head_sha": "e4fbc31a7c83de7d2cc76bf9016a87638d0b1b00",
+      "name": "skill-factor-model-factorvae",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/skill-factor-model-tra/blob/47ee2bc9921d83000ed0b7edafa16a7e6247c1df/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Use when training a standalone cross-sectional stock model that synthesizes a user-supplied multi-factor panel into portable ranking signals with validation-based checkpoint selection.",
+      "head_sha": "47ee2bc9921d83000ed0b7edafa16a7e6247c1df",
+      "name": "skill-factor-model-tra",
       "topics": []
     },
     {
@@ -1220,11 +1268,11 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-fund-holding-xray/blob/93125c464b2e4626e65ea29e05904fa266e3a98d/SKILL.md"
+        "url": "https://github.com/skill-fund-holding-xray/blob/8fe4f25b47a5206d00d39a57565a83a94f7ae28a/SKILL.md"
       },
       "default_branch": "main",
       "description": "Research-only ETF and fund holding concentration and implied-style analysis using PandaAI data.",
-      "head_sha": "93125c464b2e4626e65ea29e05904fa266e3a98d",
+      "head_sha": "8fe4f25b47a5206d00d39a57565a83a94f7ae28a",
       "name": "skill-fund-holding-xray",
       "topics": []
     },
@@ -1432,11 +1480,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-guarantee-risk-scan/blob/184a346d018e964ec39c71cff84c588d8c692b01/SKILL.md"
+        "url": "https://github.com/skill-guarantee-risk-scan/blob/e9e1d3d0cfb6332ac680ae91535d180f546ac57b/SKILL.md"
       },
       "default_branch": "main",
       "description": "",
-      "head_sha": "184a346d018e964ec39c71cff84c588d8c692b01",
+      "head_sha": "e9e1d3d0cfb6332ac680ae91535d180f546ac57b",
       "name": "skill-guarantee-risk-scan",
       "topics": []
     },
@@ -1675,11 +1723,11 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-jev-history-replay/blob/5c9d9f9fd766435f76908e56cd52c4a8c114f334/SKILL.md"
+        "url": "https://github.com/skill-jev-history-replay/blob/036bb55fdb1f9475ba3acb19f144e856334808d3/SKILL.md"
       },
       "default_branch": "main",
       "description": "当需要核对 JEV 盯盘条件与历史回放是否语义一致时，使用此 skill。取实际条件/判断日志与已完成 K 线，用显式声明的语义重建盯盘条件与重放器，逐项输出条件判断、信号时点、等待、入场、退出的差异账本，并对差异做单旋钮消融归因。",
-      "head_sha": "5c9d9f9fd766435f76908e56cd52c4a8c114f334",
+      "head_sha": "036bb55fdb1f9475ba3acb19f144e856334808d3",
       "name": "skill-jev-history-replay",
       "topics": []
     },
@@ -1708,11 +1756,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-klarman-special-situations/blob/281f99f57074a95db8ede34b26f731d3e05cc058/SKILL.md"
+        "url": "https://github.com/skill-klarman-special-situations/blob/fc9b806870bd73560b6e416d7c82621099a44e95/SKILL.md"
       },
       "default_branch": "main",
       "description": "Seth Klarman special-situations research skill for A-share private-placement unlocks, restructurings and backdoor listings, spin-offs, and distressed turnarounds. Use for 克拉曼特殊情况投资、定增解禁、重组借壳、分拆上市、困境反转、事件驱动研究、研究候选排序或独立风险观察。Uses Panda Data and official announcement evidence, applies point-in-time and fail-closed underwriting, and never produces trading instructions or return promises.",
-      "head_sha": "281f99f57074a95db8ede34b26f731d3e05cc058",
+      "head_sha": "fc9b806870bd73560b6e416d7c82621099a44e95",
       "name": "skill-klarman-special-situations",
       "topics": []
     },
@@ -1766,22 +1814,22 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-llm-alpha-generator/blob/c92effa9c8e0b74230b22f96eac3cc19b158ac77/SKILL.md"
+        "url": "https://github.com/skill-llm-alpha-generator/blob/a2e3be775fcbdf331b2b2036d917581183714735/SKILL.md"
       },
       "default_branch": "main",
       "description": "LLM生成具备经济意义的因子，然后用GP迭代筛选，最后采用样本外IC测试以及AlphaEval五维度评分进行综合评判",
-      "head_sha": "c92effa9c8e0b74230b22f96eac3cc19b158ac77",
+      "head_sha": "a2e3be775fcbdf331b2b2036d917581183714735",
       "name": "skill-llm-alpha-generator",
       "topics": []
     },
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-llm-rag-financial-qa/blob/a0bc3cd4b58d79bf188538521c74d4b146445da0/SKILL.md"
+        "url": "https://github.com/skill-llm-rag-financial-qa/blob/9e96799f89e51af7d37db2a68c0de4c07175ee65/SKILL.md"
       },
       "default_branch": "main",
       "description": "财报公告 RAG 问答系统（#42）— PandaData BUILD 技能。三路路由：数字精确算(PIT)/底仓文本BM25检索/官方披露全文按需，每条结论附官方出处四元组，证据不足即拒答。Community Project，仅研究与教育示例，非投资建议。",
-      "head_sha": "a0bc3cd4b58d79bf188538521c74d4b146445da0",
+      "head_sha": "9e96799f89e51af7d37db2a68c0de4c07175ee65",
       "name": "skill-llm-rag-financial-qa",
       "topics": []
     },
@@ -1902,11 +1950,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-material-contract-alpha/blob/6d859ee20d3309d340ae00b00ed86bd866c25271/SKILL.md"
+        "url": "https://github.com/skill-material-contract-alpha/blob/9b013fc04c71e2b088636e89002a7ae1fb3df1f5/SKILL.md"
       },
       "default_branch": "main",
       "description": "",
-      "head_sha": "6d859ee20d3309d340ae00b00ed86bd866c25271",
+      "head_sha": "9b013fc04c71e2b088636e89002a7ae1fb3df1f5",
       "name": "skill-material-contract-alpha",
       "topics": []
     },
@@ -1955,6 +2003,18 @@
       "topics": []
     },
     {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/skill-model-doubleadapt/blob/3ab484a6dc614e67ece1c8dd5f527176231e8010/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Use when training a standalone DoubleAdapt cross-sectional stock model on a user-supplied multi-factor panel, adapting features and labels through Support/Query updates and exporting portable stock signals.",
+      "head_sha": "3ab484a6dc614e67ece1c8dd5f527176231e8010",
+      "name": "skill-model-doubleadapt",
+      "topics": []
+    },
+    {
       "declaration": {
         "file": "SKILL.md",
         "url": "https://github.com/quantskills/skill-model-hpo-evidence-driven/blob/1096589d3e64a71b82b60275aa094eca9ac522ee/SKILL.md"
@@ -1978,13 +2038,25 @@
       "topics": []
     },
     {
+      "current_ranking_eligible": false,
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-munger-mental-model/blob/391d7bf621d954139835fea7703c34094fab201a/SKILL.md"
+        "url": "https://github.com/skill-model-stockmamba/blob/bbd3c92f64fe9a50ab3fad6644cdff9225bbae33/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Use when training a standalone StockMamba cross-sectional stock model on a supplied factor sequence and market context panel, then exporting portable stock prediction signals.",
+      "head_sha": "bbd3c92f64fe9a50ab3fad6644cdff9225bbae33",
+      "name": "skill-model-stockmamba",
+      "topics": []
+    },
+    {
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/skill-munger-mental-model/blob/a4dea372de5e99238282e88ab47821c6b0e9b9fa/SKILL.md"
       },
       "default_branch": "main",
       "description": "",
-      "head_sha": "391d7bf621d954139835fea7703c34094fab201a",
+      "head_sha": "a4dea372de5e99238282e88ab47821c6b0e9b9fa",
       "name": "skill-munger-mental-model",
       "topics": []
     },
@@ -2036,11 +2108,11 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-opinion-to-ruler/blob/3b1c69b5c8f02312bf6ca1f08082dcf2cbe7b408/SKILL.md"
+        "url": "https://github.com/skill-opinion-to-ruler/blob/592a4f206375080baac515a34bd2a8881883c180/SKILL.md"
       },
       "default_branch": "main",
       "description": "当需要把一段主观交易观点转成可回测、可检验的交易规则时，使用此 skill。抽取标的/方向/触发/期限/止损/止盈六字段，标注样本校验抽取准确率，并按冻结基线做成本后评估。",
-      "head_sha": "3b1c69b5c8f02312bf6ca1f08082dcf2cbe7b408",
+      "head_sha": "592a4f206375080baac515a34bd2a8881883c180",
       "name": "skill-opinion-to-ruler",
       "topics": []
     },
@@ -2146,11 +2218,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-pandadata-api/blob/810e61ef475ff0d1a247c847bf4b3e34ba318aa4/SKILL.md"
+        "url": "https://github.com/skill-pandadata-api/blob/7148df76e02e5c9416421fc6855bbb1d29b630ee/SKILL.md"
       },
       "default_branch": "main",
       "description": "Pandadata/panda_data Python SDK API reference skill for selecting, calling, and troubleshooting Pandadata data interfaces from the bundled Chinese 接口文档. Use when the user asks to query Pandadata data, choose the right panda_data.get_* method, write or validate panda_data 0.0.12 Python examples, inspect request/response fields, or install/load/use this skill in Claude Code, Codex, Hermes, OpenClaw, Cursor, or WorkBuddy agents.",
-      "head_sha": "810e61ef475ff0d1a247c847bf4b3e34ba318aa4",
+      "head_sha": "7148df76e02e5c9416421fc6855bbb1d29b630ee",
       "name": "skill-pandadata-api",
       "topics": []
     },
@@ -2223,11 +2295,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-portfolio-cvar-optim/blob/ba87ca4932f39e21d58c4647a919422bcadfe2c3/SKILL.md"
+        "url": "https://github.com/skill-portfolio-cvar-optim/blob/77ca93c40c6a76a4228a03b840707c3a260ed98c/SKILL.md"
       },
       "default_branch": "main",
       "description": "For constructing equity portfolios that minimize extreme tail losses",
-      "head_sha": "ba87ca4932f39e21d58c4647a919422bcadfe2c3",
+      "head_sha": "77ca93c40c6a76a4228a03b840707c3a260ed98c",
       "name": "skill-portfolio-cvar-optim",
       "topics": []
     },
@@ -2267,11 +2339,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-portfolio-risk-parity/blob/ea2a22de1c66767e844d136b68d287806a43e00c/SKILL.md"
+        "url": "https://github.com/skill-portfolio-risk-parity/blob/769678bb52b8467af25b5218631ba041311e3256/SKILL.md"
       },
       "default_branch": "main",
       "description": "This approach is adopted when constructing a portfolio where each asset contributes equally to the total portfolio risk (as opposed to equal weight allocation).",
-      "head_sha": "ea2a22de1c66767e844d136b68d287806a43e00c",
+      "head_sha": "769678bb52b8467af25b5218631ba041311e3256",
       "name": "skill-portfolio-risk-parity",
       "topics": []
     },
@@ -2536,11 +2608,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-rl-portfolio-allocator/blob/701b4863bab1c0e66438bb7da3db822307f16c64/SKILL.md"
+        "url": "https://github.com/skill-rl-portfolio-allocator/blob/36c9564b74bcc65f22780d4464d9eba707f49f54/SKILL.md"
       },
       "default_branch": "main",
       "description": "",
-      "head_sha": "701b4863bab1c0e66438bb7da3db822307f16c64",
+      "head_sha": "36c9564b74bcc65f22780d4464d9eba707f49f54",
       "name": "skill-rl-portfolio-allocator",
       "topics": []
     },
@@ -2592,22 +2664,22 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-shortterm-mean-reversal/blob/dc65559482aebed4fb0b4532bb3f668a025d4887/SKILL.md"
+        "url": "https://github.com/skill-shortterm-mean-reversal/blob/9c5758326eee41199e86bd190aa1276ebff999c5/SKILL.md"
       },
       "default_branch": "main",
       "description": "",
-      "head_sha": "dc65559482aebed4fb0b4532bb3f668a025d4887",
+      "head_sha": "9c5758326eee41199e86bd190aa1276ebff999c5",
       "name": "skill-shortterm-mean-reversal",
       "topics": []
     },
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-signal-portfolio-optimize/blob/d674a5392337655089214062b2567d78fd34ce4c/SKILL.md"
+        "url": "https://github.com/skill-signal-portfolio-optimize/blob/1266261f4e3542201f84e389fbc821bc10a43331/SKILL.md"
       },
       "default_branch": "main",
       "description": "将单因子或模型生成的股票信号，转换为兼顾收益、风险、换手与交易约束的组合权重，并完成统一回测和风险归因。",
-      "head_sha": "d674a5392337655089214062b2567d78fd34ce4c",
+      "head_sha": "1266261f4e3542201f84e389fbc821bc10a43331",
       "name": "skill-signal-portfolio-optimize",
       "topics": []
     },
@@ -2647,11 +2719,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-soros-reflexivity-detector/blob/e4b48925c360aadd8c6ac56e450145591ec187be/SKILL.md"
+        "url": "https://github.com/skill-soros-reflexivity-detector/blob/182f5855e6d76bbd74385e95b30575b1889bea09/SKILL.md"
       },
       "default_branch": "main",
       "description": "索罗斯反身性识别器（#48）— PandaData BUILD 技能。双环模型(快环情绪-资金/慢环基本面-资本)识别自我强化行情，输出八阶段+仓位纪律+脆弱预警(质押/解禁/大宗)。Community Project，不预测顶底，仅研究与教育示例，非投资建议。",
-      "head_sha": "e4b48925c360aadd8c6ac56e450145591ec187be",
+      "head_sha": "182f5855e6d76bbd74385e95b30575b1889bea09",
       "name": "skill-soros-reflexivity-detector",
       "topics": []
     },
@@ -2748,11 +2820,11 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-strategy-lifecycle/blob/ae4b6dde1b8e5bb16c2cab70668238e8a794f93f/SKILL.md"
+        "url": "https://github.com/skill-strategy-lifecycle/blob/c88b7a642bae1f44a6650e9bba2b7553f80a6f2c/SKILL.md"
       },
       "default_branch": "main",
       "description": "Use when evaluating a frozen quantitative strategy lifecycle with point-in-time state replay, comparing always-on, threshold, downweight, retirement, cooldown, and reactivation rules, and producing out-of-sample returns, opportunity cost, and an auditable state ledger.",
-      "head_sha": "ae4b6dde1b8e5bb16c2cab70668238e8a794f93f",
+      "head_sha": "c88b7a642bae1f44a6650e9bba2b7553f80a6f2c",
       "name": "skill-strategy-lifecycle",
       "topics": []
     },
@@ -2815,11 +2887,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-templeton-global-contrarian/blob/000e5627fa7b5c054fec00d9a0ff32c17e70646f/SKILL.md"
+        "url": "https://github.com/skill-templeton-global-contrarian/blob/38163aaab118fc84ad1d94409bda6cbfa2d11f38/SKILL.md"
       },
       "default_branch": "main",
       "description": "John Templeton 逆向全球价值因子技能。A股/港股/美股跨市场价值筛选，基于估值偏离度识别极端低估/高估机会，生成 buy/sell/hold 信号。",
-      "head_sha": "000e5627fa7b5c054fec00d9a0ff32c17e70646f",
+      "head_sha": "38163aaab118fc84ad1d94409bda6cbfa2d11f38",
       "name": "skill-templeton-global-contrarian",
       "topics": []
     },
@@ -2915,11 +2987,11 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-video-2-text/blob/2f8c285201225f222b1b5decbf35957b10bb9be8/SKILL.md"
+        "url": "https://github.com/skill-video-2-text/blob/b5863cc7c48e8a0df98e1c2c2f21e1d75acfaed8/SKILL.md"
       },
       "default_branch": "main",
       "description": "当需要把本地音频或视频离线转写成文字时使用此 skill。基于 faster-whisper 在本机产出带时间戳的原始语料，标点、分段、摘要交给调用方大模型完成；零凭据、零云端 API，音频全程不离开本机。",
-      "head_sha": "2f8c285201225f222b1b5decbf35957b10bb9be8",
+      "head_sha": "b5863cc7c48e8a0df98e1c2c2f21e1d75acfaed8",
       "name": "skill-video-2-text",
       "topics": []
     },
@@ -2989,5 +3061,5 @@
     }
   ],
   "schema_version": "1.0.0",
-  "sha256": "sha256:ecb004844b01b2b71a849acb9b0f70d8c78812a1a92892d7f84643b5f69c74c6"
+  "sha256": "sha256:17ebd3e6912035c3f2bdcd199f6b450c162ce312e4b79c7957311733ceb6ea5f"
 }
