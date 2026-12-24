@@ -6,12 +6,6 @@
       "commit_sha": "211141310afa9db580b6984418f8de773fa9148e",
       "reason": "changed",
       "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-dl-tcn-shortterm",
-      "commit_sha": "5b7b3ca4fc5d0fa29db66d8dedcd7ef6f4280c30",
-      "reason": "changed",
-      "status": "maintainer_review_required"
     }
   ]
 }
