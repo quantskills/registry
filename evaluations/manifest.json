@@ -1,8 +1,8 @@
 {
-  "catalog_snapshot_id": "sha256:9f64aaf9166708e2faeb2cdd2d9be5f37b6b7b6e42da12e32967686c0070e84d",
+  "catalog_snapshot_id": "sha256:e7f7d6a1171f220d3036925268c46b278f132cf72a3474175ef12b441e34cf58",
   "files": {
     "README.md": "4b865424c180db181cc8a38fea1e1b12c630074fae511107f8effbfde7d9d585",
-    "current-scores.json": "bc15cba161882bb0ade15dfafc5013a26fda31011b28e375c1893d8746ed3274",
+    "current-scores.json": "0bf01fbc465374bbc7db5667181b891ee522e645fb76b5ce070f27c2d45331f6",
     "model-cohorts/gpt-6-sol-medium.json": "8f2d261801dd4c8b906491d1b11e7bf40a76d12e9edf62352b3d7b6e23805986",
     "publications/publication.v12.13.jsonl": "ffd373d194e4dc4f76c1d68c8219256da7b13a70149bb52558afdc9cec21cef2",
     "publications/publication.v12.13.on-demand.jsonl": "2ca5d8ddfd972dcc1fb398418f316460cf81db97478981b713c242779ac914a1",
@@ -12,7 +12,7 @@
     "publications/publication.v12.21.jsonl": "923c9fdb1dc373f540031c3a0e426fa97c2effbe43cbaf140ab4da0f03f9112f",
     "publications/publication.v12.22.jsonl": "7d1491642082017544ff800ff2a519163e6a29f1f9c8810153ec5285d52c037f",
     "publications/publication.v12.23.jsonl": "af0df069285d5ef4f3cd43625625b1a1f6296f85e1ec71f2c7f8698bb2cb4532",
-    "recommended.snapshot.json": "debac76007b63619e72c7910aca90b8b3155f4b8bda6bd07fb90315bae47d17e",
+    "recommended.snapshot.json": "79bb210580cd0cf95f6b01c1d24cd20e10e13509d9e06824eb77090e118f86d5",
     "schemas/current-scores.schema.json": "5ed7a4a8fe9829892a4d5d7b3b86069ee60921b3bb3c35bfdfa1864664154950",
     "schemas/recommended-snapshot.schema.json": "5b0ea9b82168ab66f7aa16b96c88b5625192b3743a63394ce4d94e8a61626ebe",
     "selection-policy.v1.json": "19804e60ac6832da6ec33e5af070ca6677be6fcefafbee07190f8dca326d69ac"
@@ -88,5 +88,5 @@
   ],
   "record_count": 217,
   "schema": "quantskills.public-evaluation-manifest.v1",
-  "snapshot_digest": "f4eb798171b8a5b55154e33a2f29a8462f1051a1ce717d2fede4840087442b77"
+  "snapshot_digest": "8bca9284b652912a1eda8e43be74dbf9b8b6a211f3913fc0c3bfc3241bb2eda3"
 }

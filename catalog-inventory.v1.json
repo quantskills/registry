@@ -926,11 +926,11 @@
     {
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-dl-tcn-shortterm/blob/9ddd4f08a560b13fd3f4af2c066e4b255bbee653/SKILL.md"
+        "url": "https://github.com/quantskills/skill-dl-tcn-shortterm/blob/5b7b3ca4fc5d0fa29db66d8dedcd7ef6f4280c30/SKILL.md"
       },
       "default_branch": "main",
       "description": "Agent-neutral causal TCN research skill for 1-5 day cross-sectional signals from financial minute bars",
-      "head_sha": "9ddd4f08a560b13fd3f4af2c066e4b255bbee653",
+      "head_sha": "5b7b3ca4fc5d0fa29db66d8dedcd7ef6f4280c30",
       "name": "skill-dl-tcn-shortterm",
       "topics": []
     },
@@ -3529,5 +3529,5 @@
     }
   ],
   "schema_version": "1.0.0",
-  "sha256": "sha256:a35984cb20cf1d618f1f7d9624b4f7d242ed0854b965847ecd58f698b178e9f9"
+  "sha256": "sha256:d218edbcea8818bd478f9596b6df24d75e6916ea732676d8febc8c49c7e2abb2"
 }

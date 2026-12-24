@@ -3579,7 +3579,7 @@
       },
       "catalog_status": "approved",
       "category": "06",
-      "commit_sha": "9ddd4f08a560b13fd3f4af2c066e4b255bbee653",
+      "commit_sha": "5b7b3ca4fc5d0fa29db66d8dedcd7ef6f4280c30",
       "declaration_file": "SKILL.md",
       "declaration_status": "legacy",
       "default_branch": "main",
@@ -3587,7 +3587,7 @@
       "health": "frozen-declaration-only",
       "interface": null,
       "interface_status": "pending-maintainer",
-      "last_validated": "2026-12-23",
+      "last_validated": "2026-12-24",
       "license": "GPL-3.0-only",
       "maintainer_type": "community",
       "name": "skill-dl-tcn-shortterm",
@@ -13779,8 +13779,8 @@
   },
   "publication": {
     "assignments_sha256": "sha256:9d8f8dc5e3d92e3218a023c62c1d473cd5390613180e72209e81b0ac5f4225ce",
-    "inventory_sha256": "sha256:a35984cb20cf1d618f1f7d9624b4f7d242ed0854b965847ecd58f698b178e9f9",
-    "manifest_sha256": "sha256:93cca3b63f207d8eb0dbdd7abd5b0bbfe647f26008421f0a3a309775d2167709",
+    "inventory_sha256": "sha256:d218edbcea8818bd478f9596b6df24d75e6916ea732676d8febc8c49c7e2abb2",
+    "manifest_sha256": "sha256:7bdcdca3ab5ff790e18f83d53f2e3585b47f0882ef7c5b3e0638f61460f24bb0",
     "published_interfaces": [
       {
         "default_branch": "main",
@@ -13823,7 +13823,7 @@
     }
   ],
   "schema_version": "1.0.0",
-  "snapshot_id": "sha256:9f64aaf9166708e2faeb2cdd2d9be5f37b6b7b6e42da12e32967686c0070e84d",
+  "snapshot_id": "sha256:e7f7d6a1171f220d3036925268c46b278f132cf72a3474175ef12b441e34cf58",
   "taxonomy": {
     "categories": {
       "01": {
