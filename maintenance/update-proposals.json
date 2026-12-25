@@ -2,9 +2,33 @@
   "schema": "quantskills.community-update-proposals.v1",
   "proposals": [
     {
+      "asset_id": "agent-quantspace",
+      "commit_sha": "67373fdb7a06b9e5d8d4317567053a71d294802c",
+      "reason": "changed",
+      "status": "maintainer_review_required"
+    },
+    {
       "asset_id": "skill-alpha-ncav-graham",
       "commit_sha": "211141310afa9db580b6984418f8de773fa9148e",
       "reason": "changed",
+      "status": "maintainer_review_required"
+    },
+    {
+      "asset_id": "skill-dtw-factor-clustering",
+      "commit_sha": "b3d615877f6c930a038ead453d5b3f369ab452a9",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
+      "asset_id": "skill-kshape-factor-clustering",
+      "commit_sha": "6820bce7f37e3bd0f38fbc19fccc79242b97a193",
+      "reason": "new",
+      "status": "maintainer_review_required"
+    },
+    {
+      "asset_id": "skill-pca-kmeans-selection",
+      "commit_sha": "ed7511927ec948a2ba5feeaaa16e1b31f5d03e41",
+      "reason": "new",
       "status": "maintainer_review_required"
     }
   ]
