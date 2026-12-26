@@ -856,6 +856,16 @@
       "type": "skill"
     },
     {
+      "category": "02",
+      "description": "Train-only Dynamic Time Warping distance clustering on oriented factor curves.",
+      "name": "dtw-factor-clustering",
+      "source": {
+        "repo": "quantskills/skill-dtw-factor-clustering",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
       "category": "08",
       "description": "Formal CAR event study around earnings/corporate events — abnormal returns, multi-window CARs, t-tests and sign tests, with sample and model disclosure; research only, no trading advice.",
       "name": "earnings-event-study",
@@ -1707,6 +1717,16 @@
     },
     {
       "category": "02",
+      "description": "Train-only K-Shape shape clustering on oriented factor curves.",
+      "name": "kshape-factor-clustering",
+      "source": {
+        "repo": "quantskills/skill-kshape-factor-clustering",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
       "description": "Train-only clustering and representative selection for large factor pools.",
       "name": "large-pool-factor-clustering",
       "source": {
@@ -2311,6 +2331,16 @@
       "name": "paper-replication",
       "source": {
         "repo": "quantskills/skill-paper-replication",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Train-only PCA loading embedding and KMeans selection of original factor representatives.",
+      "name": "pca-kmeans-selection",
+      "source": {
+        "repo": "quantskills/skill-pca-kmeans-selection",
         "source": "github"
       },
       "type": "skill"
