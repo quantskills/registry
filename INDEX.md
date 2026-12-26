@@ -85,6 +85,7 @@
 - [skill-dl-transformer-multiasset](https://github.com/quantskills/skill-dl-transformer-multiasset): skill dl transformer multiasset
 - [skill-doc-to-alphas](https://github.com/quantskills/skill-doc-to-alphas): Defines OHLCV alpha-expression formats and validation rules for document-derived factors.
 - [skill-dragon-head-hunter](https://github.com/quantskills/skill-dragon-head-hunter): Six-module A-share market-leader review skill covering leader scoring, concept heat, LHB seat analysis, and market regime diagnostics.
+- [skill-dtw-factor-clustering](https://github.com/quantskills/skill-dtw-factor-clustering): Train-only Dynamic Time Warping distance clustering on oriented factor curves.
 - [skill-earnings-event-study](https://github.com/quantskills/skill-earnings-event-study): Formal CAR event study around earnings/corporate events — abnormal returns, multi-window CARs, t-tests and sign tests, with sample and model disclosure; research only, no trading advice.
 - [skill-earnings-season-tracker](https://github.com/quantskills/skill-earnings-season-tracker): Scans earnings guidance, industry distributions, and qualified audit items during earnings seasons.
 - [skill-equity-nature-mapper](https://github.com/quantskills/skill-equity-nature-mapper): Fetches and normalizes A-share listed company ownership categories (SOE, private, foreign) from PandaData into Parquet tables.
@@ -170,6 +171,7 @@
 - [skill-klarman-special-situations](https://github.com/quantskills/skill-klarman-special-situations): Researches private placements, restructurings, spin-offs, and distressed turnarounds as special situations.
 - [skill-kline-pattern-vision](https://github.com/quantskills/skill-kline-pattern-vision): 用截图或只读 PandaData 行情识别股票/期货K线趋势结构、蜡烛线和候选图表形态，支持日线与1/5/10/15/30/60分钟线，输出证据、确认条件、失效条件和不确定性。
 - [skill-kmeans-factor-clustering](https://github.com/quantskills/skill-kmeans-factor-clustering): Train-only standard K-Means clustering for representative factor selection.
+- [skill-kshape-factor-clustering](https://github.com/quantskills/skill-kshape-factor-clustering): Train-only K-Shape shape clustering on oriented factor curves.
 - [skill-large-pool-factor-clustering](https://github.com/quantskills/skill-large-pool-factor-clustering): Train-only clustering and representative selection for large factor pools.
 - [skill-lhb-seat-classifier](https://github.com/quantskills/skill-lhb-seat-classifier): Classifies A-share trading seats, aggregates net purchases by participant type and tests their relationship to subsequent returns.
 - [skill-litigation-arbitration-tracker](https://github.com/quantskills/skill-litigation-arbitration-tracker): Tracks global listed-company litigation, arbitration, and regulatory enforcement with source-traceable case schemas and materiality scoring.
@@ -231,6 +233,7 @@
 - [skill-pandadata-api](https://github.com/quantskills/skill-pandadata-api): Provides Pandadata market and research API calls and contract lookup across agent runtimes.
 - [skill-pandadata-warehouse](https://github.com/quantskills/skill-pandadata-warehouse): Manages local Pandadata DuckDB and Parquet quantitative data warehouses, caches, and queries.
 - [skill-paper-replication](https://github.com/quantskills/skill-paper-replication): Supports paper search, data extraction, experiment reproduction, and research-result reporting.
+- [skill-pca-kmeans-selection](https://github.com/quantskills/skill-pca-kmeans-selection): Train-only PCA loading embedding and KMeans selection of original factor representatives.
 - [skill-performance-attribution](https://github.com/quantskills/skill-performance-attribution): Use when an agent needs to attribute the returns of an A-share quant strategy or portfolio — decompose performance into Alpha/Beta/timing, Brinson allocation/selection/interaction effects by industry, and factor-return contributions (style factors, industry, residual Alpha). Outputs a unified AttributionReport (Markdown + JSON) with reconciliation checks.
 - [skill-portfolio-attribution](https://github.com/quantskills/skill-portfolio-attribution): Attributes active portfolio returns to industry allocation, stock selection, interaction, and factor contributions.
 - [skill-portfolio-blacklitterman](https://github.com/quantskills/skill-portfolio-blacklitterman): Black-Litterman 组合优化 —— 用户问「跑一下 BL 组合」「基于视图的组合权重」「相对沪深300 的主动配置」「动量/反转/换手视图对权重的影响」类问题时触发。以沪深300 指数权重为先验，用动量/反转/换手率三条因子视图更新，输出长权重组合，按「样式② 结构化播报」呈现给用户。

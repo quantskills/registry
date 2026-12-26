@@ -3745,6 +3745,56 @@
     },
     {
       "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "b3d615877f6c930a038ead453d5b3f369ab452a9",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Cluster train-only factor curves with a declared Dynamic Time Warping distance and select real representatives. Use when an agent needs elastic time-series similarity that tolerates bounded temporal misalignment. Do not run unrestricted quadratic DTW on a large pool without a declared window, approximation, or resource policy.",
+      "health": "auto-admitted",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-27",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-dtw-factor-clustering",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Train-only Dynamic Time Warping distance clustering on oriented factor curves.",
+      "summary_zh": "使用训练期方向统一曲线执行 DTW 距离聚类并选择真实代表因子。",
+      "tags": [
+        "factor-selection",
+        "dtw",
+        "time-series",
+        "warping"
+      ],
+      "url": "https://github.com/quantskills/skill-dtw-factor-clustering",
+      "validation_level": "runnable",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
+        ]
+      }
+    },
+    {
+      "catalog": {
         "category": "08",
         "subcategory": "08.news-disclosures"
       },
@@ -7372,6 +7422,56 @@
       },
       "catalog_status": "approved",
       "category": "02",
+      "commit_sha": "6820bce7f37e3bd0f38fbc19fccc79242b97a193",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Cluster train-only factor curves by normalized shape and select real representatives. Use when an agent needs shift-aware shape clustering of aligned factor time series. Do not use K-Shape when absolute magnitude or irregular time spacing is the primary signal.",
+      "health": "auto-admitted",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-27",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-kshape-factor-clustering",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Train-only K-Shape shape clustering on oriented factor curves.",
+      "summary_zh": "使用训练期方向统一 IC 与 layer-spread 曲线执行 K-Shape 形状聚类。",
+      "tags": [
+        "factor-selection",
+        "kshape",
+        "time-series",
+        "shape"
+      ],
+      "url": "https://github.com/quantskills/skill-kshape-factor-clustering",
+      "validation_level": "runnable",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
+        ]
+      }
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
       "commit_sha": "17c6b669b2681f8058cdbd197d35d87593465e58",
       "current_ranking_eligible": false,
       "declaration_file": "SKILL.md",
@@ -10175,6 +10275,56 @@
           "backtesting",
           "evaluation",
           "reporting"
+        ]
+      }
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "ed7511927ec948a2ba5feeaaa16e1b31f5d03e41",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Select original representative factors by clustering a train-only PCA embedding with K-Means. Use when an agent needs PCA-based dimensionality reduction followed by centroid clustering for factor redundancy control. Do not return synthetic principal components as selected factors or use OOS data to choose the embedding dimension.",
+      "health": "auto-admitted",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-27",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-pca-kmeans-selection",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Train-only PCA loading embedding and KMeans selection of original factor representatives.",
+      "summary_zh": "使用训练期 PCA loading embedding 和 KMeans 选择真实原始代表因子的技能。",
+      "tags": [
+        "factor-selection",
+        "pca",
+        "kmeans",
+        "representative-factor"
+      ],
+      "url": "https://github.com/quantskills/skill-pca-kmeans-selection",
+      "validation_level": "runnable",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
         ]
       }
     },
@@ -13778,9 +13928,9 @@
     "version": "1.0.0"
   },
   "publication": {
-    "assignments_sha256": "sha256:9d8f8dc5e3d92e3218a023c62c1d473cd5390613180e72209e81b0ac5f4225ce",
-    "inventory_sha256": "sha256:d218edbcea8818bd478f9596b6df24d75e6916ea732676d8febc8c49c7e2abb2",
-    "manifest_sha256": "sha256:7bdcdca3ab5ff790e18f83d53f2e3585b47f0882ef7c5b3e0638f61460f24bb0",
+    "assignments_sha256": "sha256:2927a12635e0ebd8fd7f76488a5277ec783ca02b70e8ebb3acb8d6153a74e5a1",
+    "inventory_sha256": "sha256:55ef0372515bfb02dafeae02cd541513cc5de1fdbfbb50fba31fddf29b29a85c",
+    "manifest_sha256": "sha256:e91fbfb187ab7bcd1c4ddcca4cf4edf63f0253ecbabba4553bf7ac689c1ff9f8",
     "published_interfaces": [
       {
         "default_branch": "main",
@@ -13823,7 +13973,7 @@
     }
   ],
   "schema_version": "1.0.0",
-  "snapshot_id": "sha256:e7f7d6a1171f220d3036925268c46b278f132cf72a3474175ef12b441e34cf58",
+  "snapshot_id": "sha256:5a2ee3964b512d8ba2ace3de4ddaf2d1a5ec298d8ef1d0aecf0235c6f7914ee8",
   "taxonomy": {
     "categories": {
       "01": {

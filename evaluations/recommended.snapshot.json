@@ -1,5 +1,5 @@
 {
-  "catalog_snapshot_id": "sha256:e7f7d6a1171f220d3036925268c46b278f132cf72a3474175ef12b441e34cf58",
+  "catalog_snapshot_id": "sha256:5a2ee3964b512d8ba2ace3de4ddaf2d1a5ec298d8ef1d0aecf0235c6f7914ee8",
   "generated_at": "2026-10-09T01:47:27+00:00",
   "policy_digest": "c7d2ba0470739c5319ca4011fa2abb8739551fe01beae2113365a3f26ef5f4e2",
   "policy_id": "shadow-category-quartile.v1",
@@ -315,6 +315,6 @@
     }
   ],
   "schema": "quantskills.recommended-snapshot.v1",
-  "score_dataset_sha256": "0bf01fbc465374bbc7db5667181b891ee522e645fb76b5ce070f27c2d45331f6",
+  "score_dataset_sha256": "e5af41b8faca5665220bb72b8281fc55edf9cd7908fc947588f769760b334efb",
   "status": "shadow"
 }

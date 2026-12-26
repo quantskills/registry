@@ -969,6 +969,18 @@
       "topics": []
     },
     {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-dtw-factor-clustering/blob/b3d615877f6c930a038ead453d5b3f369ab452a9/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Cluster train-only factor curves with a declared Dynamic Time Warping distance and select real representatives. Use when an agent needs elastic time-series similarity that tolerates bounded temporal misalignment. Do not run unrestricted quadratic DTW on a large pool without a declared window, approximation, or resource policy.",
+      "head_sha": "b3d615877f6c930a038ead453d5b3f369ab452a9",
+      "name": "skill-dtw-factor-clustering",
+      "topics": []
+    },
+    {
       "declaration": {
         "file": "SKILL.md",
         "url": "https://github.com/quantskills/skill-earnings-event-study/blob/d615f1c2c098d646d7b5d9a4832d9a07adc3fd93/SKILL.md"
@@ -1947,6 +1959,18 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-kshape-factor-clustering/blob/6820bce7f37e3bd0f38fbc19fccc79242b97a193/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Cluster train-only factor curves by normalized shape and select real representatives. Use when an agent needs shift-aware shape clustering of aligned factor time series. Do not use K-Shape when absolute magnitude or irregular time spacing is the primary signal.",
+      "head_sha": "6820bce7f37e3bd0f38fbc19fccc79242b97a193",
+      "name": "skill-kshape-factor-clustering",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
         "url": "https://github.com/quantskills/skill-large-pool-factor-clustering/blob/17c6b669b2681f8058cdbd197d35d87593465e58/SKILL.md"
       },
       "default_branch": "main",
@@ -2642,6 +2666,18 @@
       "description": "Use when systematically reproducing quantitative finance papers with framework-neutral scripts, third-party market data, standalone research backtests, charts, metrics, and packaged outputs.",
       "head_sha": "29c05985a4b7f29a5f2039bc39672176542e623b",
       "name": "skill-paper-replication",
+      "topics": []
+    },
+    {
+      "current_ranking_eligible": false,
+      "declaration": {
+        "file": "SKILL.md",
+        "url": "https://github.com/quantskills/skill-pca-kmeans-selection/blob/ed7511927ec948a2ba5feeaaa16e1b31f5d03e41/SKILL.md"
+      },
+      "default_branch": "main",
+      "description": "Select original representative factors by clustering a train-only PCA embedding with K-Means. Use when an agent needs PCA-based dimensionality reduction followed by centroid clustering for factor redundancy control. Do not return synthetic principal components as selected factors or use OOS data to choose the embedding dimension.",
+      "head_sha": "ed7511927ec948a2ba5feeaaa16e1b31f5d03e41",
+      "name": "skill-pca-kmeans-selection",
       "topics": []
     },
     {
@@ -3529,5 +3565,5 @@
     }
   ],
   "schema_version": "1.0.0",
-  "sha256": "sha256:d218edbcea8818bd478f9596b6df24d75e6916ea732676d8febc8c49c7e2abb2"
+  "sha256": "sha256:55ef0372515bfb02dafeae02cd541513cc5de1fdbfbb50fba31fddf29b29a85c"
 }
