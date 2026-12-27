@@ -1,12 +1,12 @@
 # Registry 健康检查
 
-生成时间：2026-12-26T06:23:02Z
+生成时间：2026-12-27T06:13:52Z
 
 ## 汇总
 
 | 总数 | 可达 | 有声明 | 声明合法 |
 | ---: | ---: | ---: | ---: |
-| 306 | 306 | 306 | 306 |
+| 309 | 309 | 309 | 309 |
 
 ## 明细
 
@@ -97,6 +97,7 @@
 | skill-dl-transformer-multiasset | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-doc-to-alphas | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-dragon-head-hunter | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
+| skill-dtw-factor-clustering | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-earnings-event-study | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-earnings-season-tracker | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-equity-nature-mapper | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
@@ -182,6 +183,7 @@
 | skill-klarman-special-situations | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-kline-pattern-vision | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-kmeans-factor-clustering | ✅ | ✅ | ✅ | ✅ | 无 |
+| skill-kshape-factor-clustering | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-large-pool-factor-clustering | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-lhb-seat-classifier | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-litigation-arbitration-tracker | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
@@ -243,6 +245,7 @@
 | skill-pandadata-api | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-pandadata-warehouse | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-paper-replication | ✅ | ✅ | ✅ | ✅ | 无 |
+| skill-pca-kmeans-selection | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-performance-attribution | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-portfolio-attribution | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-portfolio-blacklitterman | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
