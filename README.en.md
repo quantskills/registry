@@ -117,7 +117,7 @@ These generated outputs are owned by `build_registry.py` — **do not edit by ha
 ## 📊 Current Snapshot
 
 <!-- registry-snapshot:start -->
-Catalog snapshot: `sha256:5a2ee3964b512d8ba2ace3de4ddaf2d1a5ec298d8ef1d0aecf0235c6f7914ee8`; public assets: 309.
+Catalog snapshot: `sha256:eb64f458407d5c76630cca73f93db2d06ac5bef6cc427ba5fdbcae11d72b616f`; public assets: 309.
 <!-- registry-snapshot:end -->
 
 > This snapshot changes with every nightly scan — [INDEX.md](INDEX.md) / [registry.json](registry.json) are the live sources of truth.
