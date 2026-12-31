@@ -12619,7 +12619,7 @@
       },
       "catalog_status": "approved",
       "category": "05",
-      "commit_sha": "c88b7a642bae1f44a6650e9bba2b7553f80a6f2c",
+      "commit_sha": "d3bf17482c539f3c3cafcbb2c783e3b1e3d7456f",
       "current_ranking_eligible": false,
       "declaration_file": "SKILL.md",
       "declaration_status": "legacy",
@@ -12628,7 +12628,7 @@
       "health": "reviewed-declaration-only",
       "interface": null,
       "interface_status": "pending-maintainer",
-      "last_validated": "2026-12-23",
+      "last_validated": "2026-12-31",
       "license": "GPL-3.0-only",
       "maintainer_type": "community",
       "name": "skill-strategy-lifecycle",
@@ -13929,8 +13929,8 @@
   },
   "publication": {
     "assignments_sha256": "sha256:2927a12635e0ebd8fd7f76488a5277ec783ca02b70e8ebb3acb8d6153a74e5a1",
-    "inventory_sha256": "sha256:55ef0372515bfb02dafeae02cd541513cc5de1fdbfbb50fba31fddf29b29a85c",
-    "manifest_sha256": "sha256:e91fbfb187ab7bcd1c4ddcca4cf4edf63f0253ecbabba4553bf7ac689c1ff9f8",
+    "inventory_sha256": "sha256:6d985f47c270310f5f01d28f3409ce7c0258c54a2a0067a5552f34f01c0ea1f6",
+    "manifest_sha256": "sha256:f13ab04d0240fd288d5657922c337cc4338615ada7642597376daa0abd37b386",
     "published_interfaces": [
       {
         "default_branch": "main",
@@ -13973,7 +13973,7 @@
     }
   ],
   "schema_version": "1.0.0",
-  "snapshot_id": "sha256:5a2ee3964b512d8ba2ace3de4ddaf2d1a5ec298d8ef1d0aecf0235c6f7914ee8",
+  "snapshot_id": "sha256:eb64f458407d5c76630cca73f93db2d06ac5bef6cc427ba5fdbcae11d72b616f",
   "taxonomy": {
     "categories": {
       "01": {

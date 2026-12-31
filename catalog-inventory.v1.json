@@ -3288,11 +3288,11 @@
       "current_ranking_eligible": false,
       "declaration": {
         "file": "SKILL.md",
-        "url": "https://github.com/quantskills/skill-strategy-lifecycle/blob/c88b7a642bae1f44a6650e9bba2b7553f80a6f2c/SKILL.md"
+        "url": "https://github.com/quantskills/skill-strategy-lifecycle/blob/d3bf17482c539f3c3cafcbb2c783e3b1e3d7456f/SKILL.md"
       },
       "default_branch": "main",
       "description": "Use when evaluating a frozen quantitative strategy lifecycle with point-in-time state replay, comparing always-on, threshold, downweight, retirement, cooldown, and reactivation rules, and producing out-of-sample returns, opportunity cost, and an auditable state ledger.",
-      "head_sha": "c88b7a642bae1f44a6650e9bba2b7553f80a6f2c",
+      "head_sha": "d3bf17482c539f3c3cafcbb2c783e3b1e3d7456f",
       "name": "skill-strategy-lifecycle",
       "topics": []
     },
@@ -3565,5 +3565,5 @@
     }
   ],
   "schema_version": "1.0.0",
-  "sha256": "sha256:55ef0372515bfb02dafeae02cd541513cc5de1fdbfbb50fba31fddf29b29a85c"
+  "sha256": "sha256:6d985f47c270310f5f01d28f3409ce7c0258c54a2a0067a5552f34f01c0ea1f6"
 }
