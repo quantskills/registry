@@ -12,42 +12,6 @@
       "commit_sha": "211141310afa9db580b6984418f8de773fa9148e",
       "reason": "changed",
       "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-fund-quarterly-tracker",
-      "commit_sha": "391dff3215a1c2dbb1ece516ad0c7576c7222ae3",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-ipo-inquiry-risk",
-      "commit_sha": "a8d60a1caa6fd87a5453882a608570c3e1e7741e",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-leiden-factor-community",
-      "commit_sha": "9d3cfb94d84a592d8e4f58f60a89487c8355a6c1",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-microcap-stampede",
-      "commit_sha": "f5b0217beff6d4002b69a4c493d8b114473c4c73",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-nam-factor-model",
-      "commit_sha": "06b2a7409315bce9d453c63ed17102b4eee250fe",
-      "reason": "new",
-      "status": "maintainer_review_required"
-    },
-    {
-      "asset_id": "skill-tcn-factor-model",
-      "commit_sha": "7f9577645e9dce275d4f236dfe4988c3a5d8a880",
-      "reason": "new",
-      "status": "maintainer_review_required"
     }
   ]
 }

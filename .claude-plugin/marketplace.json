@@ -1266,6 +1266,16 @@
       "type": "skill"
     },
     {
+      "category": "05",
+      "description": "Tracks mutual-fund top-ten entries and crowded cuts, with net next-open portfolio tests at three holding horizons.",
+      "name": "fund-quarterly-tracker",
+      "source": {
+        "repo": "quantskills/skill-fund-quarterly-tracker",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
       "category": "02",
       "description": "Generate alpha factor expressions from fundamental data (PandaData). Accepts a document, URL, natural language query, or model invention and returns validated point-in-time factors.",
       "name": "fundamental-alpha",
@@ -1656,6 +1666,16 @@
       "type": "skill"
     },
     {
+      "category": "03",
+      "description": "Check IPO risk, disclosed institutional trades, peer momentum, trend and base recovery with matched entry and portfolio tests.",
+      "name": "ipo-inquiry-risk",
+      "source": {
+        "repo": "quantskills/skill-ipo-inquiry-risk",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
       "category": "07",
       "description": "Compares JEV watch conditions with historical replay offline and records differences in decisions, timing, entries, and exits.",
       "name": "jev-history-replay",
@@ -1731,6 +1751,16 @@
       "name": "large-pool-factor-clustering",
       "source": {
         "repo": "quantskills/skill-large-pool-factor-clustering",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "02",
+      "description": "Train-only Leiden community detection on a factor similarity graph.",
+      "name": "leiden-factor-community",
+      "source": {
+        "repo": "quantskills/skill-leiden-factor-community",
         "source": "github"
       },
       "type": "skill"
@@ -2076,6 +2106,16 @@
       "type": "skill"
     },
     {
+      "category": "04",
+      "description": "End-of-day China small-cap stress lights with next-open ETF targets, ten-day false alarms and costed drawdown comparisons.",
+      "name": "microcap-stampede",
+      "source": {
+        "repo": "quantskills/skill-microcap-stampede",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
       "category": "05",
       "description": "Minute-bar VWAP deviation strategy research and auditable SSQuant futures validation. Use for rolling VWAP deviation signals, confirmed mean reversion, trend guards, next-bar execution, execution-cost modeling, frozen-data backtests, and trade-result review.",
       "name": "microstructure-vwap-deviation",
@@ -2161,6 +2201,16 @@
       "name": "munger-mental-model",
       "source": {
         "repo": "quantskills/skill-munger-mental-model",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "06",
+      "description": "Run reproducible cross-sectional factor experiments with a nam model, seed ensembles, OOS evaluation, and TopN backtests.",
+      "name": "nam-factor-model",
+      "source": {
+        "repo": "quantskills/skill-nam-factor-model",
         "source": "github"
       },
       "type": "skill"
@@ -2931,6 +2981,16 @@
       "name": "survivorship-universe-auditor",
       "source": {
         "repo": "quantskills/skill-survivorship-universe-auditor",
+        "source": "github"
+      },
+      "type": "skill"
+    },
+    {
+      "category": "06",
+      "description": "Run reproducible cross-sectional factor experiments with a tcn model, seed ensembles, OOS evaluation, and TopN backtests.",
+      "name": "tcn-factor-model",
+      "source": {
+        "repo": "quantskills/skill-tcn-factor-model",
         "source": "github"
       },
       "type": "skill"
