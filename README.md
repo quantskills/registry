@@ -7,7 +7,7 @@
 **Creator / Maintainer**: [`abgyjaguo`](https://github.com/abgyjaguo)
 
 <p align="center">
-  <img alt="public assets" src="https://img.shields.io/badge/public_assets-309-blue">
+  <img alt="public assets" src="https://img.shields.io/badge/public_assets-315-blue">
   <img alt="health checks" src="https://img.shields.io/badge/health_checks-8-brightgreen">
   <img alt="validation levels" src="https://img.shields.io/badge/validation-L1%20%7C%20L2%20%7C%20L3-orange">
   <img alt="nightly scan" src="https://img.shields.io/badge/nightly_scan-00%3A30_UTC%2B8-9cf">
@@ -118,7 +118,7 @@ flowchart LR
 ## 📊 当前收录快照
 
 <!-- registry-snapshot:start -->
-Catalog snapshot: `sha256:eb64f458407d5c76630cca73f93db2d06ac5bef6cc427ba5fdbcae11d72b616f`; public assets: 309.
+Catalog snapshot: `sha256:8a4341f3f30396ebb0c016c4991459ec44ca546f295ad6dc9fda0f4e35304fad`; public assets: 315.
 <!-- registry-snapshot:end -->
 
 > 此快照会随每夜扫描变化，实时清单以 [INDEX.md](INDEX.md) / [registry.json](registry.json) 为准。

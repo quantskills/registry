@@ -126,6 +126,7 @@
 - [skill-forecast-calibration-audit](https://github.com/quantskills/skill-forecast-calibration-audit): Audits probability-forecast calibration rather than sample ranking alone.
 - [skill-fund-category-overview](https://github.com/quantskills/skill-fund-category-overview): Generates a four-dimensional China fund market overview report covering categories, fee distributions, status, and ECharts visuals via PandaData.
 - [skill-fund-holding-xray](https://github.com/quantskills/skill-fund-holding-xray): Uses PandaAI fund data and ETF constituents to estimate holdings, concentration and sector/style exposure with risk notes; estimates do not replace full actual holdings.
+- [skill-fund-quarterly-tracker](https://github.com/quantskills/skill-fund-quarterly-tracker): Tracks mutual-fund top-ten entries and crowded cuts, with net next-open portfolio tests at three holding horizons.
 - [skill-fundamental-alpha](https://github.com/quantskills/skill-fundamental-alpha): Generate alpha factor expressions from fundamental data (PandaData). Accepts a document, URL, natural language query, or model invention and returns validated point-in-time factors.
 - [skill-fundamental-factor-analysis](https://github.com/quantskills/skill-fundamental-factor-analysis): Computes and validates A-share valuation, quality, and growth factors from quarterly financial reports.
 - [skill-futures-capacity-boundary](https://github.com/quantskills/skill-futures-capacity-boundary): Estimates futures strategy capacity from participation, impact costs, contract rolls and margin headroom across capital levels.
@@ -165,6 +166,7 @@
 - [skill-institutional-research-tracker](https://github.com/quantskills/skill-institutional-research-tracker): Monitors A-share institutional research activity, attention, and changes over time.
 - [skill-intraday-data-quality-auditor](https://github.com/quantskills/skill-intraday-data-quality-auditor): Audits normalized intraday OHLCV data for timestamp, gap, price, volume, and trading-date defects.
 - [skill-investment-decision](https://github.com/quantskills/skill-investment-decision): Combines research evidence, valuation, and risk information into an auditable investment decision report.
+- [skill-ipo-inquiry-risk](https://github.com/quantskills/skill-ipo-inquiry-risk): Check IPO risk, disclosed institutional trades, peer momentum, trend and base recovery with matched entry and portfolio tests.
 - [skill-jev-history-replay](https://github.com/quantskills/skill-jev-history-replay): Compares JEV watch conditions with historical replay offline and records differences in decisions, timing, entries, and exits.
 - [skill-jq-to-panda-converter](https://github.com/quantskills/skill-jq-to-panda-converter): Converts JoinQuant strategy code into PandaAI JSON configurations runnable in backtests.
 - [skill-keynes-contrarian-investment](https://github.com/quantskills/skill-keynes-contrarian-investment): Uses long-term expectations and contrarian analysis to identify optimism, pessimism, and value traps.
@@ -173,6 +175,7 @@
 - [skill-kmeans-factor-clustering](https://github.com/quantskills/skill-kmeans-factor-clustering): Train-only standard K-Means clustering for representative factor selection.
 - [skill-kshape-factor-clustering](https://github.com/quantskills/skill-kshape-factor-clustering): Train-only K-Shape shape clustering on oriented factor curves.
 - [skill-large-pool-factor-clustering](https://github.com/quantskills/skill-large-pool-factor-clustering): Train-only clustering and representative selection for large factor pools.
+- [skill-leiden-factor-community](https://github.com/quantskills/skill-leiden-factor-community): Train-only Leiden community detection on a factor similarity graph.
 - [skill-lhb-seat-classifier](https://github.com/quantskills/skill-lhb-seat-classifier): Classifies A-share trading seats, aggregates net purchases by participant type and tests their relationship to subsequent returns.
 - [skill-litigation-arbitration-tracker](https://github.com/quantskills/skill-litigation-arbitration-tracker): Tracks global listed-company litigation, arbitration, and regulatory enforcement with source-traceable case schemas and materiality scoring.
 - [skill-llm-alpha-generator](https://github.com/quantskills/skill-llm-alpha-generator): Mine formulaic alpha factors end to end: LLM 主导生成候选公式 → 三层校验（白名单/量纲/前视）→ warm-start 遗传编程精修 → AlphaEval 五维打分 → LLM 经济解释 → 自包含 HTML 报告，返回结构化因子结果。Use when the user wants to mine/discover alpha factors, generate formulaic (expression-tree) trading factors, run LLM+GP factor search, or evaluate factor predictive power (RankIC) on stocks or futures. 只挖因子、不做回测（回测归另一 skill）。
@@ -207,6 +210,7 @@
 - [skill-market-regime-analysis](https://github.com/quantskills/skill-market-regime-analysis): Classifies A-share market regimes using index, macro, futures term-structure, and volatility features.
 - [skill-markov-factor-clustering](https://github.com/quantskills/skill-markov-factor-clustering): Train-only Markov Clustering on a factor similarity graph.
 - [skill-material-contract-alpha](https://github.com/quantskills/skill-material-contract-alpha): A-share material contract alpha factor: cross-sectional ranking based on log-sum of contract amounts.
+- [skill-microcap-stampede](https://github.com/quantskills/skill-microcap-stampede): End-of-day China small-cap stress lights with next-open ETF targets, ten-day false alarms and costed drawdown comparisons.
 - [skill-microstructure-vwap-deviation](https://github.com/quantskills/skill-microstructure-vwap-deviation): Minute-bar VWAP deviation strategy research and auditable SSQuant futures validation. Use for rolling VWAP deviation signals, confirmed mean reversion, trend guards, next-bar execution, execution-cost modeling, frozen-data backtests, and trade-result review.
 - [skill-minuteflow-alpha](https://github.com/quantskills/skill-minuteflow-alpha): Generate alpha factor expressions from minute-level market data using PandaData (panda_data). Takes a research document or natural language query as input, fetches intraday OHLCV bars via get_market_min_data, extracts rich minute-level features (VWAP divergence, intraday momentum decay, order flow proxy, volatility curve shape, trade concentration, lead-lag signatures), and produces validated alpha expressions backed by a formula contract. Use when an agent needs to generate alpha ideas from academic papers, market commentary, or research notes that leverage intraday microstructure signals invisible in daily data.
 - [skill-ml-factor-ensemble](https://github.com/quantskills/skill-ml-factor-ensemble): Ensembles machine-learning models into factor meta-signals with leakage-aware rolling validation.
@@ -216,6 +220,7 @@
 - [skill-model-label-blo](https://github.com/quantskills/skill-model-label-blo): Trains a BLO-V2 model with multiple label horizons, validates it chronologically and exports cross-sectional equity predictions.
 - [skill-model-stockmamba](https://github.com/quantskills/skill-model-stockmamba): Trains a StockMamba-style state-space and attention model on factor sequences and exports stock signals.
 - [skill-munger-mental-model](https://github.com/quantskills/skill-munger-mental-model): Applies a multidisciplinary mental-model framework to company investment research and judgment reports.
+- [skill-nam-factor-model](https://github.com/quantskills/skill-nam-factor-model): Run reproducible cross-sectional factor experiments with a nam model, seed ensembles, OOS evaluation, and TopN backtests.
 - [skill-news-sentiment-analyst](https://github.com/quantskills/skill-news-sentiment-analyst): Collects, verifies, and analyzes A-share financial-news sentiment for research reports.
 - [skill-northbound-margin-monitor](https://github.com/quantskills/skill-northbound-margin-monitor): Monitors northbound flows, margin trading, and futures conditions with multiple risk signals.
 - [skill-numerical-leak-check](https://github.com/quantskills/skill-numerical-leak-check): Detects lookahead and data leakage in quantitative research workflows through numerical checks.
@@ -293,6 +298,7 @@
 - [skill-strategy-tearsheet-report](https://github.com/quantskills/skill-strategy-tearsheet-report): Generates strategy-performance tearsheets with risk-adjusted metrics.
 - [skill-student-index](https://github.com/quantskills/skill-student-index): Computes a contrarian A-share retail sentiment index (Student Index) from Guba and social discussions with an HTML dashboard.
 - [skill-survivorship-universe-auditor](https://github.com/quantskills/skill-survivorship-universe-auditor): Audits point-in-time universe membership, identities, and delisting returns before backtests.
+- [skill-tcn-factor-model](https://github.com/quantskills/skill-tcn-factor-model): Run reproducible cross-sectional factor experiments with a tcn model, seed ensembles, OOS evaluation, and TopN backtests.
 - [skill-template](https://github.com/quantskills/skill-template): Provides a template structure and instructions for QuantSkills skill projects.
 - [skill-templeton-global-contrarian](https://github.com/quantskills/skill-templeton-global-contrarian): 当需要开发、计算、验证 Templeton 全球价值多因子 V2 时，使用此 skill。适用于 A 股/港股/美股跨市场价值筛选，基于 EP/BP/SP/股息/ROE/杠杆/动量 七子因子截面打分，生成 buy/sell/hold 信号。
 - [skill-time-series-analysis](https://github.com/quantskills/skill-time-series-analysis): Diagnoses financial time series and produces analysis reports.
