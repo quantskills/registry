@@ -1,12 +1,12 @@
 # Registry 健康检查
 
-生成时间：2027-01-01T07:24:47Z
+生成时间：2027-01-02T06:53:53Z
 
 ## 汇总
 
 | 总数 | 可达 | 有声明 | 声明合法 |
 | ---: | ---: | ---: | ---: |
-| 309 | 309 | 309 | 309 |
+| 315 | 315 | 315 | 315 |
 
 ## 明细
 
@@ -138,6 +138,7 @@
 | skill-forecast-calibration-audit | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-fund-category-overview | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-fund-holding-xray | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
+| skill-fund-quarterly-tracker | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-fundamental-alpha | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-fundamental-factor-analysis | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-futures-capacity-boundary | ✅ | ✅ | ✅ | ✅ | 无 |
@@ -177,6 +178,7 @@
 | skill-institutional-research-tracker | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-intraday-data-quality-auditor | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-investment-decision | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
+| skill-ipo-inquiry-risk | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-jev-history-replay | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-jq-to-panda-converter | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-keynes-contrarian-investment | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
@@ -185,6 +187,7 @@
 | skill-kmeans-factor-clustering | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-kshape-factor-clustering | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-large-pool-factor-clustering | ✅ | ✅ | ✅ | ✅ | 无 |
+| skill-leiden-factor-community | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-lhb-seat-classifier | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-litigation-arbitration-tracker | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-llm-alpha-generator | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
@@ -219,6 +222,7 @@
 | skill-market-regime-analysis | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-markov-factor-clustering | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-material-contract-alpha | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
+| skill-microcap-stampede | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-microstructure-vwap-deviation | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-minuteflow-alpha | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-ml-factor-ensemble | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
@@ -228,6 +232,7 @@
 | skill-model-label-blo | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-model-stockmamba | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-munger-mental-model | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
+| skill-nam-factor-model | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-news-sentiment-analyst | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-northbound-margin-monitor | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-numerical-leak-check | ✅ | ✅ | ✅ | ✅ | 无 |
@@ -305,6 +310,7 @@
 | skill-strategy-tearsheet-report | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-student-index | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-survivorship-universe-auditor | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
+| skill-tcn-factor-model | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-template | ✅ | ✅ | ✅ | ✅ | 无 |
 | skill-templeton-global-contrarian | ✅ | ✅ | ❌ | ✅ | 未声明 qsh-form（可选增强） |
 | skill-time-series-analysis | ✅ | ✅ | ✅ | ✅ | 无 |
